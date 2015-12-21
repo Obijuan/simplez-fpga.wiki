@@ -3,6 +3,11 @@
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
+# Hardware
+
+## Diagrama de bloques
+
+
 # Créditos
 * Gregorio Fernández Fernández es el creador del procesador Simplez, publicado en su libro: **"Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos"**
 
