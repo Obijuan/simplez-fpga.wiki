@@ -10,7 +10,7 @@ Muchos estudiantes de ingeniería tienen ese **gen maker** que les hace [aprende
 
 Ese era mi caso. Y aunque la asignatura de **Fundamentos de computadores**, donde aprendí Simplez, me enamoró, siempre se me quedó la espina clavada de no poder construir un Símplez real, para usarlo en proyectos reales, añadirle periféricos, ampliarlo, evolulcionarlo...
 
-Por eso ha nacido **Simplez F**, una implementación de Simplez en FPGA, usando además **herramientas libres**. 
+Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usando además **herramientas libres**. 
 
 # FPGA y herramientas libres
 
