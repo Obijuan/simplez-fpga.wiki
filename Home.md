@@ -4,7 +4,7 @@
 
 ## Diagrama de bloques
 
-![](https://raw.githubusercontent.com/Obijuan/simplez-fpga/master/doc/images/simplez-F-block-diagram.svg)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
