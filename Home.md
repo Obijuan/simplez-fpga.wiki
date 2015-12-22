@@ -16,7 +16,7 @@
   * [Proyecto icestorm](http://www.clifford.at/icestorm/), por Clifford Wolf and Mathias Lasser
   * [Arachne-pnr](https://github.com/cseed/arachne-pnr), por Cotton Seed
   
-* Herramientas para la simulación de SIMPLEZ F:
+* Herramientas para la simulación hardware de SIMPLEZ F:
   * **Simulador de Verilog**: [ícarus Verilog](http://iverilog.icarus.com/)
   * **Visualizador de señales**: [Gtkwave](http://gtkwave.sourceforge.net/)
 
