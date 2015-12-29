@@ -38,13 +38,13 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 * **Velocidad de comunicación configurable**: La comunicación la pantalla y teclado se hace a la velocidad de 115200 baudios, pero es configurable mediante un parámetro en la síntesis
 * **Pines**: El chip tiene los siguietes pines:
   * **Entradas**:
-    * clk: Reloj del sistema. Es de 12Mhz (en la placa icestick)
-    * rstn: Reset, activo a nivel bajo
-    * rx: Entrada de datos serie (Teclado)
+    * **clk**: Reloj del sistema. Es de 12Mhz (en la placa icestick)
+    * **rstn**: Reset, activo a nivel bajo
+    * **rx**: Entrada de datos serie (Teclado)
   * **Salidas**:
-    * tx: Salida de datos serie (Pantalla)
-    * leds[3:0]: 4 pines que activan los 4 leds rojos en la placa icestick
-    * stop: Pin conectado al led verde de la icestick que indica que el micro ha terminado el programa (instruccion HALT ejecutada)
+    * **tx**: Salida de datos serie (Pantalla)
+    * **leds[3:0]**: 4 pines que activan los 4 leds rojos en la placa icestick
+    * **stop**: Pin conectado al led verde de la icestick que indica que el micro ha terminado el programa (instruccion HALT ejecutada)
 
 # FPGA y herramientas libres
 
