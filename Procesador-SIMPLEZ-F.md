@@ -48,7 +48,7 @@ TODO
 Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 # Referencias
-[1] Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos". Ed. ETS Ingenieros Telecomunicaciones, UPM, Madrid. ISBN: 9788474023121
+**[1]** Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos". Ed. ETS Ingenieros Telecomunicaciones, UPM, Madrid. ISBN: 9788474023121
 
 # Recopilación de enlaces:
 
