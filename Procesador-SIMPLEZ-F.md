@@ -25,6 +25,8 @@ Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Ver
 
 Para la **simulación del hardware** también se usan exclusivamente **herramientas libres**: [icarus verilog](http://iverilog.icarus.com/) y [gtkwave](http://gtkwave.sourceforge.net/)
 
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/tutorial-fpga-logo.png)
+
 Al ser herramientas libres, **pertenecen al patrinomio tecnológico de la humanidad**. Son de todos nosotros. **El conocimiento** de cómo están creadas está disponible para que cualquiera de nosotros las pueda usar, estudiar, modificar, mejorar. Nos hace **independientes de los caprichos** de los fabricantes. Nos permiten hacer cosas con las FPGAs que **no habían sido previstas por los fabricantes**. Y lo más importante, nos permiten que su desarrollo se haga dentro de la **comunidad**, evolucionándolo entre todos.
 
 Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimientos de arquitectura de ordenadores**. Este conocimiento es **universal**, y tiene todo el sentido del mundo transmitirlo usando **herramientas de nuestro patrimonio tecnológico**, que también nos pertenecen a todos.
