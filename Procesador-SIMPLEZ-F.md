@@ -13,8 +13,10 @@ Ese era mi caso. Y aunque la asignatura de **Fundamentos de computadores**, dond
 Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usando además **herramientas libres**. 
 
 # FPGA y herramientas libres
+TODO
 
 # Características de Simplez F
+TODO
 
 # Hardware
 
