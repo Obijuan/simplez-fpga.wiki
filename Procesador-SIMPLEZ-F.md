@@ -16,8 +16,14 @@ Ese era mi caso. Y aunque la asignatura de **Fundamentos de computadores**, dond
 
 Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usando además **herramientas libres**. 
 
-# Características de Simplez F
-TODO
+# Características de Simplez
+Simplez es un procesador educacional mínimo, con arquitectura CISC que tiene las siguientes caracterísiticas:
+
+* **Instrucciones**: sólo 8: ST, LD, ADD, BR, BZ, CLR, DEC, HALT
+* **Memoria RAM**: 512 palabras de 12 bits
+* **Registros**: Sólo uno de 12 bits: Registro A 
+* Sólo admite direccionamiento directo
+* 
 
 # FPGA y herramientas libres
 
