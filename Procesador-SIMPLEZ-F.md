@@ -1,3 +1,7 @@
+![Simplez F, con su carcasa impresa en 3D :-)](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icestick-simplez-2.png)
+
+[Acceso al repositorio](https://github.com/Obijuan/simplez-fpga)
+
 # Introducción
 
 **Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores [1]. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
