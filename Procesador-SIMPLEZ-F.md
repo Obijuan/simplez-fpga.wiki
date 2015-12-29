@@ -17,7 +17,7 @@ Ese era mi caso. Y aunque la asignatura de **Fundamentos de computadores**, dond
 Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usando además **herramientas libres**. 
 
 # FPGA y herramientas libres
-Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: icestorm, yosys y arachne-pnr
+Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: icestorm, [yosys](http://www.clifford.at/yosys/) y arachne-pnr
 
 # Características de Simplez F
 TODO
