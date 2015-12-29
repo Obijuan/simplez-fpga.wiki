@@ -16,11 +16,18 @@ Ese era mi caso. Y aunque la asignatura de **Fundamentos de computadores**, dond
 
 Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usando además **herramientas libres**. 
 
-# FPGA y herramientas libres
-Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: [icestorm](http://www.clifford.at/icestorm/), [yosys](http://www.clifford.at/yosys/) y [arachne-pnr](https://github.com/cseed/arachne-pnr)
-
 # Características de Simplez F
 TODO
+
+# FPGA y herramientas libres
+
+Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: [icestorm](http://www.clifford.at/icestorm/), [yosys](http://www.clifford.at/yosys/) y [arachne-pnr](https://github.com/cseed/arachne-pnr). Con ellas se genera el fichero de configuración simplez.bin y se carga en la FPGA para que se "convierta" en el procesador Simplez.
+
+Para la **simulación del hardware** también se usan exclusivamente **herramientas libres**: [icarus verilog](http://iverilog.icarus.com/) y [gtkwave](http://gtkwave.sourceforge.net/)
+
+Al ser herramientas libres, **pertenecen al patrinomio tecnológico de la humanidad**. Son de todos nosotros. **El conocimiento** de cómo están creadas está disponible para que cualquiera de nosotros las pueda usar, estudiar, modificar, mejorar. Nos hace **independientes de los caprichos** de los fabricantes. Nos permiten hacer cosas con las FPGAs que **no habían sido previstas por los fabricantes**. Y lo más importante, nos permiten que su desarrollo se haga dentro de la **comunidad**, evolucionándolo entre todos.
+
+Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimientos de arquitectura de ordenadores**. Este conocimiento es **universal**, y tiene todo el sentido del mundo transmitirlo usando **herramientas de nuestro patrimonio tecnológico**, que también nos pertenecen a todos.
 
 # Hardware
 
