@@ -26,6 +26,26 @@ Simplez es un procesador educacional mínimo, que tiene las siguientes caracter�
 * **Modos de direccionamiento**: Sólo uno: direccionamiento directo
 * **Periféricos**: Teclado y pantalla, cada uno con dos registros (estado y datos), mapeados en memoria 
 
+## Simplez-F
+
+Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren del simplez original:
+
+* **Microcontrolador**: En vez de una cpu aislada, **Simplez-F es un microcontrolador** que incorpora una cpu de simplez, la memoria y los periféricos todo dentro del mismo chip (que es la FPGA). Hacia el exterior NO salen buses de datos ni direcciones, ya que todo está dentro (SoC)
+* **Compatibilidad**: 100% compatible hacia atrás con Simplez: Todos los programas escritos para simplez funcionan en simplez-F sin hacer modificaciones
+* **Instrucciones**: Todas las de simplez más una nueva: WAIT, que realiza una pausa de 200ms (aunque es un parámetro que se puede modificar al sintetizar). 
+* **Periféricos**: Los mismos que simplez más un puerto de 4 bits conectado a 4 leds. Esto permite que los programan envíen notificaciones por los leds. La programación se hace más amena con leds :-)
+* **Modo depuración**: Se configura en la síntesis. Permite conectar el registro A directamente al puerto de los leds, de forma que los 4 bits menos significativos se muestren en los leds. Muy útil para depurar
+* **Velocidad de comunicación configurable**: La comunicación la pantalla y teclado se hace a la velocidad de 115200 baudios, pero es configurable mediante un parámetro en la síntesis
+* **Pines**: El chip tiene los siguietes pines:
+  * **Entradas**:
+    * clk: Reloj del sistema. Es de 12Mhz (en la placa icestick)
+    * rstn: Reset, activo a nivel bajo
+    * rx: Entrada de datos serie (Teclado)
+  * **Salidas**:
+    * tx: Salida de datos serie (Pantalla)
+    * leds[3:0]: 4 pines que activan los 4 leds rojos en la placa icestick
+    * stop: Pin conectado al led verde de la icestick que indica que el micro ha terminado el programa (instruccion HALT ejecutada)
+
 # FPGA y herramientas libres
 
 Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: [icestorm](http://www.clifford.at/icestorm/), [yosys](http://www.clifford.at/yosys/) y [arachne-pnr](https://github.com/cseed/arachne-pnr). Con ellas se genera el fichero de configuración simplez.bin y se carga en la FPGA para que se "convierta" en el procesador Simplez.
