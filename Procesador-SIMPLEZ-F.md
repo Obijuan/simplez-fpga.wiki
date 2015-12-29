@@ -58,7 +58,13 @@ Al ser herramientas libres, **pertenecen al patrinomio tecnológico de la humani
 
 Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimientos de arquitectura de ordenadores**. Este conocimiento es **universal**, y tiene todo el sentido del mundo transmitirlo usando **herramientas de nuestro patrimonio tecnológico**, que también nos pertenecen a todos.
 
-# Hardware
+# Materiales
+
+Tarjeta icestick
+
+# Descripción funcional
+
+# Implementación
 
 ## Diagrama de bloques
 
