@@ -1,6 +1,6 @@
 # Introducción
 
-**Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
+**Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores [1]. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
 
 **Simplez F** es su implementación en una **FPGA**, de manera que Simplez pasa de ser un procesador ficticio a uno que podemos tocar físicamente. Como si lo hubiésemos comprado en una tienda. Está listo para programarlo.
 
@@ -28,7 +28,7 @@ TODO
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
 # Créditos
-* Gregorio Fernández Fernández es el creador del procesador Simplez, publicado en su libro: **"Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos"**
+* Gregorio Fernández Fernández es el creador del procesador Simplez, publicado en su libro [1]
 
 * Creadores de las herramientas libres usadas para sintetizar a Simplez F:
   * [Proyecto icestorm](http://www.clifford.at/icestorm/), por Clifford Wolf and Mathias Lasser
@@ -42,6 +42,9 @@ TODO
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/bq-logo-cc-sa-small-150px.png)
 
 Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+# Referencias
+[1] Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos"
 
 # Recopilación de enlaces:
 
