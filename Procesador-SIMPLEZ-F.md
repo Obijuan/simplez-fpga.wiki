@@ -60,7 +60,16 @@ Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimie
 
 # Materiales
 
-Tarjeta icestick
+Los materiales usados para tener su simplez físico se resumen en esta imagen:
+
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/materials.png)
+
+|   Componente  | Descripción   
+|---------|----------
+| Tarjeta Icestick  |  Tiene la FPGA ICE40HX1K de lattice, 4 leds rojos, 1 verde y conversor USB-serie
+| Cable extensor de USB  | (opcional) Para conectar la icestick más fácilmente al ordenador
+| Parte inferior carcasa | (opcional) Impresa en 3D. [Modelo 3D](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)
+| Parte superior carcasa | (opcional) Impresa en 3D. [Modelo 3D](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)
 
 # Descripción funcional
 
@@ -91,6 +100,9 @@ Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International Lice
 
 # Referencias
 **[1]** Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos". Ed. ETS Ingenieros Telecomunicaciones, UPM. 2005. Madrid. ISBN: 9788474023121
+
+# Enlaces:
+* [Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
 
 # Recopilación de enlaces:
 
