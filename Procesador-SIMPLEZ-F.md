@@ -79,7 +79,8 @@ Valdría también cualquier tarjeta que incluya esta FPGA o el modelo superior: 
 
 # Descripción
 ## El chip
-TODO: Figura con el pinout de simplez
+
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-f-pinout.png)
 
 ## Simplez en la icestick
  -Figura con simplez en la icestick
