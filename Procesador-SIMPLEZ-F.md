@@ -116,7 +116,23 @@ Cada instrucción tiene **2 campos**:
 
 ## Repertorio de instrucciones
 
-| 
+| Código (CO) | Nemónico | Usa CD | Descripción 
+|-------------|----------|--------|-------------
+| 0           | ST       | si     | Almacenar el registro A en la posicion de memoria indicada en el campo CD
+| 1           | LD       | si     | Cargar en el registro A el dato de la posición de memoria indicada en el campo CD
+| 2           | ADD      | si     | Sumar al registro A el dato de la posición de memoria indicada en el campo CD
+| 3           | BR       | si     | Bifurcación incondicional. La siguiente instrucción a ejecutar será la que se encuentre en la direccion cD
+| 4           | BZ       | si     | Bifurcación condicional. Si la última operación realizada ha dado como resultado 0, la siguiente instrucción a ejecutar será la que se encuentre en la dirección CD. En caso contrario se ejecuta la que esté a continuación
+| 5           | CLR      | no     | Poner a 0 el registro A
+| 6           | DEC      | no     | Decrementar el registro A en una unidad
+| 7           | ---      | ---    | Se trata de una Instrucción extendida: consultar la tabla de instrucciones extendidas
+
+Si los 3 bits de CO están a 1, significa que se trata de una **instrucción extendida**. En ese caso, se tiene también en cuenta el siguiente bit, de forma que se tiene un **código de operación extendida** (COE) de 4 bits
+
+| COE   |  Nemónico  | Descripción
+|-------|------------|------------
+| 0xE   |  HALT      | Parar la ejecución de instrucciones
+| 0xF   |  WAIT      | Realizar una pausa de 200ms
 
 ## Periféricos
 
