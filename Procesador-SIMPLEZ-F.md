@@ -146,6 +146,8 @@ Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de l
 | 510        | Entrada | Estado teclado  | Registro de estado del teclado. Si vale 1, significa que hay un carácter esperando a ser leido
 | 511        | Entrada | Datos teclado   | Registro de datos del teclado. Se lee el dato recibido (sólo 8 bits)
 
+## Directivas del ensamblador
+
 ## Ejemplos hola mundo de programación
 
 # Implementación
