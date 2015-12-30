@@ -104,6 +104,15 @@ La icestick se conecta al ordenador externo por el **usb**, a través del **cabl
 
 ## Formato de instrucción
 
+En simplez, cada instrucción se almacena en **una única posición de memoria**. Por ello, las instrucciones son de **12 bits**, el mismo tamaño que las palabras de memoria
+
+El **formato** es el siguiente:
+
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-instr-format.png)
+
+Cada instrucción tiene **2 campos**:
+* **CO**: Código de operación. Es un valor de **3 bits** que indica el **tipo de instrucción**
+* **CD**: Campo de dirección. Valor de **9 bits** para **acceder** a cualquiera de las **512 posiciones de la memoria**
 
 ## Repertorio de instrucciones
 
