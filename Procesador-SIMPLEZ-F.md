@@ -90,7 +90,7 @@ Se resumen en la siguiente tabla:
 
 ## Simplez en la icestick
 
-El chip simplez-F se sintetiza en la FPGA de la tarjeta icestick:
+El chip simplez-F se sintetiza en la FPGA de la **tarjeta icestick**:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestick-blocks.png)
 
