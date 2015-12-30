@@ -38,15 +38,7 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 * **Periféricos**: Los mismos que simplez más un puerto de 4 bits conectado a 4 leds. Esto permite que los programan envíen notificaciones por los leds. La programación se hace más amena con leds :-)
 * **Modo depuración**: Se configura en la síntesis. Permite conectar el registro A directamente al puerto de los leds, de forma que los 4 bits menos significativos se muestren en los leds. Muy útil para depurar
 * **Velocidad de comunicación configurable**: La comunicación la pantalla y teclado se hace a la velocidad de 115200 baudios, pero es configurable mediante un parámetro en la síntesis
-* **Pines**: El chip tiene los siguietes pines:
-  * **Entradas**:
-    * **clk**: Reloj del sistema. Es de 12Mhz (en la placa icestick)
-    * **rstn**: Reset, activo a nivel bajo
-    * **rx**: Entrada de datos serie (Teclado)
-  * **Salidas**:
-    * **tx**: Salida de datos serie (Pantalla)
-    * **leds[3:0]**: 4 pines que activan los 4 leds rojos en la placa icestick
-    * **stop**: Pin conectado al led verde de la icestick que indica que el micro ha terminado el programa (instruccion HALT ejecutada)
+* **Pines**: El chip tiene los siguietes pines: clk, rstn, rx, tx, leds(4 bits), stop
 
 # FPGA y herramientas libres
 
@@ -77,8 +69,8 @@ El **componente principal es la tarjeta icestick**, que además de la FPGA ICE40
 
 Valdría también cualquier tarjeta que incluya esta FPGA o el modelo superior: ICE40HX8K
 
-# Descripció
-n
+# Descripción
+
 ## Los pines
 
 Los **pines** que conectan el "chip" simplez F con el exterior se muestran en la siguiente figura:
@@ -89,12 +81,12 @@ Se resumen en la siguiente tabla:
 
 | Nombre Pin  | Tipo       | bits| Descripción
 |-------------|------------|------|-------
-| clk         |  Entrada   |  1   | Reloj
-| rstn        |  Entrada   |  1   | Reset (activo a nivel bajo) 
-| rx          |  Entrada   |  1   | Recepción de datos serie (Teclado)
-| tx          |  Salida    |  1   | Envío de datos serie (Pantalla)
-| stop        |  Salida    |  1   | Indica que Simplez ha ejecutado la instrucción HALT
-| leds        |  Salida    |  4   | Puerto de salida de 4 bits
+| **clk**     |  Entrada   |  1   | Reloj
+| **rstn**    |  Entrada   |  1   | Reset (activo a nivel bajo) 
+| **rx**      |  Entrada   |  1   | Recepción de datos serie (Teclado)
+| **tx**      |  Salida    |  1   | Envío de datos serie (Pantalla)
+| **stop**    |  Salida    |  1   | Indica que Simplez ha ejecutado la instrucción HALT
+| **leds**    |  Salida    |  4   | Puerto de salida de 4 bits
 
 ## Simplez en la icestick
  -Figura con simplez en la icestick
