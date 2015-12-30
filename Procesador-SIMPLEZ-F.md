@@ -60,7 +60,7 @@ Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimie
 
 # Materiales
 
-Los materiales usados para tener su simplez físico se resumen en esta imagen:
+Los componentes para materializar tu simplez-F son:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/materials.png)
 
