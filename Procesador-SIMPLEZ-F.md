@@ -68,7 +68,7 @@ Los **componentes** para materializar simplez-F son:
 
 |   Componente  | Descripción   
 |---------|----------
-| Tarjeta Icestick  |  Tiene la FPGA ICE40HX1K de lattice, 4 leds rojos, 1 verde y conversor USB-serie
+| [Tarjeta Icestick](http://www.latticesemi.com/icestick)  |  Tiene la FPGA ICE40HX1K de lattice, 4 leds rojos, 1 verde y conversor USB-serie
 | Cable extensor de USB  | (opcional) Para conectar la icestick más fácilmente al ordenador
 | Parte inferior carcasa | (opcional) Impresa en 3D. [Modelo 3D](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)
 | Parte superior carcasa | (opcional) Impresa en 3D. [Modelo 3D](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)
@@ -105,6 +105,7 @@ Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International Lice
 
 # Enlaces:
 * [Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
+* [Tarjeta icestick](http://www.latticesemi.com/icestick)
 
 # Recopilación de enlaces:
 
