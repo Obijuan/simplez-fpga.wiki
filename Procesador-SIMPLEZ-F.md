@@ -77,13 +77,27 @@ El **componente principal es la tarjeta icestick**, que además de la FPGA ICE40
 
 Valdría también cualquier tarjeta que incluya esta FPGA o el modelo superior: ICE40HX8K
 
-# Descripción funcional
+# Descripción
+## El chip
+TODO: Figura con el pinout de simplez
+
+## Simplez en la icestick
+ -Figura con simplez en la icestick
+
+## Instrucciones
+
+## Periféricos
+
+## Ejemplos hola mundo de programación
 
 # Implementación
 
 ## Diagrama de bloques
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
+
+# Manual de uso
+TODO
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
