@@ -90,7 +90,17 @@ Se resumen en la siguiente tabla:
 
 ## Simplez en la icestick
 
+El chip simplez-F se sintetiza en la FPGA de la tarjeta icestick:
+
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestick-blocks.png)
+
+En ella se encuentran el **resto de componentes** usados:
+* **Reloj de 12Mhz**, que se introduce por el pin de clk de Simplez-F
+* **led verde** conectado al pin de stop
+* Los **4 leds rojos** conectados a los pines de salida leds
+* Un **conversor USB-serie** del que se conecta la señal DTR al pin de reset. Esto permite realizar el reset de simplez desde el ordenador externo. También se conectan los pines tx y tx para realizar la comunicación con el PC
+
+La icestick se conecta al ordenador externo por el **usb**, a través del **cable extensor de usb**. Esto nos permite utilizar el teclado para enviar datos a simplez y la pantalla para recibirlos
 
 ## Instrucciones
 
