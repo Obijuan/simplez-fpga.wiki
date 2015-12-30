@@ -19,12 +19,14 @@ Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usa
 # Características de Simplez
 Simplez es un **procesador educacional mínimo**, que tiene las siguientes caracterísiticas:
 
-* **Tipo de arquitectura**: CISC
-* **Instrucciones**: sólo 8: ST, LD, ADD, BR, BZ, CLR, DEC, HALT
-* **Memoria RAM**: 512 palabras de 12 bits
-* **Registros**: Sólo uno de 12 bits: Registro A 
-* **Modos de direccionamiento**: Sólo uno: direccionamiento directo
-* **Periféricos**: Teclado y pantalla, cada uno con dos registros (estado y datos), mapeados en memoria 
+|   | Descripción  
+|---|----
+| **Tipo de arquitectura**  | CISC
+| **Instrucciones** | Sólo 8: ST, LD, ADD, BR, BZ, CLR, DEC, HALT
+| **Memoria RAM**   | 512 palabras de 12 bits
+| **Registros**     | Sólo uno de 12 bits: Registro A 
+| **Modos de direccionamiento** | Sólo uno: direccionamiento directo
+| **Periféricos**:  | Teclado y pantalla, cada uno con dos registros (estado y datos), mapeados en memoria 
 
 ## Simplez-F
 
