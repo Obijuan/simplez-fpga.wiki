@@ -102,7 +102,12 @@ En ella se encuentran el **resto de componentes** usados:
 
 La icestick se conecta al ordenador externo por el **usb**, a través del **cable extensor de usb**. Esto nos permite utilizar el teclado para enviar datos a simplez y la pantalla para recibirlos
 
-## Instrucciones
+## Formato de instrucción
+
+
+## Repertorio de instrucciones
+
+| 
 
 ## Periféricos
 
