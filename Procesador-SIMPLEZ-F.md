@@ -89,7 +89,8 @@ Se resumen en la siguiente tabla:
 | **leds**    |  Salida    |  4   | Puerto de salida de 4 bits
 
 ## Simplez en la icestick
- -Figura con simplez en la icestick
+
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestick-blocks.png)
 
 ## Instrucciones
 
