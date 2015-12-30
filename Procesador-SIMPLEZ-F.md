@@ -136,6 +136,8 @@ Si los 3 bits de CO están a 1, significa que se trata de una **instrucción ext
 
 ## Periféricos
 
+Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de la memoria**. El acceso a ellos es exactamente igual que el acceso a las posiciones de memoria. Con LD se hace una lectura y con ST una escritura
+
 | Dirección  | Tipo    | Periférico | Descripción
 |------------|---------|------------|--------------
 | 507        |  Salida | Leds rojos | Puerto de salida de 4 bits (los 4 menos significativos), conectados a los 4 leds rojos de la tarjeta icestick. Permite que nuestros programas puedan encenderlos y apagarlos
