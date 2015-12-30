@@ -77,10 +77,24 @@ El **componente principal es la tarjeta icestick**, que además de la FPGA ICE40
 
 Valdría también cualquier tarjeta que incluya esta FPGA o el modelo superior: ICE40HX8K
 
-# Descripción
-## El chip
+# Descripció
+n
+## Los pines
+
+Los **pines** que conectan el "chip" simplez F con el exterior se muestran en la siguiente figura:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-f-pinout.png)
+
+Se resumen en la siguiente tabla:
+
+| Nombre Pin  | Tipo       | bits| Descripción
+|-------------|------------|------|-------
+| clk         |  Entrada   |  1   | Reloj
+| rstn        |  Entrada   |  1   | Reset (activo a nivel bajo) 
+| rx          |  Entrada   |  1   | Recepción de datos serie (Teclado)
+| tx          |  Salida    |  1   | Envío de datos serie (Pantalla)
+| stop        |  Salida    |  1   | Indica que Simplez ha ejecutado la instrucción HALT
+| leds        |  Salida    |  4   | Puerto de salida de 4 bits
 
 ## Simplez en la icestick
  -Figura con simplez en la icestick
