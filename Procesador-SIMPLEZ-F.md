@@ -155,10 +155,12 @@ Las **directivas del ensamblador** que están implementadas en el **SASM** (_Sim
 
 |  Directiva   | Descripción
 |--------------|------------
-|  ORG dir     | Establecer la dirección donde situar el siguiente dato / instrucción. El parámetro _dir_ es un número de entre 0 y 511
-|  DATA val    | Situal un dato de valor _val_ en la posición actual de memoria
+|  ORG dir     | Establecer la dirección donde situar el siguiente dato / instrucción. El parámetro _dir_ es un número de entre 0 y 511 (9 bits)
+|  DATA val    | Situar un dato de valor _val_ en la posición actual de memoria. El parámetro _val_ es un número entre 0 y 4095 (12 bits)
 
 ## Ejemplos hola mundo de programación
+
+En la carpeta 
 
 # Implementación
 
