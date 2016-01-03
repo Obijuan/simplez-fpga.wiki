@@ -164,8 +164,30 @@ En la carpeta **verilog/asm** del proyecto se encuentra más ejemplos. Aquí se 
 
 ### leds_on.asm: Encender todos los leds
 
+Es el programa "**hola mundo**" es el más sencillo: **encender todos los leds**. Para ello se escribe el valor hexadecimal **H'0F** en la dirección **507**, donde están mapeados los leds, y se ejecuta la instrucción HALT para terminar (esto hace que se encienda el led verde, indicando que el procesador está parado)
+
+```asm
+;-- Programas de ejemplo para Simplez
+;-- leds_on.asm: Encender todos los leds
+
+    LD /val    ; Cargar en A valor a enviar al puerto de los leds
+    ST /LEDS   ; Escribir valor en el puerto de leds
+    HALT       ; Terminar
+
+;-- Datos
+val  DATA H'0F   ;-- Valor a sacar por los leds
+
+;------ PERIFERICO: puerto de leds ------------------
+          ORG 507
+LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
+```
+
 ### eco.asm: Sacar por la pantalla todo lo enviado por el teclado
 
+Este es un programa más complejo, que lee todo lo recibido por el teclado y lo saca por la pantalla. Además, todo lo recibido se saca también por los leds
+
+```asm
+```
 
 # Implementación
 
