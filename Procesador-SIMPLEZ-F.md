@@ -2,6 +2,9 @@
 
 [Acceso al repositorio](https://github.com/Obijuan/simplez-fpga)
 
+# Resumen
+Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la **tarjeta Icestick** de Lattice. Además se ha creado un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina y un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente
+
 # Introducción
 
 **Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores [1]. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
@@ -147,6 +150,13 @@ Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de l
 | 511        | Entrada | Datos teclado   | Registro de datos del teclado. Se lee el dato recibido (sólo 8 bits)
 
 ## Directivas del ensamblador
+
+Las **directivas del ensamblador** que están implementadas en el **SASM** (_Simplez Assembler_), desarrollado en este proyecto son:
+
+|  Directiva   | Descripción
+|--------------|------------
+|  ORG dir     | Establecer la dirección donde situar el siguiente dato / instrucción. El parámetro _dir_ es un número de entre 0 y 511
+|  DATA val    | Situal un dato de valor _val_ en la posición actual de memoria
 
 ## Ejemplos hola mundo de programación
 
