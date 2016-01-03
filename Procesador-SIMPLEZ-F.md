@@ -274,14 +274,16 @@ RXSTATUS  DATA    0  ;-- 510:  Registro de estado
 RXDATA    DATA    0  ;-- 511:  Registro de datos
 ```
 
+# Manual de uso
+TODO
+
 # Implementación
 
 ## Diagrama de bloques
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
 
-# Manual de uso
-TODO
+
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
