@@ -160,7 +160,12 @@ Las **directivas del ensamblador** que están implementadas en el **SASM** (_Sim
 
 ## Ejemplos hola mundo de programación
 
-En la carpeta 
+En la carpeta **verilog/asm** del proyecto se encuentra más ejemplos. Aquí se muestran algunos muy sencillos para hacerse una idea
+
+### leds_on.asm: Encender todos los leds
+
+### eco.asm: Sacar por la pantalla todo lo enviado por el teclado
+
 
 # Implementación
 
