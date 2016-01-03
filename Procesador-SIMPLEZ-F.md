@@ -184,12 +184,39 @@ LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
 
 ### sec.asm: Secuencia de 2 estados por los leds
 
+Este ejemplo envía **2 valores diferentes** al puerto de los **leds**. Cada valor hace que se enciendan 2 leds. Los valores se van alternando uno a continuación del otro. Se usa la **instrucción WAIT** para hacer una pausa de 200ms
+
+```asm
+;-- Programas de ejemplo para Simplez
+;-- sec.asm: Sacar una secuencia de 2 estados por los leds
+
+loop
+    LD /val1   ;-- Sacar valor 1 por los leds
+    ST /LEDS
+    WAIT       ; Pausa
+    LD /val2   ;-- Sacar valor 2 por los leds
+    ST /LEDS
+    WAIT
+    BR /loop   ;-- Repetir
+
+
+;-- Datos
+val1  DATA H'03   ;-- Valor 1 de la secuencia
+val2  DATA H'0C   ;-- Valor 2 de la secuencia
+
+
+;------ PERIFERICO: puerto de leds ------------------
+
+          ORG 507
+
+LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
+```
 
 ### eco.asm: Sacar por la pantalla todo lo enviado por el teclado
 
 Este es un programa más largo, que lee todo lo **recibido** por el **teclado** y lo **saca** por la **pantalla**. Además, todo lo recibido se saca también por los **leds**
 
-Se usa la instrucción WAIT al principio para emitir una ráfaga para indicar que el programa ha comenzado
+Se usa la **instrucción WAIT** al principio para emitir una ráfaga para indicar que el programa ha comenzado
 
 ```asm
 ;-- Programas de ejemplo para Simplez
