@@ -315,8 +315,8 @@ Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International Lice
 **[1]** Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos". Ed. ETS Ingenieros Telecomunicaciones, UPM. 2005. Madrid. ISBN: 9788474023121
 
 # Enlaces:
-* [Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
-* [Tarjeta icestick](http://www.latticesemi.com/icestick)
+* [Tutorial Verilog: Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki). Aprende a hacer diseños digitales en verilog y sintetizarlos en FPGA usando herramientas libres
+* [Tarjeta icestick](http://www.latticesemi.com/icestick). Tarjeta entrenadora con FPGA, que funciona con las herramientas libres
 
 # Recopilación de enlaces:
 
