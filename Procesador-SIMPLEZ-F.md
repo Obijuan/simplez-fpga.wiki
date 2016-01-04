@@ -533,10 +533,47 @@ Aunque simplez-F es 100% compatible con el simplez original, su implementación 
 * NO se usan puertas triestado
 
 ## Entidad símplez
+
+La entidad simplez se declara de la siguiente forma en verilog:
+
+```verilog
+module simplez  #(
+           parameter BAUD = `B115200,        //-- Velocidad de comunicacion de la pantalla / Teclado
+           parameter WAIT_DELAY = `T_200ms,  //-- Tiempo de espera para la instruccion WAIT (Debug)
+           parameter | = "prog.list",  //-- Fichero con el contenido de la RAM a cargar
+           parameter DEBUG_LEDS = 0          //-- Uso de los leds para depuracion
+)(
+           input wire clk,          //-- Reloj del sistema
+           input wire rstn_ini,     //-- Reset
+           output wire [3:0] leds,  //-- leds
+           output wire stop,        //-- Indicador de stop
+           output wire tx,          //-- Salida serie para la pantalla
+           input wire rx            //-- Entrada serie del teclado
+);
+```
+
+### Parámetros:
+
+Los parámetros que tiene son:
+
+| Parámetro  | Valor por defecto |Descripción
+|------------|-------------------|-----------
+|BAUD        | 115200 baudios    | Velocidad para la comunicación serie con el teclado / pantalla
+|WAIT_DELAY  | 200ms             | Tiempo de espera para la instrucción WAIT
+|ROMFILE     | prog.list         | Nombre del fichero con el código máquina para iniciar la memoria RAM
+|DEBUG_LEDS  | 0                 | Usar los leds como un puerto de salida normal (0) o bien conectarlos directamente al registro A
+
+### Pines
+
+Son los descritos en el apartado Descripción / pines
+
 ## Diagrama de bloques
+
+El diagrama de bloques del circuito se muestra a continuación:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
 
+Es una transcripción tal cual del código en verilog. Siempre es más intuitivo el esquema que el código
 
 
 # Author
