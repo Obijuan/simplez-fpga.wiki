@@ -278,7 +278,7 @@ RXDATA    DATA    0  ;-- 511:  Registro de datos
 
 # Manual de uso
 
-En esta sección se muestran los pasos necesarios para poder crear nuestros programas en Simplez y ejecutarlos en la máquina física real
+En esta sección se muestran los **pasos necesarios** para poder crear nuestros **programas en Simplez** y ejecutarlos en la máquina física real
 
 ## Instalación
 
@@ -286,11 +286,40 @@ En esta sección se muestran los pasos necesarios para poder crear nuestros prog
 
 Todo el proceso de instalación está descrito en el apartado "instalación" de [este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)  del tutorial de verilog
 
-Una vez instalado, realizar los pasos indicados en el [apartado configuración](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector), del mismo tutorial
-
-[este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)
+Una vez instalado, realizar los pasos indicados en el [apartado configuración](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector), del mismo tutorial, para configurar la placa icestick
 
 ## Probando ejemplos en Simplez
+
+Para programar y ejecutar nuestros programas en simplez seguiremos los siguientes pasos:
+
+1.** Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo leds_on.asm, presentado en los apartados anteriores
+
+2. **Ensamblar el programa**: Abrimos un terminal en el directorio **simplez-fpga/verilog** y ejecutamos el ensamblador **sasm.py**. Se nos genera el fichero prog.list con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria:
+
+```
+$ python3 sasm.py asm/leds_on.asm 
+Assembler for the SIMPLEZ microprocessor
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated: prog.list
+```
+
+Podemos visualizar el fichero prog.list para comprobar que se ha generado el código máquina:
+
+```
+$ cat prog.list
+203   //-- [000]       LD /VAL ;-- VAL = H'003 
+1FB   //-- [001]       ST /LEDS ;-- LEDS = H'1FB 
+E00   //-- [002]       HALT
+00F   //-- [003][VAL]  DATA H'00F
+
+@1FB  //--             ORG 0x1FB
+000   //-- [1FB][LEDS] DATA H'000
+```
+
+Aquí se muestra un pantallazo en el terminal de mi máquina:
+
+
 
 ## Simulando ejemplos con ssim
 
