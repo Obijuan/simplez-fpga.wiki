@@ -293,20 +293,20 @@ Una vez instalado, realizar los pasos indicados en el [apartado configuración](
 Para programar y ejecutar nuestros programas en simplez seguiremos los siguientes pasos:
 
 1. **Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo leds_on.asm, presentado en los apartados anteriores
-
+ 
 2. **Ensamblar el programa**: Abrimos un terminal en el directorio **simplez-fpga/verilog** y ejecutamos el ensamblador **sasm.py**. Se nos genera el fichero prog.list con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria:
-
-```
+ 
+ ```
 $ python3 sasm.py asm/leds_on.asm 
 Assembler for the SIMPLEZ microprocessor
 Released under the GPL license
 
 OK! Machine code for SIMPLEZ generated: prog.list
-```
-
-Podemos visualizar el fichero **prog.list** para comprobar que se ha generado el código máquina:
-
-```
+ ```
+ 
+ Podemos visualizar el fichero **prog.list** para comprobar que se ha generado el código máquina:
+ 
+ ```
 $ cat prog.list
 203   //-- [000]       LD /VAL ;-- VAL = H'003 
 1FB   //-- [001]       ST /LEDS ;-- LEDS = H'1FB 
@@ -315,34 +315,34 @@ E00   //-- [002]       HALT
 
 @1FB  //--             ORG 0x1FB
 000   //-- [1FB][LEDS] DATA H'000
-```
-
-Aquí se muestra un pantallazo en el terminal de mi máquina:
-
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-1.png)
-
+ ```
+ 
+ Aquí se muestra un pantallazo en el terminal de mi máquina:
+ 
+ ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-1.png)
+ 
 3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que ejecutar el comando:
-
+ 
+ ```
+ $ make sint
 ```
-$ make sint
-```
-
-Se genera el fichero **simplez.bin**, que será el que cargaremos en la tarjeta icestick
-
-4. Cargar el diseño en la FPGA: usando el comando make prog:
-
-```
+ 
+ Se genera el fichero **simplez.bin**, que será el que cargaremos en la tarjeta icestick
+ 
+ 4. Cargar el diseño en la FPGA: usando el comando make prog:
+ 
+ ```
 $ make prog
-```
-En unos 3 segundos la carga estará completada.
-
-5. **Arrancar el terminal de comunicaciones** (gtkterm). Dejarlo configurado para abrir el puerto serie donde está la icestick (/dev/ttyUSB1 por defecto), a la velocidad de 115200 baudios. Lo siguiente es **desactivar la señal DTR**, que es la que usamos para hacer el **reset de simplez**. Desde gtkterm lo hacemos dándole a la **tecla F7**
-
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-gtkterm-1.png)
-
-6. **Ejecución del programa**. Al desactivar el reset, empieza a funcionar simplez, ejecutando las instrucciones que están a partir de la dirección 0. En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
-
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-leds_on-asm-1.png)
+ ```
+ En unos 3 segundos la carga estará completada.
+ 
+ 5. **Arrancar el terminal de comunicaciones** (gtkterm). Dejarlo configurado para abrir el puerto serie donde está la icestick (/dev/ttyUSB1 por defecto), a la velocidad de 115200 baudios. Lo siguiente es **desactivar la señal DTR**, que es la que usamos para hacer el **reset de simplez**. Desde gtkterm lo hacemos dándole a la **tecla F7**
+ 
+ ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-gtkterm-1.png)
+ 
+ 6. **Ejecución del programa**. Al desactivar el reset, empieza a funcionar simplez, ejecutando las instrucciones que están a partir de la dirección 0. En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
+ 
+ ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-leds_on-asm-1.png)
 
 ## Simulando ejemplos con ssim
 
