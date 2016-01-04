@@ -497,6 +497,28 @@ Micro stopped! Halt executed
 
 ## Simulación hardware
 
+La **simulación hardware** de simplez nos sirve para ver su funcionamiento interno, y comprobar si todas las señales digitales se están generando correctamente. Tiene interés si se están haciendo modificaciones a simplez, como por ejemplo añadiendo nuevos periféricos
+
+Seguimos los siguientes pasos:
+
+1. **Ensamblamos el  programa a simular**. Pero en este caso no haremos una simulación funcional, sino ver qué señales se generan en el interior de simplez al ejecutar ese programa.  Usaremos el ejemplo **leds_on.asm**.
+
+```
+$ python3 sasm.py asm/leds_on.asm 
+Assembler for the SIMPLEZ microprocessor
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated: prog.list
+```
+ 
+2. **Lanzamos la simulación**: Ejecutando el siguiente comando:
+```
+$ make sim
+```
+Se nos lanza la simulación y aparece el resultado en el programa gtkwave:
+
+
+
 # Implementación
 ## Entidad símplez
 ## Diagrama de bloques
