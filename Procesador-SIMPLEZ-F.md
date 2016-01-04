@@ -278,9 +278,17 @@ RXDATA    DATA    0  ;-- 511:  Registro de datos
 
 # Manual de uso
 
+En esta sección se muestran los pasos necesarios para poder crear nuestros programas en Simplez y ejecutarlos en la máquina física real
+
 ## Instalación
 
-[Enlace instalación](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)
+**Simplez F** está descrito en **lenguaje Verilog**. Para sintetizarlo necesitamos tener instaladas las herramientas libres: icestorm, Yosys, arachne-pnr, y para simularlo: gtkwave, icarus verilog. También necesitaremos un terminal de comunicaciones serie, como por ejemplo el gtkterm
+
+Todo el proceso de instalación está descrito en el apartado "instalación" de [este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)  del tutorial de verilog
+
+Una vez instalado, realizar los pasos indicados en el [apartado configuración](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector), del mismo tutorial
+
+[este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)
 
 ## Probando ejemplos en Simplez
 
