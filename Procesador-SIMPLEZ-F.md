@@ -522,6 +522,12 @@ Se nos lanza la simulación y aparece el resultado en el programa **gtkwave**:
 En la **simulación hardware** se pueden añadir/quitar señales, para dejar sólo las que nos interesen. En este ejemplo vemos cómo el **contador de programa** toma los valores 0, 1 y 2, ejecutando las 3 instrucciones el programa. También podemos ver cómo en la **señal leds** aparece el valor F (que es el que se ha escrito) y cómo **stop** se pone 1 al final, para indicar que el micro ha ejecutado la instrucción halt
 
 # Implementación
+
+Aunque simplez-F es 100% compatible con el simplez original, su implementación es muy distinta a las mostradas en el libro de texto [1]. Las principales diferencias son:
+
+* Simplez-F es un microcontrolador: toda la memoria y los periféricos están dentro del chip
+* No se usan buses. Los
+
 ## Entidad símplez
 ## Diagrama de bloques
 
