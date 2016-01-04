@@ -329,7 +329,7 @@ E00   //-- [002]       HALT
  
  Se genera el fichero **simplez.bin**, que será el que cargaremos en la tarjeta icestick
  
-4. Cargar el diseño en la FPGA: usando el comando make prog:
+4. **Cargar el diseño en la FPGA**: usando el comando make prog:
  
  ```
 $ make prog
