@@ -316,6 +316,7 @@ Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International Lice
 
 # Enlaces:
 * [Tutorial Verilog: Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki). Aprende a hacer diseños digitales en verilog y sintetizarlos en FPGA usando herramientas libres
+* [FPGA-WARS: explorando el lado libre](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre): Grupo / lista de correo para conocer las últimas noticias, preguntar, compartir y colaborar en el desarrollo de hardware libre reconfigurable
 * [Tarjeta icestick](http://www.latticesemi.com/icestick). Tarjeta entrenadora con FPGA, que funciona con las herramientas libres
 
 # Recopilación de enlaces:
