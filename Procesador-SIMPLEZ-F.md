@@ -497,9 +497,9 @@ Micro stopped! Halt executed
 
 ## Más ejemplos de programación de simplez
 
-Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 del libro de referencia** [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio verilog/asm:
+Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 del libro de referencia** [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio **verilog/asm**:
 
-|Nombre fichero| Descripción
+|Fichero| Descripción
 |--------------|------------
 | [simplez1.asm](https://github.com/Obijuan/simplez-fpga/blob/master/verilog/asm/simplez1.asm) | Ejemplo 1: Suma de dos números
 | [simplez2.asm](https://github.com/Obijuan/simplez-fpga/blob/master/verilog/asm/simplez2.asm) | Ejemplo 2: Suma de los diez primeros terminos de la sucesion de Fibonacci
