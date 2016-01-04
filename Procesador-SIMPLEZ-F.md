@@ -5,6 +5,8 @@
 # Resumen
 Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la **tarjeta Icestick** de Lattice. Además se ha creado un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina y un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente
 
+Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Sin embargo la documentación está hecha para el **sistema operativo GNU/Linux Ubuntu 15.10**, que es el que tiene instalado el autor
+
 # Introducción
 
 **Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores [1]. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
@@ -277,6 +279,8 @@ RXDATA    DATA    0  ;-- 511:  Registro de datos
 # Manual de uso
 
 ## Instalación
+
+[Enlace instalación](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)
 
 ## Probando ejemplos en Simplez
 
