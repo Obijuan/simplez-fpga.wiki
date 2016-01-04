@@ -453,7 +453,7 @@ prog.list loaded into memory!
 >>>
  ```
  
-2. **Ejecutando la primera instrucción**. Con el comando s.step() se ejecuta sólo la primera instrucción y se vuelve a la línea de comandos
+2. **Ejecutando la primera instrucción**. Con el comando **s.step()** se ejecuta sólo la primera instrucción y se vuelve a la línea de comandos
  ```
 >>> s.step()
 Initial state:
@@ -482,7 +482,7 @@ Next: [002] ST /H'006;  [006]=000
  ```
  Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (que es 8) al registro A, por lo que pasa a valer 15 (0xF)
 
-4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar s.run() para que se ejecuten las instrucción desde la actual hasta el final:
+4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar **s.run()** para que se ejecuten las instrucción desde la actual hasta el final:
  ```
 >>> s.run()
 Executing: [002] ST /H'006;  [006]=000
