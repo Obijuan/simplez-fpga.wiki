@@ -526,7 +526,11 @@ En la **simulación hardware** se pueden añadir/quitar señales, para dejar só
 Aunque simplez-F es 100% compatible con el simplez original, su implementación es muy distinta a las mostradas en el libro de texto [1]. Las principales diferencias son:
 
 * Simplez-F es un microcontrolador: toda la memoria y los periféricos están dentro del chip
-* No se usan buses. Los
+* Memoria RAM: Tiene una entrada para datos y otra salida diferente. Por tanto el bus de datos está separado
+* Registro Ai no existe en Simplez-F: no es necesario
+* Acceso de datos a la alu a través de un multiplexor: dependiendo de donde provengan: memoria o periféricos
+* Los nombres de las microórdenes son diferentes
+* NO se usan puertas triestado
 
 ## Entidad símplez
 ## Diagrama de bloques
