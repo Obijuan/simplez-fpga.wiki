@@ -344,7 +344,156 @@ $ make prog
  
  ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-leds_on-asm-1.png)
 
-## Simulando ejemplos con ssim
+## Simulando ejemplos en el PC con ssim
+
+El **simulador ssim** es una clase python que nos permite **cargar un programa en código máquina**, ejecutarlo y observar el resultado. También es posible ejecutar las **instrucciones paso a paso**. Todo se hace en la línea de comandos, usando el intérprete de python en **modo interactivo**. Toda la simulación se hace en el ordenador. Nos permite detectar errores en nuestros programas en simplez, o verificar si funcionan correctamente
+
+### Simplez1.asm: Simulando la suma de dos números
+Es el primer ejemplo de programación de simplez que se encuentra en el libro [1], en el apartado 2.2 del capítulo 2:
+
+```
+        ld /num1
+        add /num2
+        st /suma
+        HALT
+
+num1    DATA H'7
+num2    DATA H'8
+suma    DATA 0
+```
+
+Simularemos el programa y comprobaremos que efectivamente se obtiene el resultado 15 y se almacena en la variable suma.
+
+Seguimos los siguientes pasos:
+1. **Ensamblar el programa**, obteniendo el código máquina en el fichero **prog.list**:
+ 
+ ```
+$ python3 ssim.py asm/simplez1.asm
+ ```
+ 
+2. **Arrancar el simulador**. Usamos el intérprete de python en modo interactivo (o el intérprete avanzado, ipython3):
+ 
+ ```
+$ python3 -i ssim.py
+
+prog.list loaded into memory!
+>>> 
+ ```
+ Se carga el programa prog.list en memoria y nos aparece el prompt de python para introducir comandos
+ 
+3. **Ver el programa cargado**. Ejecutamos el siguiente comando para comprobar las primeras posiciones de memoria:
+ 
+ ```
+>>> s.list()
+[000] LD /H'004;  [004]=007
+[001] ADD /H'005;  [005]=008
+[002] ST /H'006;  [006]=000
+[003] HALT
+[004] ST /H'007;  [007]=000
+[005] ST /H'008;  [008]=000
+[006] ST /H'000;  [000]=204
+[007] ST /H'000;  [000]=204
+[008] ST /H'000;  [000]=204
+[009] ST /H'000;  [000]=204
+>>>
+ ```
+ En la izquierda, entre corchetes aparecen las **direcciones de memoria**. En la siguiente columna la **instrucción en ensamblador** correspondiente al código encontrado (interpretándolo como instrucción, aunque puede ser un dato). Como comentarios aparece el contenido de las posicones de memoria a las que se hace referencia en la instrucción. Así, por ejemplo, en la primera instrucción se carga en el contenido de la dirección 4 en el registro A. En la dirección 4 está almacenado el valor 7 (Se indica como [004]=007)
+
+ 4. **Ver las variables en memoria**. Después de la instrucción HALT se encuentran definidas las variables, cuyas posiciones son 4, 5 y 6. Podemos comprar sus valores iniciales con el comando s.mem(1)  (Siendo 1 el número de bloques de 16 palabras a motrar):
+ ```
+>>> s.mem(1)
+       0   1   2   3   4   5   6   7   8   9   A   B   C   D   E   F
+[000] 204 405 006 E00 007 008 000 000 000 000 000 000 000 000 000 000 
+>>>
+ ```
+ Vemos que los valores iniciales de estas variables, efectivamente son 7, 8 y 0
+
+ 5. **Ejecutar el programa**. Tecleamos el comando **s.run()** para ejecutar el programa hasta que termine:
+ ```
+>>> s.run()
+Initial state:
+PC = H'000
+A = H'000
+Z = 0
+Next: [000] LD /H'004;  [004]=007
+
+Executing: [000] LD /H'004;  [004]=007
+Executing: [001] ADD /H'005;  [005]=008
+Executing: [002] ST /H'006;  [006]=000
+Executing: [003] HALT
+HALT. xopcode: 14
+PC = H'004
+A = H'00F
+Z = 0
+Micro stopped! Halt executed
+>>>
+ ```
+ Al final se muestra el valor de los registros al terminar. El registro A contiene la suma de los dos (15), y el contador de programa (PC) apunta a la dirección 4
+ 
+6. **Comprobar las variables**. Por último comprobamos las variables otra vez, para ver si se ha almacenado el resultado correctamente:
+```
+>>> s.mem(1)
+       0   1   2   3   4   5   6   7   8   9   A   B   C   D   E   F
+[000] 204 405 006 E00 007 008 00F 000 000 000 000 000 000 000 000 000 
+>>>
+```
+ En la dirección 6 se ha guardado correctamente la suma
+
+**Salimos del intérprete** de python **pulsando ctrl-d**
+
+### Simulación paso a paso
+
+Volvemos a cargar el mismo programa del apartado anterior:
+
+1. **Arrancamos el simulador**: igual que antes
+ ```
+$ python3 -i ssim.py
+
+prog.list loaded into memory!
+>>>
+ ```
+ 
+2. **Ejecutando la primera instrucción**. Con el comando s.step() se ejecuta sólo la primera instrucción y se vuelve a la línea de comandos
+ ```
+>>> s.step()
+Initial state:
+PC = H'000
+A = H'000
+Z = 0
+Next: [000] LD /H'004;  [004]=007
+
+Executing: [000] LD /H'004;  [004]=007
+PC = H'001
+A = H'007
+Z = 0
+Next: [001] ADD /H'005;  [005]=008
+>>>
+ ```
+ Vemos el estado inicial de los registros y la instrucción que se va a ejecutar. Luego se ejecuta y se muestra el estado final de los registros. El contador de programa vale 1 (apuntando a la siguiente instrucción). En el registro A se ha cargado el valor 7, que es el que se ha leido de la posición 4
+ 
+3. **Ejecución de la siguiente instrucción**. Repetimos:
+ ```
+>>> s.step()
+Executing: [001] ADD /H'005;  [005]=008
+PC = H'002
+A = H'00F
+Z = 0
+Next: [002] ST /H'006;  [006]=000
+ ```
+ Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (que es 8) al registro A, por lo que pasa a valer 15 (0xF)
+
+4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar s.run() para que se ejecuten las instrucción desde la actual hasta el final:
+ ```
+>>> s.run()
+Executing: [002] ST /H'006;  [006]=000
+Executing: [003] HALT
+HALT. xopcode: 14
+PC = H'004
+A = H'00F
+Z = 0
+Micro stopped! Halt executed
+>>> 
+ ```
 
 ## Simulación hardware
 
