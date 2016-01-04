@@ -497,15 +497,15 @@ Micro stopped! Halt executed
 
 ## Más ejemplos de programación de simplez
 
-Los 5 ejemplos de programación de simplez presentados en el capítulo 2 del libro de referencia [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio verilog/asm:
+Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 del libro de referencia** [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio verilog/asm:
 
 |Nombre fichero| Descripción
 |--------------|------------
-| simplez1.asm | Ejemplo 1: Suma de dos números
-| simplez2.asm | Ejemplo 2: Suma de los diez primeros terminos de la sucesion de Fibonacci
-| simplez3.asm | Ejemplo 3: Suma de cien números almacenados en la memoria (desde la 100 a la 149)
-| simplez4.asm | Ejemplo 4: Intercambio de dos zonas de memoria: (Bloque 100-150 con bloque 200-250)
-| simplez5.asm | Ejemplo 5: Subrutina. Resta de dos numeros
+| [simplez1.asm](https://github.com/Obijuan/simplez-fpga/blob/master/verilog/asm/simplez1.asm) | Ejemplo 1: Suma de dos números
+| [simplez2.asm](https://github.com/Obijuan/simplez-fpga/blob/master/verilog/asm/simplez2.asm) | Ejemplo 2: Suma de los diez primeros terminos de la sucesion de Fibonacci
+| [simplez3.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez3.asm) | Ejemplo 3: Suma de cien números almacenados en la memoria (desde la 100 a la 149)
+| [simplez4.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez4.asm) | Ejemplo 4: Intercambio de dos zonas de memoria: (Bloque 100-150 con bloque 200-250)
+| [simplez5.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez5.asm) | Ejemplo 5: Subrutina. Resta de dos numeros
 
 ## Simulación hardware
 
