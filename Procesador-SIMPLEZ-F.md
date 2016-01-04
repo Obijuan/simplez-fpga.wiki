@@ -292,7 +292,7 @@ Una vez instalado, realizar los pasos indicados en el [apartado configuración](
 
 Para programar y ejecutar nuestros programas en simplez seguiremos los siguientes pasos:
 
-1.** Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo leds_on.asm, presentado en los apartados anteriores
+1. ** Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo leds_on.asm, presentado en los apartados anteriores
 
 2. **Ensamblar el programa**: Abrimos un terminal en el directorio **simplez-fpga/verilog** y ejecutamos el ensamblador **sasm.py**. Se nos genera el fichero prog.list con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria:
 
@@ -304,7 +304,7 @@ Released under the GPL license
 OK! Machine code for SIMPLEZ generated: prog.list
 ```
 
-Podemos visualizar el fichero prog.list para comprobar que se ha generado el código máquina:
+Podemos visualizar el fichero **prog.list** para comprobar que se ha generado el código máquina:
 
 ```
 $ cat prog.list
