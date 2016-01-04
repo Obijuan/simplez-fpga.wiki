@@ -275,10 +275,17 @@ RXDATA    DATA    0  ;-- 511:  Registro de datos
 ```
 
 # Manual de uso
-TODO
+
+## Instalación
+
+## Probando ejemplos en Simplez
+
+## Simulando ejemplos con ssim
+
+## Simulación hardware
 
 # Implementación
-
+## Entidad símplez
 ## Diagrama de bloques
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
