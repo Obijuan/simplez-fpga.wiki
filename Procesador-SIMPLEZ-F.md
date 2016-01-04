@@ -342,7 +342,7 @@ En unos 3 segundos la carga estará completada.
 
 6. **Ejecución del programa**. Al desactivar el reset, empieza a funcionar simplez, ejecutando las instrucciones que están a partir de la dirección 0. En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-1.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-leds_on-asm-1.png)
 
 ## Simulando ejemplos con ssim
 
