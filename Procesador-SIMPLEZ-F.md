@@ -587,6 +587,15 @@ El diagrama de bloques del circuito se muestra a continuación:
 
 Es una transcripción tal cual del código en verilog. Siempre es más intuitivo el esquema que el código
 
+## Recursos
+
+Los **recursos usados** de la FPGA **ICE40HX1K** al sintetizar **simplez-F** se muestran en la siguiente tabla:
+
+| Recurso  | ocupación
+|----------|-----------
+|PIOs      | 12 / 96
+|PLBs      | 91 / 160
+|BRAMs     | 2 / 16
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
