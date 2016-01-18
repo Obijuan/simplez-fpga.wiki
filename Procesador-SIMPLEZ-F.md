@@ -616,9 +616,14 @@ ERROR: NO bootloader
 En el directorio asm hay más ejemplos. Comienzan por el prefijo boot_
 Además, en el directorio list hay ya programas de ejemplo compilados que podemos cargar directamente, para hacer pruebas. Probar:
 
-$ ./sboot.py list/sec1.list
-$ ./sboot.py list/sec2.list
-$ ./sboot.py list/count.list
+* Secuencia 1:
+    $ ./sboot.py list/sec1.list
+
+* Secuencia 2:
+    $ ./sboot.py list/sec2.list
+
+* Contador binario:
+    $ ./sboot.py list/count.list
 
 ## Simulación hardware
 
