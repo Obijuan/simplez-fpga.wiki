@@ -636,6 +636,19 @@ $ ./sboot.py list/sec2.list
 ```
 $ ./sboot.py list/count.list
 ```
+### sboot en modo test
+El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los leds, sin cargarlo de ningun fichero y sin necesidad de tener que ensamblar
+
+Para probarlo hay que poner:
+
+```
+$ ./sboot.py -t 1
+Test!
+Bootloader ready!!!!
+EXECUTING!!!
+
+
+```
 
 ## Simulación hardware
 
