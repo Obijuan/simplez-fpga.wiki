@@ -3,7 +3,7 @@
 [Acceso al repositorio](https://github.com/Obijuan/simplez-fpga)
 
 # Resumen
-Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la **tarjeta Icestick** de Lattice. Además se ha creado un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina y un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente
+Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la **tarjeta Icestick** de Lattice. Además se ha creado un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
 
 Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Sin embargo la documentación está hecha para el **sistema operativo GNU/Linux Ubuntu 15.10**, que es el que tiene instalado el autor
 
