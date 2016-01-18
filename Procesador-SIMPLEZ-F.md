@@ -611,6 +611,15 @@ Initial address: H'040
 ERROR: NO bootloader
 ```
 
+### Más ejemplos
+
+En el directorio asm hay más ejemplos. Comienzan por el prefijo boot_
+Además, en el directorio list hay ya programas de ejemplo compilados que podemos cargar directamente, para hacer pruebas. Probar:
+
+$ ./sboot.py list/sec1.list
+$ ./sboot.py list/sec2.list
+$ ./sboot.py list/count.list
+
 ## Simulación hardware
 
 La **simulación hardware** de simplez nos sirve para ver su funcionamiento interno, y comprobar si todas las señales digitales se están generando correctamente. Tiene interés si se están haciendo modificaciones a simplez, como por ejemplo añadiendo nuevos periféricos
