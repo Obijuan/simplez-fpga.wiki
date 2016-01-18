@@ -509,6 +509,107 @@ Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 d
 | [simplez4.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez4.asm) | Ejemplo 4: Intercambio de dos zonas de memoria: (Bloque 100-150 con bloque 200-250)
 | [simplez5.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez5.asm) | Ejemplo 5: Subrutina. Resta de dos numeros
 
+## Bootloader y Cargador sboot
+
+Para **facilitar la carga de programa**s en simplez, y sobre todo, para  **comprender mejor** cómo funcionan los **microcontroladores reales**, se ha creado un **Bootloader** en simplez. Está programado en ensamblador de simplez y se almacena a partir de la dirección 0. Ocupa 60 palabras de memoria
+
+Una vez cargado, al arrancar simplez se ejecuta este bootloader, que envía un dato al PC por el puerto serie para indicar que está listo. Desde el PC, con el programa sboot, se envía el programa en código máquina que se quiere cargar en simplez. Es muy importante que este  programa empiece a partir de la dirección h'40 (porque antes se encuentra el propio bootloader). El bootloader recibe las palabras del programa y las almacena en memoria. Al terminar le pasa el control al nuevo programa cargado.
+
+Este proceso es muy rápido, lo que nos permite cargar y ejecutar programas en simplez, todas las veces que queramos
+
+### Grabando el bootloader
+
+Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conocemos:
+
+* **Ensamblar el bootloader**: 
+```
+$ ./sasm.py asm/boot.asm 
+Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: prog.list
+Size:   60 words
+  Code: 50 words
+  data: 10 words
+```
+
+* **Sintetizar**:
+    $ make sint
+
+* **Cargar en la FPGA**:
+    $ make prog
+
+El sistema se queda listo para cargar programas a través de **sboot**
+
+### Ejemplo: boot_02_sec1.asm
+
+Este es un ejemplo de programa que se puede cargar con sboot. **¡¡Importante!!** el programa debe comenzar a partir de la **dirección h'40**. El programa reproduce una secuencia de 2 estados en los leds:
+
+```
+;-- Acceso a los perifericos
+leds    EQU 507
+
+;-- Comienzo del programa:
+;-- Direccion h'40: para cargarlo con el bootloader
+        org h'40
+
+loop    LD /val1    ;-- Valor secuencia 1
+        ST /leds
+        Wait
+        ld /val2    ;-- Valor secuencia 2
+        st /leds
+        wait
+        BR /loop
+
+val1     DATA h'9
+val2     DATA h'6
+
+END
+```
+
+Se ensambla normalmente. En vez de grabarlo en el fichero prog.list lo haremos en **sec1.list**:
+
+```
+$ ./sasm.py asm/boot_02_sec1.asm -o sec1.list
+Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: sec1.list
+Size:   9 words
+  Code: 7 words
+  data: 2 words
+```
+
+### Carga de programas con sboot
+
+Para cargar el ejemplo anterior en simplez ejecutamos:
+
+(**NOTA:** Tenemos que tener instalada la biblioteca python3-serial)
+
+```
+$ ./sboot.py sec1.list
+File: sec1.list
+Size: 9 words
+Initial address: H'040
+Bootloader ready!!!!
+EXECUTING!!!
+```
+
+En menos de 1 segundo tenemos el programa cargado y veremos cómo parpadean los leds
+
+Si no hubiésemos grabado el bootloader, obtendríamos el siguiente **mensaje de error**:
+
+```$ ./sboot.py sec1.list
+File: sec1.list
+Size: 9 words
+Initial address: H'040
+ERROR: NO bootloader
+'''
+
 ## Simulación hardware
 
 La **simulación hardware** de simplez nos sirve para ver su funcionamiento interno, y comprobar si todas las señales digitales se están generando correctamente. Tiene interés si se están haciendo modificaciones a simplez, como por ejemplo añadiendo nuevos periféricos
