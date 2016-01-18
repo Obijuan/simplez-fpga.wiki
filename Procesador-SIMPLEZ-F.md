@@ -603,12 +603,13 @@ En menos de 1 segundo tenemos el programa cargado y veremos cómo parpadean los 
 
 Si no hubiésemos grabado el bootloader, obtendríamos el siguiente **mensaje de error**:
 
-```$ ./sboot.py sec1.list
+```
+$ ./sboot.py sec1.list
 File: sec1.list
 Size: 9 words
 Initial address: H'040
 ERROR: NO bootloader
-'''
+```
 
 ## Simulación hardware
 
