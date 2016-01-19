@@ -44,6 +44,8 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 * **Modo depuración**: Se configura en la síntesis. Permite conectar el registro A directamente al puerto de los leds, de forma que los 4 bits menos significativos se muestren en los leds. Muy útil para depurar
 * **Velocidad de comunicación configurable**: La comunicación la pantalla y teclado se hace a la velocidad de 115200 baudios, pero es configurable mediante un parámetro en la síntesis
 * **Pines**: El chip tiene los siguietes pines: clk, rstn, rx, tx, leds(4 bits), stop
+* **Frecuencia**: Nominal: 12Mhz (reloj en la icestick). Es la velocidad de funcionamiento normal
+* **Frecuencia máxima**: 56Mhz (calculado con la herramienta icetime)
 
 # FPGA y herramientas libres
 
@@ -739,6 +741,21 @@ Los **recursos usados** de la FPGA **ICE40HX1K** al sintetizar **simplez-F** se 
 |PIOs      | 12 / 96
 |PLBs      | 91 / 160
 |BRAMs     | 2 / 16
+
+## Análisis de tiempo
+
+La **frecuencia máxima de funcionamiento **de simplez de puede calcular con la herramienta **icetime** (que forma parte de las icetools). Para calcular la frecuecia máxima ejecutamos:
+
+```
+$ make time
+[...]
+icetime -mtr simplez.rpt simplez.asc
+// Reading input .asc file..
+// Reading 1k chipdb file..
+// Creating timing netlist..
+// Timing estimate: 17.84 ns (56.06 MHz)
+```
+Se genera el fichero **simplez.rpt** con el informe de tiempos y caminos críticos. Para esta implementación de simplez se obtiene una **frecuencia máxima de 56MHZ**
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
