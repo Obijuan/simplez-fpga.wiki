@@ -7,6 +7,9 @@ Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPG
 
 Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Sin embargo la documentación está hecha para el **sistema operativo GNU/Linux Ubuntu 15.10**, que es el que tiene instalado el autor
 
+# VideoBlog
+TODO
+
 # Introducción
 
 **Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores [1]. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
