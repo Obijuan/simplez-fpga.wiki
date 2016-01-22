@@ -648,7 +648,38 @@ $ ./sboot.py -t 1
 Test!
 Bootloader ready!!!!
 EXECUTING!!!
+```
 
+### sboot en modo interactivo
+Para probar programas en simplez que se comunican con el PC (que usan el teclado y la pantalla de simplez), utilizamos el modo interactivo de sboot.  En este modo, sboot carga el programa en la RAM de simplez y se convierte en un terminal: todo lo que escribamos se enviará a simplez y todo lo recibido de simplez se mostrará en pantalla
+
+Como ejemplo probaremos el programa de eco. Primero lo ensamblamos:
+
+```
+$ ./sasm.py asm/boot_06_echo.asm -o eco.list
+Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: eco.list
+Size:   17 words
+  Code: 15 words
+  data: 2 words
+```
+y ahora lo cargamos en modo interactivo. Usamos la **opción -i**:
+
+```
+$ ./sboot.py -i eco.list
+File: eco.list
+Size: 17 words
+Initial address: H'040
+Bootloader ready!!!!
+EXECUTING!!!
+Entering the interactive mode...
+Press CTRL-D to exit
+
+hola como estas....  :-)
 
 ```
 
