@@ -9,6 +9,8 @@ Todas las herramientas son **libres y multiplataforma**, por lo que se podría u
 
 # VideoBlog
 
+Pulsa en la imagen para acceder al **vídeo en youtube**
+
 [![Click to see the youtube video](http://img.youtube.com/vi/_3sWETbaDig/0.jpg)](https://www.youtube.com/watch?v=_3sWETbaDig)
 
 # Introducción
