@@ -8,7 +8,8 @@ Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPG
 Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Sin embargo la documentación está hecha para el **sistema operativo GNU/Linux Ubuntu 15.10**, que es el que tiene instalado el autor
 
 # VideoBlog
-TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi/_3sWETbaDig/0.jpg)](https://www.youtube.com/watch?v=_3sWETbaDig)
 
 # Introducción
 
