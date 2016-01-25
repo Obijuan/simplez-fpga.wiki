@@ -825,6 +825,7 @@ $ scons time
 ```
 $ scons -c
 ```
+Las **reglas de construcción** se encuentran en el fichero **Sconstruc**
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
