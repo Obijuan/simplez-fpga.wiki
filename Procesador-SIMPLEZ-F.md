@@ -794,6 +794,38 @@ icetime -mtr simplez.rpt simplez.asc
 ```
 Se genera el fichero **simplez.rpt** con el informe de tiempos y caminos críticos. Para esta implementación de simplez se obtiene una **frecuencia máxima de 56MHZ**
 
+# Simulación / Síntesis con SCONS
+
+En la versión 1.2 de simplez, se ha incluido soporte para la síntesis / simulación usando [SCONS](http://scons.org/). Es muy alfa todavía. Scons es una herramienta similar a make, pero más moderna
+
+Scons se **instala** con el siguiente comando:
+
+```
+$ sudo apt-get install scons
+```
+
+* Para **sintetizar**, ejecutamos:
+
+```
+$ scons
+```
+
+* Para **simular**:
+
+```
+$ scons sim
+```
+
+* Para obtener el **análisis de tiempos**:
+```
+$ scons time
+```
+
+* Para **hacer limpieza** (equivalente a make clean):
+```
+$ scons -c
+```
+
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
