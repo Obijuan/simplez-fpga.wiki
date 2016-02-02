@@ -412,13 +412,13 @@ Seguimos los siguientes pasos:
 1. **Ensamblar el programa**, obteniendo el código máquina en el fichero **prog.list**:
  
  ```
-$ ./sasm.py asm/simplez1.asm
+$ sasm asm/simplez1.asm
  ```
  
-2. **Arrancar el simulador**. Usamos el intérprete de python en modo interactivo (o el intérprete avanzado, ipython3):
+2. **Arrancar el simulador**. El programa se encuentra en el directorio toolchain-simplez. Usamos el intérprete de python en modo interactivo (o el intérprete avanzado, ipython3):
  
  ```
-$ python3 -i ssim.py
+$ python3 -i toolchain-simplez/ssim.py
 
 prog.list loaded into memory!
 >>> 
@@ -491,7 +491,7 @@ Volvemos a cargar el mismo programa del apartado anterior:
 
 1. **Arrancamos el simulador**: igual que antes
  ```
-$ python3 -i ssim.py
+$ python3 -i toolchain-simplez/ssim.py
 
 prog.list loaded into memory!
 >>>
@@ -555,7 +555,7 @@ Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 d
 
 Para **facilitar la carga de programa**s en simplez, y sobre todo, para  **comprender mejor** cómo funcionan los **microcontroladores reales**, se ha creado un **Bootloader** en simplez. Está programado en ensamblador de simplez y se almacena a partir de la dirección 0. Ocupa 60 palabras de memoria
 
-Una vez cargado, al arrancar simplez se ejecuta este bootloader, que envía un dato al PC por el puerto serie para indicar que está listo. Desde el PC, con el programa sboot, se envía el programa en código máquina que se quiere cargar en simplez. Es muy importante que este  programa empiece a partir de la dirección h'40 (porque antes se encuentra el propio bootloader). El bootloader recibe las palabras del programa y las almacena en memoria. Al terminar le pasa el control al nuevo programa cargado.
+Una vez cargado, al arrancar simplez se ejecuta este bootloader, que envía un dato al PC por el puerto serie para indicar que está listo. Desde el PC, con el programa **sboot** (parte de toolchain-simplez), se envía el programa en código máquina que se quiere cargar en simplez. Es muy importante que este  programa empiece a partir de la dirección h'40 (porque antes se encuentra el propio bootloader). El bootloader recibe las palabras del programa y las almacena en memoria. Al terminar le pasa el control al nuevo programa cargado.
 
 Este proceso es muy rápido, lo que nos permite cargar y ejecutar programas en simplez, todas las veces que queramos
 
@@ -565,7 +565,7 @@ Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conoc
 
 * **Ensamblar el bootloader**: 
 ```
-$ ./sasm.py asm/boot.asm 
+$ sasm asm/boot.asm 
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
@@ -578,10 +578,10 @@ Size:   60 words
 ```
 
 * **Sintetizar**:
-    $ make sint
+    $ scons
 
 * **Cargar en la FPGA**:
-    $ make prog
+    $ iceprog simplez.bin
 
 El sistema se queda listo para cargar programas a través de **sboot**
 
@@ -614,7 +614,7 @@ END
 Se ensambla normalmente. En vez de grabarlo en el fichero prog.list lo haremos en **sec1.list**:
 
 ```
-$ ./sasm.py asm/boot_02_sec1.asm -o sec1.list
+$ sasm asm/boot_02_sec1.asm -o sec1.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
@@ -633,7 +633,7 @@ Para cargar el ejemplo anterior en simplez ejecutamos:
 (**NOTA:** Tenemos que tener instalada la biblioteca python3-serial)
 
 ```
-$ ./sboot.py sec1.list
+$ sboot sec1.list
 File: sec1.list
 Size: 9 words
 Initial address: H'040
@@ -646,7 +646,7 @@ En menos de 1 segundo tenemos el programa cargado y veremos cómo parpadean los 
 Si no hubiésemos grabado el bootloader, obtendríamos el siguiente **mensaje de error**:
 
 ```
-$ ./sboot.py sec1.list
+$ sboot sec1.list
 File: sec1.list
 Size: 9 words
 Initial address: H'040
@@ -660,17 +660,17 @@ Además, en el directorio list hay ya programas de ejemplo compilados que podemo
 
 * Secuencia 1:
 ```
-$ ./sboot.py list/sec1.list
+$ sboot list/sec1.list
 ```
 
 * Secuencia 2:
 ```
-$ ./sboot.py list/sec2.list
+$ sboot list/sec2.list
 ```
 
 * Contador binario:
 ```
-$ ./sboot.py list/count.list
+$ sboot list/count.list
 ```
 ### sboot en modo test
 El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los leds, sin cargarlo de ningun fichero y sin necesidad de tener que ensamblar
@@ -678,7 +678,7 @@ El programa sboot tiene un **modo de test**, en el que se carga un programa que 
 Para probarlo hay que poner:
 
 ```
-$ ./sboot.py -t 1
+$ sboot -t 1
 Test!
 Bootloader ready!!!!
 EXECUTING!!!
@@ -690,7 +690,7 @@ Para probar programas en simplez que se comunican con el PC (que usan el teclado
 Como ejemplo probaremos el programa de eco. Primero lo ensamblamos:
 
 ```
-$ ./sasm.py asm/boot_06_echo.asm -o eco.list
+$ sasm asm/boot_06_echo.asm -o eco.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
@@ -704,7 +704,7 @@ Size:   17 words
 y ahora lo cargamos en modo interactivo. Usamos la **opción -i**:
 
 ```
-$ ./sboot.py -i eco.list
+$ sboot -i eco.list
 File: eco.list
 Size: 17 words
 Initial address: H'040
@@ -726,7 +726,7 @@ Seguimos los siguientes pasos:
 1. **Ensamblamos el  programa a simular**. Pero en este caso no haremos una simulación funcional, sino ver qué señales se generan en el interior de simplez al ejecutar ese programa.  Usaremos el ejemplo **leds_on.asm**.
 
 ```
-$ python3 sasm.py asm/leds_on.asm 
+$ sasm asm/leds_on.asm 
 Assembler for the SIMPLEZ microprocessor
 Released under the GPL license
 
@@ -735,7 +735,7 @@ OK! Machine code for SIMPLEZ generated: prog.list
  
 2. **Lanzamos la simulación**: Ejecutando el siguiente comando:
 ```
-$ make sim
+$ scons sim
 ```
 Se nos lanza la simulación y aparece el resultado en el programa **gtkwave**:
 
@@ -812,7 +812,7 @@ Los **recursos usados** de la FPGA **ICE40HX1K** al sintetizar **simplez-F** se 
 La **frecuencia máxima de funcionamiento **de simplez de puede calcular con la herramienta **icetime** (que forma parte de las icetools). Para calcular la frecuecia máxima ejecutamos:
 
 ```
-$ make time
+$ scons time
 [...]
 icetime -mtr simplez.rpt simplez.asc
 // Reading input .asc file..
@@ -822,32 +822,7 @@ icetime -mtr simplez.rpt simplez.asc
 ```
 Se genera el fichero **simplez.rpt** con el informe de tiempos y caminos críticos. Para esta implementación de simplez se obtiene una **frecuencia máxima de 56MHZ**
 
-# Simulación / Síntesis con SCONS
-
-En la versión 1.2 de simplez, se ha incluido soporte para la síntesis / simulación usando [SCONS](http://scons.org/). Es muy alfa todavía. Scons es una herramienta similar a make, pero más moderna
-
-Scons se **instala** con el siguiente comando:
-
-```
-$ sudo apt-get install scons
-```
-
-* Para **sintetizar**, ejecutamos:
-
-```
-$ scons
-```
-
-* Para **simular**:
-
-```
-$ scons sim
-```
-
-* Para obtener el **análisis de tiempos**:
-```
-$ scons time
-```
+# Más sobre scons
 
 * Para **hacer limpieza** (equivalente a make clean):
 ```
