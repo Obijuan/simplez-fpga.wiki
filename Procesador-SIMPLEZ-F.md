@@ -300,6 +300,12 @@ Las instrucciones de instalación se han probado en una máquina **Ubuntu/Linux 
 
 * **Configurar la placa Icestick**: Una vez instalado, realizar los pasos indicados en el [apartado configuración](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector), del mismo tutorial, para configurar la placa icestick
 
+* **Instalar scons***. Es la herramienta usada para la gestión de la síntesis. En la versión 1.2 se usaba make, pero se ha sustituido por scons que es más moderna
+
+```
+$ sudo apt-get install scons
+```
+
 * **Instalar el ensamblador de simplez**, junto al resto de utilidades:
     ```
 $ pip3 install toolchain-simplez
