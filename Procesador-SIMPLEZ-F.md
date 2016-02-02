@@ -314,6 +314,7 @@ $ pip3 install --user toolchain-simplez
 $ git clone https://github.com/Obijuan/simplez-fpga
     ```
 * **Entrar en el directorio raiz del proyecto**:
+    
     ```
 $ cd simplez-fpga
     ```
