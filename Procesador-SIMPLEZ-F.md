@@ -11,7 +11,7 @@ Todas las herramientas son **libres y multiplataforma**, por lo que se podría u
 
 Pulsa en la imagen para acceder al **vídeo en youtube**. Es el videoblog del **24-Enero-2016**
 
-Este vídeo se corresponde con la [versión 1.2](https://github.com/Obijuan/simplez-fpga/releases/tag/V1.2) de este proyecto. Las instrucciones de la wiki contienen información más actual (y lo que se comenta en el vídeo está desactualizado)
+Este vídeo se corresponde con la [versión 1.2](https://github.com/Obijuan/simplez-fpga/releases/tag/V1.2) de este proyecto. **Las instrucciones de la wiki contienen información más actual** (y lo que se comenta en el vídeo está desactualizado)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/_3sWETbaDig/0.jpg)](https://www.youtube.com/watch?v=_3sWETbaDig)
 
