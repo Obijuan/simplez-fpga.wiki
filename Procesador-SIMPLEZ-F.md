@@ -384,7 +384,7 @@ Seguimos los siguientes pasos:
 1. **Ensamblar el programa**, obteniendo el código máquina en el fichero **prog.list**:
  
  ```
-$ ./ssim.py asm/simplez1.asm
+$ ./sasm.py asm/simplez1.asm
  ```
  
 2. **Arrancar el simulador**. Usamos el intérprete de python en modo interactivo (o el intérprete avanzado, ipython3):
