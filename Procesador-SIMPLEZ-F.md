@@ -294,11 +294,18 @@ En esta sección se muestran los **pasos necesarios** para poder crear nuestros 
 
 ## Instalación
 
-**Simplez F** está descrito en **lenguaje Verilog**. Para sintetizarlo necesitamos tener instaladas las herramientas libres: icestorm, Yosys, arachne-pnr, y para simularlo: gtkwave, icarus verilog. También necesitaremos un terminal de comunicaciones serie, como por ejemplo el gtkterm
+* **Instalar las herramientas de síntesis en FPGA**. Simplez F está descrito en **lenguaje Verilog**. Para sintetizarlo necesitamos tener instaladas las herramientas libres: icestorm, Yosys, arachne-pnr, y para simularlo: gtkwave, icarus verilog. Todo el proceso de instalación está descrito en el apartado "instalación" de [este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)  del tutorial de verilog
 
-Todo el proceso de instalación está descrito en el apartado "instalación" de [este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)  del tutorial de verilog
+* **Configurar la placa Icestick**: Una vez instalado, realizar los pasos indicados en el [apartado configuración](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector), del mismo tutorial, para configurar la placa icestick
 
-Una vez instalado, realizar los pasos indicados en el [apartado configuración](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector), del mismo tutorial, para configurar la placa icestick
+* **Instalar el ensamblador de simplez**, junto al resto de utilidades:
+```
+$ pip3 install toolchain-simplez
+```
+También es posible instalarso sin privilegios de root. En ese caso hay que ejecutar:
+```
+$ pip3 install --user toolchain-simplez
+```
 
 ## Probando ejemplos en Simplez
 
