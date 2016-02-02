@@ -828,7 +828,7 @@ Se genera el fichero **simplez.rpt** con el informe de tiempos y caminos crític
 ```
 $ scons -c
 ```
-Las **reglas de construcción** se encuentran en el fichero **Sconstruc**
+Las **reglas de construcción** se encuentran en el fichero **Sconstruct**
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
