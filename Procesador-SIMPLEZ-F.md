@@ -367,23 +367,24 @@ El ensamblador también nos informa del tamaño del programa en palabras, y cual
 3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que ejecutar el comando:
  
  ```
- $ make sint
+ $ scons
 ```
  
  Se genera el fichero **simplez.bin**, que será el que cargaremos en la tarjeta icestick
  
-4. **Cargar el diseño en la FPGA**: usando el comando make prog:
+4. **Cargar el diseño en la FPGA**: usando la herramienta **iceprog**:
  
  ```
-$ make prog
+$ iceprog simplez.bin
  ```
  En unos 3 segundos la carga estará completada.
  
-5. **Arrancar el terminal de comunicaciones** (gtkterm). Dejarlo configurado para abrir el puerto serie donde está la icestick (/dev/ttyUSB1 por defecto), a la velocidad de 115200 baudios. Lo siguiente es **desactivar la señal DTR**, que es la que usamos para hacer el **reset de simplez**. Desde gtkterm lo hacemos dándole a la **tecla F7**
- 
- ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-gtkterm-1.png)
- 
-6. **Ejecución del programa**. Al desactivar el reset, empieza a funcionar simplez, ejecutando las instrucciones que están a partir de la dirección 0. En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
+5. **Activar el reset**. El reset de simplez está conectado a la señal DTR del puerto serie, de forma que desde el PC podemos reiniciar a simplez siempre que queramos. Ejecutando el programa sreset hacemos un reset de simplez, por lo que el programa empezará a funcionar
+
+    ```
+$ sreset
+    ```
+    En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
  
  ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-leds_on-asm-1.png)
 
