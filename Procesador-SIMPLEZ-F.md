@@ -379,7 +379,7 @@ $ iceprog simplez.bin
  ```
  En unos 3 segundos la carga estará completada.
  
-5. **Activar el reset**. El reset de simplez está conectado a la señal DTR del puerto serie, de forma que desde el PC podemos reiniciar a simplez siempre que queramos. Ejecutando el programa sreset hacemos un reset de simplez, por lo que el programa empezará a funcionar
+5. **Activar el reset**. El reset de simplez está conectado a la señal DTR del puerto serie, de forma que desde el PC podemos reiniciar a simplez siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de simplez, por lo que el programa empezará a funcionar
 
     ```
 $ sreset
