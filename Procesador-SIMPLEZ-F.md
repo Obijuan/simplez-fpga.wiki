@@ -302,9 +302,9 @@ Las instrucciones de instalación se han probado en una máquina **Ubuntu/Linux 
 
 * **Instalar scons***. Es la herramienta usada para la gestión de la síntesis. En la versión 1.2 se usaba make, pero se ha sustituido por scons que es más moderna
 
-```
+    ```
 $ sudo apt-get install scons
-```
+    ```
 
 * **Instalar el ensamblador de simplez**, junto al resto de utilidades:
     ```
