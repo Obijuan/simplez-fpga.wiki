@@ -331,10 +331,10 @@ Para programar y ejecutar nuestros programas en simplez seguiremos los siguiente
 
 1. **Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo leds_on.asm, presentado en los apartados anteriores
  
-2. **Ensamblar el programa**: Abrimos un terminal en el directorio **simplez-fpga/verilog** y ejecutamos el ensamblador **sasm.py**. Se nos genera el fichero prog.list con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria:
+2. **Ensamblar el programa**: Desde el directorio raiz del proyecto ensamblamos con el comando **sasm** (que es parte de las **toolchain-simplez**). Se nos genera el fichero **prog.list** con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria:
  
  ```
-$ ./sasm.py asm/leds_on.asm 
+$ sasm asm/leds_on.asm 
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
