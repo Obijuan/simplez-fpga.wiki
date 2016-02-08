@@ -325,6 +325,21 @@ $ git clone https://github.com/Obijuan/simplez-fpga
 $ cd simplez-fpga
     ```
 
+## Resaltado de sintáxis para Simplez en Atom
+
+Los programas en ensamblador de Símplez se pueden ver mejor si usamos un **resaltado de sintáxis**. Esto se consigue instalando [el paquete simplez-asm](https://atom.io/packages/simplez-asm) en el [editor Atom](https://atom.io/).
+
+Seguir los siguientes pasos:
+* Ir a las preferencias: Edit/preferences
+* Pinchar en el boton de intalar paquetes
+* Buscar "simplez"
+* Seleccionar el paquete simplez-asm e instalarlo
+* Al abrir un fichero .asm para simplez lo veremos resaltado
+
+Aquí se muestra un ejemplo:
+
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/atom-simplez-grammar-1.png)
+
 ## Probando ejemplos en Simplez
 
 Para programar y ejecutar nuestros programas en simplez seguiremos los siguientes pasos:
