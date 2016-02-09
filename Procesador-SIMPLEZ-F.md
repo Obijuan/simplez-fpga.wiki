@@ -580,16 +580,16 @@ Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conoc
 
 * **Ensamblar el bootloader**: 
 ```
-$ sasm asm/boot.asm 
+$ sasm asm/boot/src/boot.asm 
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
 OK! Machine code for SIMPLEZ generated
 
 File: prog.list
-Size:   60 words
-  Code: 50 words
-  data: 10 words
+Size:   63 words
+  Code: 54 words
+  data: 9 words
 ```
 
 * **Sintetizar**:
@@ -731,6 +731,13 @@ Press CTRL-D to exit
 hola como estas....  :-)
 
 ```
+## Inicializando un programa
+
+Mediante la utilidad **sreset** hacemos un reset de simplez y se vuelve a ejecutar el programa que estuviese cargado:
+
+    $ sreset
+
+Si lo que tenemos es el programa bootloader cargado, al hacer reset se vuelve a ejecutar. Si al cabo de 0.5 segundos no ha recibido ningún carácter (esto quiere decir que sboot no se ha ejecutado) entonces salta a la dirección h'40, donde está el programa previamente cargado
 
 ## Simulación hardware
 
