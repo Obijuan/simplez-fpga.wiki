@@ -5,17 +5,9 @@
 [Acceso al repositorio](https://github.com/Obijuan/simplez-fpga)
 
 # Resumen
-Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la **tarjeta Icestick** de Lattice. Además se ha creado un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
+Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Además se ha creado un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
 
-Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Sin embargo la documentación está hecha para el **sistema operativo GNU/Linux Ubuntu 15.10**, que es el que tiene instalado el autor
-
-# VideoBlog
-
-Pulsa en la imagen para acceder al **vídeo en youtube**. Es el videoblog del **24-Enero-2016**
-
-Este vídeo se corresponde con la [versión 1.2](https://github.com/Obijuan/simplez-fpga/releases/tag/V1.2) de este proyecto. **Las instrucciones de la wiki contienen información más actual** (y lo que se comenta en el vídeo está desactualizado)
-
-[![Click to see the youtube video](http://img.youtube.com/vi/_3sWETbaDig/0.jpg)](https://www.youtube.com/watch?v=_3sWETbaDig)
+Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Los pantallazos de esta documentación están hechos para el **sistema operativo GNU/Linux Ubuntu 16.04.3 LTS**, que es el que tiene instalado el autor
 
 # Introducción
 
