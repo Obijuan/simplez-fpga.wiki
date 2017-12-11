@@ -41,11 +41,11 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 
 * **Microcontrolador**: En vez de una cpu aislada, **Simplez-F es un microcontrolador** que incorpora una cpu de simplez, la memoria y los periféricos todo dentro del mismo chip (que es la FPGA). Hacia el exterior NO salen buses de datos ni direcciones, ya que todo está dentro (SoC)
 * **Compatibilidad**: 100% compatible hacia atrás con Simplez: Todos los programas escritos para simplez funcionan en simplez-F sin hacer modificaciones
-* **Instrucciones**: Todas las de simplez más una nueva: WAIT, que realiza una pausa de 200ms (aunque es un parámetro que se puede modificar al sintetizar). 
-* **Periféricos**: Los mismos que simplez más un puerto de 4 bits conectado a 4 leds. Esto permite que los programan envíen notificaciones por los leds. La programación se hace más amena con leds :-)
-* **Modo depuración**: Se configura en la síntesis. Permite conectar el registro A directamente al puerto de los leds, de forma que los 4 bits menos significativos se muestren en los leds. Muy útil para depurar
+* **Instrucciones**: Todas las de simplez más una nueva: **WAIT**, que realiza una pausa de 200ms (aunque es un parámetro que se puede modificar al sintetizar). 
+* **Periféricos**: Los mismos que simplez más un puerto de 8 bits conectado a 8 leds. Esto permite que los programan envíen notificaciones por los leds. La programación se hace más amena con leds :-)
+* **Modo depuración**: Se configura en la síntesis. Permite conectar el registro A directamente al puerto de los leds, de forma que los 8 bits menos significativos se muestren en los leds. Muy útil para depurar
 * **Velocidad de comunicación configurable**: La comunicación la pantalla y teclado se hace a la velocidad de 115200 baudios, pero es configurable mediante un parámetro en la síntesis
-* **Pines**: El chip tiene los siguietes pines: clk, rstn, rx, tx, leds(4 bits), stop
+* **Pines**: El chip tiene los siguietes pines: clk, rstn, rx, tx, leds(8 bits), stop
 * **Frecuencia**: Nominal: 12Mhz (reloj en la icestick). Es la velocidad de funcionamiento normal
 * **Frecuencia máxima**: 56Mhz (calculado con la herramienta icetime)
 
