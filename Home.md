@@ -1,4 +1,4 @@
-![Simplez F, con su carcasa impresa en 3D :-)](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icestick-simplez-2.png)
+# Procesador SIMPLEZ F
 
 [Acceso al repositorio](https://github.com/Obijuan/simplez-fpga)
 
