@@ -403,7 +403,7 @@ $ sreset
     ```
     En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
  
- ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-leds_on-asm-1.png)
+ ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/simplez-leds_on-asm-1.png)
 
 ## Simulando ejemplos en el PC con ssim
 
