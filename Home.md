@@ -23,6 +23,7 @@
   * [Directivas del ensamblador](https://github.com/Obijuan/simplez-fpga/wiki#directivas-del-ensamblador)
 * [Ejemplos "Hola mundo" de programación](https://github.com/Obijuan/simplez-fpga/wiki#ejemplos-hola-mundo-de-programaci%C3%B3n)
   * [leds_on.asm: Encender todos los leds](https://github.com/Obijuan/simplez-fpga/wiki#leds_onasm-encender-todos-los-leds)
+  * [sec.asm: Secuencia de 2 estados por los LEDs](https://github.com/Obijuan/simplez-fpga/wiki#secasm-secuencia-de-2-estados-por-los-leds)
 
 # Resumen
 Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Además se ha creado la [Toolchain-Simplez](https://pypi.python.org/pypi/toolchain-simplez/0.0.12), que contiene un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
@@ -205,7 +206,7 @@ val  DATA H'FF   ;-- Valor a sacar por los leds
 LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
 ```
 
-### sec.asm: Secuencia de 2 estados por los leds
+## sec.asm: Secuencia de 2 estados por los leds
 
 Este ejemplo envía **2 valores diferentes** al puerto de los **leds**. Cada valor hace que se enciendan 2 leds. Los valores se van alternando uno a continuación del otro. Se usa la **instrucción WAIT** para hacer una pausa de 200ms
 
