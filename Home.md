@@ -63,20 +63,11 @@ Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimie
 
 # Materiales
 
-Los **componentes** para materializar simplez-F son:
+Para **materializar a Simplez-F** sólo se necesita disponer de una placa con una **FPGA libre**, de la **familia ICE40** de Lattice, y un ordenador con cualquier sistema operativo (GNU/Linux, Mac, Windows). [En este tutorial se describen varias de estas placas con FPGAs](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-3:-La-Icezum-Alhambra-y-otras-placas-con-FPGAs-libres), donde se podría meter Simplez-F
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/materials.png)
+En esta documentación se está usando la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), que se puede conseguir a través de [AlhambraBits](https://alhambrabits.com/buy/)
 
-|   Componente  | Descripción   
-|---------|----------
-| [Tarjeta Icestick](http://www.latticesemi.com/icestick)  |  Tiene la FPGA ICE40HX1K de lattice, 4 leds rojos, 1 verde y conversor USB-serie
-| Cable extensor de USB  | (opcional) Para conectar la icestick más fácilmente al ordenador
-| Parte inferior carcasa | (opcional) Impresa en 3D. [Modelo 3D](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)
-| Parte superior carcasa | (opcional) Impresa en 3D. [Modelo 3D](https://github.com/Obijuan/3D-parts/wiki/Carcasa-para-placa-FPGA-Icestick)
-
-El **componente principal es la tarjeta icestick**, que además de la FPGA ICE40HX1K de lattice incluye 4 leds rojos, 1 verde y la conversión USB serie
-
-Valdría también cualquier tarjeta que incluya esta FPGA o el modelo superior: ICE40HX8K
+En las versiones iniciales se utilizó la placa Icestick: [Documentación de Simplez-F en una Icestick](https://github.com/Obijuan/simplez-fpga/wiki/Simplez-F.-Version-1.2-Icestick-(Obsoleta))
 
 # Descripción
 
