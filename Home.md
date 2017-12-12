@@ -306,7 +306,7 @@ En esta sección se muestran los **pasos necesarios** para poder crear nuestros 
 
 ## Instalación
 
-Las instrucciones de instalación se han probado en una máquina **Ubuntu/Linux 15.10**
+Las instrucciones de instalación se han probado en una máquina **Ubuntu/Linux 16.04.3 LTS**
 
 * **Instalar las herramientas de síntesis en FPGA**. Simplez F está descrito en **lenguaje Verilog**. Para sintetizarlo necesitamos tener instaladas las herramientas libres: icestorm, Yosys, arachne-pnr, y para simularlo: gtkwave, icarus verilog. Todo el proceso de instalación está descrito en el apartado "instalación" de [este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)  del tutorial de verilog
 
