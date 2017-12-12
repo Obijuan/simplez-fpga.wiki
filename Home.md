@@ -378,7 +378,7 @@ Para comprobar que se han instalado correctamente ejecutamos esto en la consola:
 $ sasm -h
 ```
 
-Es el ensamblador de Simplez. Nos aparece algo como esto:
+Es el **ensamblador de Simplez**. Si está correctamente instalado nos aparecerá algo como esto:
 
 ```
 $ sasm -h
