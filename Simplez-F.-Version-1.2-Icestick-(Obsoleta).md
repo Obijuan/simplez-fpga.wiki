@@ -1,6 +1,6 @@
 **NOTA: Esta es la documentación de la versión 1.2, que se hizo para la placa Icestick. Está OBSOLETA. Para acceder a la versión actual ir a la [Página principal](https://github.com/Obijuan/simplez-fpga/wiki)**. Se ha dejado esta página con fines históricos
 
-![Simplez F, con su carcasa impresa en 3D :-)](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icestick-simplez-2.png)
+![Simplez F, con su carcasa impresa en 3D :-)](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/icestick-simplez-2.png)
 
 [Acceso al repositorio](https://github.com/Obijuan/simplez-fpga)
 
