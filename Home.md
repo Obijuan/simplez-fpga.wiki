@@ -88,11 +88,11 @@ Se resumen en la siguiente tabla:
 | **rx**      |  Entrada   |  1   | Recepción de datos serie (Teclado)
 | **tx**      |  Salida    |  1   | Envío de datos serie (Pantalla)
 | **stop**    |  Salida    |  1   | Indica que Simplez ha ejecutado la instrucción HALT
-| **leds**    |  Salida    |  4   | Puerto de salida de 4 bits
+| **leds**    |  Salida    |  8   | Puerto de salida de 8 bits
 
-## Simplez en la icestick
+## Simplez en la placa Icezum Alhambra
 
-El chip simplez-F se sintetiza en la FPGA de la **tarjeta icestick**:
+El chip simplez-F se sintetiza en la FPGA de la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestick-blocks.png)
 
