@@ -51,9 +51,9 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 
 # FPGA y herramientas libres
 
-Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: [icestorm](http://www.clifford.at/icestorm/), [yosys](http://www.clifford.at/yosys/) y [arachne-pnr](https://github.com/cseed/arachne-pnr). Con ellas se genera el fichero de configuración simplez.bin y se carga en la FPGA para que se "convierta" en el procesador Simplez.
+Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: [Apio](https://github.com/FPGAwars/apio), [Apio IDE](https://github.com/FPGAwars/apio-ide) y [Icestudio](https://github.com/FPGAwars/icestudio). Todas estas herramientas están basadas en el proyecto [icestorm](http://www.clifford.at/icestorm/), creado por **Clifford Wolf**. Con estas herramientas se genera el fichero de configuración (bitstream) **simplez.bin** y se carga en la FPGA para que se "convierta" en el procesador Simplez.
 
-Para la **simulación del hardware** también se usan exclusivamente **herramientas libres**: [icarus verilog](http://iverilog.icarus.com/) y [gtkwave](http://gtkwave.sourceforge.net/)
+Para la **simulación del hardware** también se usan exclusivamente **herramientas libres**, basadas en los proyectos [icarus verilog](http://iverilog.icarus.com/) y [gtkwave](http://gtkwave.sourceforge.net/)
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/tutorial-fpga-logo.png)
 
