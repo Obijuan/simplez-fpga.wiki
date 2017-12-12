@@ -23,7 +23,7 @@ Este vídeo se corresponde con la [versión 1.2](https://github.com/Obijuan/simp
 
 **Simplez F** es su implementación en una **FPGA**, de manera que Simplez pasa de ser un procesador ficticio a uno que podemos tocar físicamente. Como si lo hubiésemos comprado en una tienda. Está listo para programarlo.
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icestick-simplez-1.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/icestick-simplez-1.png)
 
 Muchos estudiantes de ingeniería tienen ese **gen maker** que les hace [aprender construyendo](https://www.youtube.com/watch?v=94_uaafCR0w). **Necesitan construir** para llegar a comprender en su totalidad los conceptos. O dicho de otra manera, si no pueden construir cosas con los conceptos que se les enseñan, entonces pierden el interés.
 
