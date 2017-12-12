@@ -357,7 +357,7 @@ Tanto en Linux como mac nos pedirá **permisos de administración** para activar
 
 [Las instrucciones de instalación están disponibles en este enlace](https://github.com/FPGAwars/apio-ide/wiki#installation)
 
-### Instalación de la Toolchain de Simplez
+### Paso 2: Instalación de la Toolchain de Simplez
 
 
 * **Instalar el ensamblador de simplez**, junto al resto de utilidades:
