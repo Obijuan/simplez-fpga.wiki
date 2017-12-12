@@ -307,17 +307,24 @@ En esta sección se muestran los **pasos necesarios** para poder crear nuestros 
 
 ## Instalación de las herramientas
 
-Las instrucciones de instalación se han probado en una máquina **Ubuntu/Linux 16.04.3 LTS**
+Usaremos dos tipos de herramientas, unas para la **síntesis** de Simplez-F en la FPGA y otras para **realizar la programación** (_toolchain de simplez_)
 
-* **Instalar las herramientas de síntesis en FPGA**. Simplez F está descrito en **lenguaje Verilog**. Para sintetizarlo necesitamos tener instaladas las herramientas libres: icestorm, Yosys, arachne-pnr, y para simularlo: gtkwave, icarus verilog. Todo el proceso de instalación está descrito en el apartado "instalación" de [este capítulo](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector)  del tutorial de verilog
+### Herramientas de Síntesis
 
-* **Configurar la placa Icestick**: Una vez instalado, realizar los pasos indicados en el [apartado configuración](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-0:-you-are-leaving-the-privative-sector), del mismo tutorial, para configurar la placa icestick
+La herramienta principal es [Icestudio](https://github.com/FPGAwars/icestudio), que es un entorno gráfico para hacer circuitos digitales
 
-* **Instalar scons***. Es la herramienta usada para la gestión de la síntesis. En la versión 1.2 se usaba make, pero se ha sustituido por scons que es más moderna
+#### Paso 1: Instalación de Icestudio
 
-    ```
-$ sudo apt-get install scons
-    ```
+Icestudio es una herramienta multiplataforma (Linux, Windows, Mac). [Seguir las instrucciones de instalación descritas en este tutorial](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!)
+
+Con esta herramienta podremos **sintetizar Simplez** con unos **pocos clicks** de ratón, desde el entorno gráfico. Es muy cómodo y fácil
+
+#### Paso opcional: Instalación de APIO
+
+**Apio** es una herramienta que nos permite sintetizar Simplez desde la **Consola** (y por eso, es la herramienta preferida de los desarrolladores/hackers). Está escrita en Python y se instala muy fácilmente con la herramienta pip, disponible con python
+
+### Instalación de la Toolchain de Simplez
+
 
 * **Instalar el ensamblador de simplez**, junto al resto de utilidades:
     ```
