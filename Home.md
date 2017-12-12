@@ -503,7 +503,7 @@ Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
  
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-01.png)
 
-Conectar la Icezum Alhambra al USB y le damos a la opción **Herramientas/Cargar** para comenzar la síntesis y que se cargue el circuito en la FPGA
+Conectar la **Icezum Alhambra** al USB y le damos a la opción **Herramientas/Cargar** para comenzar la síntesis y que se cargue el circuito en la FPGA
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-02.png)
 
