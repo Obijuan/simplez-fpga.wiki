@@ -511,9 +511,11 @@ Al cabo de **unos segundos** ya tendremos la **FPGA configurada**, y nos aparece
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-03.png)
  
-4. **Hacer reset y arrancar el programa**. Para arrancar el programa hay que hacer un reset de la placa. Debido a un bug pendiente en la implementación de Simplez, la inicialización a veces falla. Para asegurarse de que arranca bien la secuencia a ejecutar es la siguiente:
+### Hacer reset y arrancar el programa
 
-  a. **Apretar el pulsador de reset rojo** situado en el extremo inferir izquierdo de la Icezum Alhambra
+Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un bug pendiente en la implementación de Simplez, la inicialización a veces falla. Para asegurarse de que arranca bien la **secuencia a ejecutar** es la siguiente:
+
+1. **Apretar el pulsador de reset rojo** situado en el extremo inferir izquierdo de la Icezum Alhambra
 
 
 TODO
@@ -524,8 +526,6 @@ El reset de simplez está conectado a la señal DTR del puerto serie, de forma q
 $ sreset
     ```
     En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
- 
- ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-leds_on-asm-1.png)
 
 ## Simulando ejemplos en el PC con ssim
 
