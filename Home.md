@@ -159,7 +159,7 @@ Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de l
 
 | Dirección  | Tipo    | Periférico | Descripción
 |------------|---------|------------|--------------
-| 507        |  Salida | Leds rojos | Puerto de salida de 4 bits (los 4 menos significativos), conectados a los 4 leds rojos de la tarjeta icestick. Permite que nuestros programas puedan encenderlos y apagarlos
+| 507        |  Salida | 8 LEDs | Puerto de salida de 8 bits (los 8 menos significativos), conectados a los 8 LEDs de la tarjeta Icezum Alhambra. Permite que nuestros programas puedan encenderlos y apagarlos
 | 508        | Entrada | Estado Pantalla | Registro de estado de la pantalla. Si vale 1, significa que está lista para recibir datos
 | 509        | Salida  | Datos pantalla  | Registro de la pantalla. Una escritura en este puerto envía el dato a la pantalla (sólo los 8 bits menos significativos del registro A)
 | 510        | Entrada | Estado teclado  | Registro de estado del teclado. Si vale 1, significa que hay un carácter esperando a ser leido
