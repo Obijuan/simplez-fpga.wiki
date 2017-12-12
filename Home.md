@@ -349,6 +349,10 @@ $ apio drivers --enable
 
 Tanto en Linux como mac nos pedirá **permisos de administración** para activar el driver. En windows debemos ser el administrador
 
+#### Paso opcional: INstalación de Apio-IDE
+
+TODO
+
 ### Instalación de la Toolchain de Simplez
 
 
