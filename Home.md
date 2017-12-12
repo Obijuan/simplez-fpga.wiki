@@ -359,15 +359,19 @@ Tanto en Linux como mac nos pedirá **permisos de administración** para activar
 
 ### Paso 2: Instalación de la Toolchain de Simplez
 
+Todas las herramientas para simplez están programadas en python3. Para instalarlas hay que ejecutar el comando:
 
-* **Instalar el ensamblador de simplez**, junto al resto de utilidades:
-    ```
+```
 $ pip3 install toolchain-simplez
-    ```
+```
+
 También es posible instalarso **sin privilegios de root**. En ese caso hay que ejecutar:
-    ```
+
+```
 $ pip3 install --user toolchain-simplez
-    ```
+```
+
+### Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA
 
 * **Clonar el respositorio Simplez-FPGA*** (o hacer un fork y clonarlo): Ahí es donde están todas las fuentes y todos los programas de ejemplo usados
     ```
