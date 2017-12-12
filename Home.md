@@ -305,7 +305,7 @@ RXDATA    DATA    0  ;-- 511:  Registro de datos
 
 En esta sección se muestran los **pasos necesarios** para poder crear nuestros **programas en Simplez** y ejecutarlos en la máquina física real
 
-## Instalación
+## Instalación de las herramientas
 
 Las instrucciones de instalación se han probado en una máquina **Ubuntu/Linux 16.04.3 LTS**
 
