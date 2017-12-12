@@ -92,7 +92,7 @@ Valdría también cualquier tarjeta que incluya esta FPGA o el modelo superior: 
 
 Los **pines** que conectan el "chip" simplez F con el exterior se muestran en la siguiente figura:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-f-pinout.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/simplez-f-pinout.png)
 
 Se resumen en la siguiente tabla:
 
