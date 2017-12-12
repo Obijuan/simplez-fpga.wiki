@@ -349,9 +349,11 @@ $ apio drivers --enable
 
 Tanto en Linux como mac nos pedirá **permisos de administración** para activar el driver. En windows debemos ser el administrador
 
-#### Paso opcional: INstalación de Apio-IDE
+#### Paso opcional: Instalación de Apio-IDE
 
-TODO
+[Apio-IDE](https://github.com/FPGAwars/apio-ide) es un entorno integrado para sintetizar simplez y poder trabajar directamente con sus ficheros en Verilog
+
+[Las instrucciones de instalación están disponibles en este enlace](https://github.com/FPGAwars/apio-ide/wiki#installation)
 
 ### Instalación de la Toolchain de Simplez
 
