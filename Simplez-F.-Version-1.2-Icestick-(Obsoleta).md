@@ -109,7 +109,7 @@ Se resumen en la siguiente tabla:
 
 El chip simplez-F se sintetiza en la FPGA de la **tarjeta icestick**:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestick-blocks.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/simplez-icestick-blocks.png)
 
 En ella se encuentran el **resto de componentes** usados:
 * **Reloj de 12Mhz**, que se introduce por el pin de clk de Simplez-F
