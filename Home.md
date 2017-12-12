@@ -492,7 +492,7 @@ El ensamblador también nos informa del tamaño del programa en palabras, y cual
 
 Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
  
-![](https://raw.githubusercontent.com/Obijuan/simplez-fpga/develop/doc/images/simplez-sasm-2.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-2.png)
  
 3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que ejecutar el comando:
  
