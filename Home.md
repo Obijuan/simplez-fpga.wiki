@@ -372,6 +372,30 @@ También es posible instalarso **sin privilegios de root**. En ese caso hay que 
 $ pip3 install --user toolchain-simplez
 ```
 
+Para comprobar que se han instalado correctamente ejecutamos esto en la consola:
+
+```
+$ sasm -h
+```
+
+Es el ensamblador de Simplez. Nos aparece algo como esto:
+
+```
+$ sasm -h
+usage: sasm [-h] [-verbose] [-o output] asmfile
+
+Simplez assembler. The prog.list file with the machine code is generated as
+output
+
+positional arguments:
+  asmfile     Simplez asembly file (.asm)
+
+optional arguments:
+  -h, --help  show this help message and exit
+  -verbose    verbose mode on
+  -o output   Specify the output filename
+```
+
 ### Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA
 
 * **Clonar el respositorio Simplez-FPGA*** (o hacer un fork y clonarlo): Ahí es donde están todas las fuentes y todos los programas de ejemplo usados
