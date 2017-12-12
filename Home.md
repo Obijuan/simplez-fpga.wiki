@@ -85,13 +85,15 @@ En las versiones iniciales se utilizó la placa Icestick: [Documentación de Sim
 
 # Descripción de Simplez-F
 
+**Breve descripción** del procesador **Simplez-F**
+
 ## Los pines
 
 Los **pines** que conectan el "chip" simplez F con el exterior se muestran en la siguiente figura:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-f-pinout.png)
 
-Se resumen en la siguiente tabla:
+Se resumen en esta tabla:
 
 | Nombre Pin  | Tipo       | bits| Descripción
 |-------------|------------|------|-------
