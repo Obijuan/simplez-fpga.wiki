@@ -398,15 +398,13 @@ optional arguments:
 
 ### Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA
 
-* **Clonar el respositorio Simplez-FPGA*** (o hacer un fork y clonarlo): Ahí es donde están todas las fuentes y todos los programas de ejemplo usados
-    ```
+* Nos **bajamos** este archivo **.zip** con todo el proyecto: [master.zip](https://github.com/Obijuan/simplez-fpga/archive/master.zip) y lo **descomprimimos**
+
+* Opcionalmente, en vez de bajar el .zip, podemos clonar el respositorio (opción para desarrolladores)
+
+```
 $ git clone https://github.com/Obijuan/simplez-fpga
-    ```
-* **Entrar en el directorio raiz del proyecto**:
-    
-    ```
-$ cd simplez-fpga
-    ```
+```
 
 ## Resaltado de sintáxis para Simplez en Atom
 
