@@ -457,6 +457,8 @@ Instalar directamente desde la página oficial de [GTKWave](http://gtkwave.sourc
 
 Para programar y ejecutar nuestros **programas en simplez** seguiremos los siguientes pasos:
 
+### Ensamblando programas
+
 1. **Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo **leds_on.asm**, presentado en los apartados anteriores
  
 2. **Ensamblar el programa**: Siempmre lo haremos desde el directorio simplez-fpga/src, que es donde se encuentran los ficheros de Simplez. Desde este directorio ensamblamos con el comando **sasm** (que es parte de las **toolchain-simplez**). Se nos generará el fichero **prog.list** con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria. Los pasos son los siguientes:
@@ -493,12 +495,12 @@ El ensamblador también nos informa del tamaño del programa en palabras, y cual
 Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
  
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-2.png)
+
+### Sintetizando el procesador con el programa en memoria
  
-3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que ejecutar el comando:
+3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que **arrancar Icestudio** y **abrir** el fichero **simplez-top.ice**
  
- ```
- $ scons
-```
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-01.png)
  
  Se genera el fichero **simplez.bin**, que será el que cargaremos en la tarjeta icestick
  
