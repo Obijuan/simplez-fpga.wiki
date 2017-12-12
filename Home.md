@@ -31,7 +31,7 @@
       * [Paso 1: Instalación de Icestudio](https://github.com/Obijuan/simplez-fpga/wiki#paso-1-instalaci%C3%B3n-de-icestudio)
       * [Paso opcional: Instalación de APIO](https://github.com/Obijuan/simplez-fpga/wiki#paso-opcional-instalaci%C3%B3n-de-apio)
       * [Paso opcional: Instalación de APIO-IDE](https://github.com/Obijuan/simplez-fpga/wiki#paso-opcional-instalaci%C3%B3n-de-apio-ide)
-    * [Instalación de la Toolchain de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#instalaci%C3%B3n-de-la-toolchain-de-simplez)
+    * [Paso 2: Instalación de la Toolchain de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#paso-2-instalaci%C3%B3n-de-la-toolchain-de-simplez)
 
 # Resumen
 Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Además se ha creado la [Toolchain-Simplez](https://pypi.python.org/pypi/toolchain-simplez/0.0.12), que contiene un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
