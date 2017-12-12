@@ -21,8 +21,8 @@
   * [Repertorio de Instrucciones](https://github.com/Obijuan/simplez-fpga/wiki#repertorio-de-instrucciones)
   * [Periféricos](https://github.com/Obijuan/simplez-fpga/wiki#perif%C3%A9ricos)
   * [Directivas del ensamblador](https://github.com/Obijuan/simplez-fpga/wiki#directivas-del-ensamblador)
-  * [Ejemplos "Hola mundo" de programación](https://github.com/Obijuan/simplez-fpga/wiki#ejemplos-hola-mundo-de-programaci%C3%B3n)
-    * [leds_on.asm: Encender todos los leds](https://github.com/Obijuan/simplez-fpga/wiki#leds_onasm-encender-todos-los-leds)
+* [Ejemplos "Hola mundo" de programación](https://github.com/Obijuan/simplez-fpga/wiki#ejemplos-hola-mundo-de-programaci%C3%B3n)
+  * [leds_on.asm: Encender todos los leds](https://github.com/Obijuan/simplez-fpga/wiki#leds_onasm-encender-todos-los-leds)
 
 # Resumen
 Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Además se ha creado la [Toolchain-Simplez](https://pypi.python.org/pypi/toolchain-simplez/0.0.12), que contiene un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
@@ -181,13 +181,13 @@ Las **directivas del ensamblador** que están implementadas en el **SASM** (_Sim
 |  RES num     | Reservar el numero de palabras de memoria indicadas
 | etiq EQU val | Definir una etiqueta con nombre _etiq_ y cuyo valor es _val_
 
-## Ejemplos hola mundo de programación
+# Ejemplos hola mundo de programación
 
 En la carpeta **asm** del proyecto se encuentra más ejemplos. Aquí se muestran algunos muy sencillos para hacerse una idea. Estos ejemplos se han hecho para **cargarse a partir de la dirección 0**, al inicio.  En una mejora posterior, se ha añadido un **bootloader** a Simplez de forma que se pueden cargar los programas muy fácilmente usando la herramienta **sboot** (ver apartado _Bootloader y Cargador sboot_). En estos casos los programas deben comenzar en la dirección h'40  (org h'40)
 
-### leds_on.asm: Encender todos los leds
+## leds_on.asm: Encender todos los leds
 
-Es el programa "**hola mundo**" es el más sencillo: **encender todos los leds**. Para ello se escribe el valor hexadecimal **H'0F** en la dirección **507**, donde están mapeados los leds, y se ejecuta la instrucción HALT para terminar (esto hace que se encienda el led verde, indicando que el procesador está parado)
+Es el programa "**hola mundo**" es el más sencillo: **encender todos los leds**. Para ello se escribe el valor hexadecimal **H'FF** en la dirección **507**, donde están mapeados los LEDs, y se ejecuta la instrucción HALT para terminar (esto hace que se encienda active la señal stop, conectada al pin D13, indicando que el procesador está parado. Si hemos conectado un LED externo en D13, se encenderá)
 
 ```asm
 ;-- Programas de ejemplo para Simplez
@@ -198,7 +198,7 @@ Es el programa "**hola mundo**" es el más sencillo: **encender todos los leds**
     HALT       ; Terminar
 
 ;-- Datos
-val  DATA H'0F   ;-- Valor a sacar por los leds
+val  DATA H'FF   ;-- Valor a sacar por los leds
 
 ;------ PERIFERICO: puerto de leds ------------------
           ORG 507
