@@ -237,7 +237,7 @@ val2  DATA H'55   ;-- Valor 2 de la secuencia
 LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
 ```
 
-### eco.asm: Sacar por la pantalla todo lo enviado por el teclado
+## eco.asm: Sacar por la pantalla todo lo enviado por el teclado
 
 Este es un programa más largo, que lee todo lo **recibido** por el **teclado** y lo **saca** por la **pantalla**. Además, todo lo recibido se saca también por los **leds**
 
