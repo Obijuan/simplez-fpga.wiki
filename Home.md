@@ -324,7 +324,30 @@ Con esta herramienta podremos **sintetizar Simplez** con unos **pocos clicks** d
 
 #### Paso opcional: Instalación de APIO
 
-**Apio** es una herramienta que nos permite sintetizar Simplez desde la **Consola** (y por eso, es la herramienta preferida de los desarrolladores/hackers). Está escrita en Python y se instala muy fácilmente con la herramienta pip, disponible con python
+[Apio](https://github.com/FPGAwars/apio) es una herramienta que nos permite sintetizar Simplez desde la **Consola** (y por eso, es la herramienta preferida de los desarrolladores/hackers). Está escrita en Python y se instala muy fácilmente con la herramienta pip, disponible con python
+
+[Las instrucciones de instalación de apio están aquí](https://github.com/FPGAwars/apio#installation)
+
+Una vez instalado, abrimos una consola. Primero ejecutamos este comando para comprobar que está correctamente instalado
+
+```
+$ apio --version
+apio, version 0.2.4.3
+```
+
+Simplemente nos indica la versión. Ahora ejecutamos este otro para **instalar el resto de dependencias de apio**:
+
+```
+$ apio install -a
+```
+
+Por último, ejecutamos este otro comando para **habilitar el Driver** de la Icezum Alhambra:
+
+```
+$ apio drivers --enable
+```
+
+Tanto en Linux como mac nos pedirá **permisos de administración** para activar el driver. En windows debemos ser el administrador
 
 ### Instalación de la Toolchain de Simplez
 
