@@ -115,7 +115,7 @@ El chip simplez-F se sintetiza en la FPGA de la [Icezum Alhambra](https://github
 
 En ella se encuentran el **resto de componentes** usados:
 * **Reloj de 12Mhz**, que se introduce por el pin de clk de Simplez-F
-* El pin de stop se saca al exterior de la placa, por el pin D13 (para conectar un LED externo)
+* El **pin de stop** se saca al exterior de la placa, por el pin **D13** (para conectar un LED externo)
 * Los **8 leds verdes** conectados a los pines de salida LEDs
 * Un **conversor USB-serie** del que se conecta la señal DTR al pin de reset. Esto permite realizar el reset de simplez desde el ordenador externo. También se conectan los pines tx y tx para realizar la comunicación con el PC
 
@@ -150,7 +150,7 @@ Si los 3 bits de CO están a 1, significa que se trata de una **instrucción ext
 
 | COE   |  Nemónico  | Descripción
 |-------|------------|------------
-| 0xE   |  HALT      | Parar la ejecución de instrucciones
+| 0xE   |  HALT      | Parar la ejecución de instrucciones. Activar el pin stop
 | 0xF   |  WAIT      | Realizar una pausa de 200ms
 
 ## Periféricos
