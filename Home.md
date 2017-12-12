@@ -398,7 +398,7 @@ optional arguments:
 
 ### Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA
 
-* Nos **bajamos** este archivo **.zip** con todo el proyecto: [master.zip](https://github.com/Obijuan/simplez-fpga/archive/master.zip) y lo **descomprimimos**
+* Nos **bajamos** este archivo **.zip** con todo el proyecto: [simplez-fpga-master.zip](https://github.com/Obijuan/simplez-fpga/archive/master.zip) y lo **descomprimimos**
 
 * Opcionalmente, en vez de bajar el .zip, podemos clonar el respositorio (opción para desarrolladores)
 
