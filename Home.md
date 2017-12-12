@@ -20,6 +20,7 @@
   * [Formato de instrucción](https://github.com/Obijuan/simplez-fpga/wiki#formato-de-instrucci%C3%B3n)
   * [Repertorio de Instrucciones](https://github.com/Obijuan/simplez-fpga/wiki#repertorio-de-instrucciones)
   * [Periféricos](https://github.com/Obijuan/simplez-fpga/wiki#perif%C3%A9ricos)
+  * [Directivas del ensamblador](https://github.com/Obijuan/simplez-fpga/wiki#directivas-del-ensamblador)
 
 
 # Resumen
