@@ -455,14 +455,16 @@ Instalar directamente desde la página oficial de [GTKWave](http://gtkwave.sourc
 
 ## Probando ejemplos en Simplez
 
-Para programar y ejecutar nuestros programas en simplez seguiremos los siguientes pasos:
+Para programar y ejecutar nuestros **programas en simplez** seguiremos los siguientes pasos:
 
-1. **Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo leds_on.asm, presentado en los apartados anteriores
+1. **Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo **leds_on.asm**, presentado en los apartados anteriores
  
-2. **Ensamblar el programa**: Desde el directorio raiz del proyecto ensamblamos con el comando **sasm** (que es parte de las **toolchain-simplez**). Se nos genera el fichero **prog.list** con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria:
+2. **Ensamblar el programa**: Siempmre lo haremos desde el directorio simplez-fpga/src, que es donde se encuentran los ficheros de Simplez. Desde este directorio ensamblamos con el comando **sasm** (que es parte de las **toolchain-simplez**). Se nos generará el fichero **prog.list** con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria. Los pasos son los siguientes:
+
+Primero **ensamblamos** el ejemplo **leds_on.asm**
  
- ```
-$ sasm asm/leds_on.asm 
+```
+$ sasm ../asm/leds_on.asm 
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
@@ -474,7 +476,7 @@ Size:   4 words
   data: 1 words
  ```
  
- Podemos visualizar el fichero **prog.list** para comprobar que se ha generado el código máquina:
+Podemos **visualizar** el fichero **prog.list** para comprobar que se ha generado el código máquina. Bien abriéndolo con un editor de texto, o en la propia consola (en línux):
  
  ```
 $ cat prog.list
@@ -488,9 +490,9 @@ E00   //-- [002]       HALT
  ```
 El ensamblador también nos informa del tamaño del programa en palabras, y cuales son código y cuales datos
 
- Aquí se muestra un pantallazo en el terminal de mi máquina:
+Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
  
- ![](https://raw.githubusercontent.com/Obijuan/simplez-fpga/develop/doc/images/simplez-sasm-2.png)
+![](https://raw.githubusercontent.com/Obijuan/simplez-fpga/develop/doc/images/simplez-sasm-2.png)
  
 3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que ejecutar el comando:
  
