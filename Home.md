@@ -426,7 +426,27 @@ Aquí se muestra un ejemplo:
 
 ### Opcional: Herramienta de simulación
 
-TODO
+Opcionalmente, para los desarrolladores o personas interesadas en el funcionamiento interno de Simplez, se puede realizar una simulación usando la herramienta [GTKWave](http://gtkwave.sourceforge.net/)
+
+#### Sistemas Linux
+
+Se puede instalar directamente desde su página principal: [GTKWave](http://gtkwave.sourceforge.net/). En las distrubuciones de ubuntu/Debian se puede instalar directamente con:
+
+```
+sudo apt-get install gtkwave
+```
+
+#### Windows
+
+Desde Windows se puede instalar muy fácilmente si ya tenemos instalado Apio. Sólo hay que ejecutar el siguiente comando:
+
+```
+  apio install gtkwave
+```
+
+#### MAC
+
+Instalar directamente desde la página oficial de [GTKWave](http://gtkwave.sourceforge.net/)
 
 ## Probando ejemplos en Simplez
 
