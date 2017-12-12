@@ -73,7 +73,7 @@ Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimie
 
 Los **componentes** para materializar simplez-F son:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/materials.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/materials.png)
 
 |   Componente  | Descripción   
 |---------|----------
