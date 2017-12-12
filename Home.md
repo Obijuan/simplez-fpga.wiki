@@ -507,18 +507,18 @@ Conectar la **Icezum Alhambra** al USB y le damos a la opción **Herramientas/Ca
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-02.png)
 
+Al cabo de **unos segundos** ya tendremos la **FPGA configurada**, y nos aparecerá una **notificación verde** en la parte inferior derecha
+
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-03.png)
+ 
+4. **Hacer reset y arrancar el programa**. Para arrancar el programa hay que hacer un reset de la placa. Debido a un bug pendiente en la implementación de Simplez, la inicialización a veces falla. Para asegurarse de que arranca bien la secuencia a ejecutar es la siguiente:
+
+  a. **Apretar el pulsador de reset rojo** situado en el extremo inferir izquierdo de la Icezum Alhambra
+
+
 TODO
- 
- Se genera el fichero **simplez.bin**, que será el que cargaremos en la tarjeta icestick
- 
-4. **Cargar el diseño en la FPGA**: usando la herramienta **iceprog**:
- 
- ```
-$ iceprog simplez.bin
- ```
- En unos 3 segundos la carga estará completada.
- 
-5. **Activar el reset**. El reset de simplez está conectado a la señal DTR del puerto serie, de forma que desde el PC podemos reiniciar a simplez siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de simplez, por lo que el programa empezará a funcionar
+
+El reset de simplez está conectado a la señal DTR del puerto serie, de forma que desde el PC podemos reiniciar a simplez siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de simplez, por lo que el programa empezará a funcionar
 
     ```
 $ sreset
