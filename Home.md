@@ -39,6 +39,7 @@
       * [Windows](https://github.com/Obijuan/simplez-fpga/wiki#windows)
       * [MAC](https://github.com/Obijuan/simplez-fpga/wiki#mac)
   * [Probando ejemplos en Simplez](https://github.com/Obijuan/simplez-fpga/wiki#probando-ejemplos-en-simplez)
+    * [Ensamblando programas](https://github.com/Obijuan/simplez-fpga/wiki#ensamblando-programas)
 
 
 # Resumen
