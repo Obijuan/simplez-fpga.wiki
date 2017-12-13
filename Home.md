@@ -837,7 +837,7 @@ $ sboot list/sec2.list
 $ sboot list/count.list
 ```
 ## sboot en modo test
-El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los leds, sin cargarlo de ningun fichero y sin necesidad de tener que ensamblar
+El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los LEDs, sin cargarlo de ningún fichero y sin necesidad de tener que ensamblar
 
 Para probarlo hay que poner:
 
@@ -847,6 +847,8 @@ Test!
 Bootloader ready!!!!
 EXECUTING!!!
 ```
+
+TODO: Animación
 
 ### sboot en modo interactivo
 Para probar programas en simplez que se comunican con el PC (que usan el teclado y la pantalla de simplez), utilizamos el modo interactivo de sboot.  En este modo, sboot carga el programa en la RAM de simplez y se convierte en un terminal: todo lo que escribamos se enviará a simplez y todo lo recibido de simplez se mostrará en pantalla
