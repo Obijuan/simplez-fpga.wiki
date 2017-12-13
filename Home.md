@@ -903,10 +903,10 @@ La **simulación hardware** de simplez nos sirve para ver su funcionamiento inte
 
 Seguimos los siguientes pasos:
 
-1. **Ensamblamos el  programa a simular**. Pero en este caso no haremos una simulación funcional, sino ver qué señales se generan en el interior de simplez al ejecutar ese programa.  Usaremos el ejemplo **leds_on.asm**.
+1. **Ensamblamos el  programa a simular**. Pero en este caso no haremos una simulación funcional, sino ver qué señales se generan en el interior de simplez al ejecutar ese programa.  Usaremos el ejemplo **leds_on.asm**. Nos metemos en el **directorio src**
 
 ```
-$ sasm asm/leds_on.asm 
+$ sasm ../asm/leds_on.asm 
 Assembler for the SIMPLEZ microprocessor
 Released under the GPL license
 
@@ -914,14 +914,15 @@ OK! Machine code for SIMPLEZ generated: prog.list
 ```
  
 2. **Lanzamos la simulación**: Ejecutando el siguiente comando:
+
 ```
-$ scons sim
+$ apio sim
 ```
 Se nos lanza la simulación y aparece el resultado en el programa **gtkwave**:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-gtkterm-leds_on.png)
 
-En la **simulación hardware** se pueden añadir/quitar señales, para dejar sólo las que nos interesen. En este ejemplo vemos cómo el **contador de programa** toma los valores 0, 1 y 2, ejecutando las 3 instrucciones el programa. También podemos ver cómo en la **señal leds** aparece el valor F (que es el que se ha escrito) y cómo **stop** se pone 1 al final, para indicar que el micro ha ejecutado la instrucción halt
+En la **simulación hardware** se pueden añadir/quitar señales, para dejar sólo las que nos interesen. En este ejemplo vemos cómo el **contador de programa** toma los valores 0, 1 y 2, ejecutando las 3 instrucciones el programa. También podemos ver cómo en la **señal leds** aparece el valor FF (que es el que se ha escrito) y cómo **stop** se pone 1 al final, para indicar que el micro ha ejecutado la instrucción halt
 
 # Implementación
 
