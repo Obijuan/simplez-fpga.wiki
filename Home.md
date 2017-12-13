@@ -926,18 +926,18 @@ En la **simulación hardware** se pueden añadir/quitar señales, para dejar só
 
 # Implementación
 
-Aunque simplez-F es 100% compatible con el simplez original, su implementación es muy distinta a las mostradas en el libro de texto [1]. Las principales diferencias son:
+Aunque **simplez-F** es 100% compatible con el **simplez original**, su implementación es muy distinta a las mostradas en el libro de texto [1]. Las principales diferencias son:
 
-* Simplez-F es un microcontrolador: toda la memoria y los periféricos están dentro del chip
-* Memoria RAM: Tiene una entrada para datos y otra salida diferente. Por tanto el bus de datos está separado
+* Simplez-F es un **microcontrolador**: toda la memoria y los periféricos están dentro del chip
+* **Memoria RAM**: Tiene una entrada para datos y otra salida diferente. Por tanto el bus de datos está separado
 * Registro Ai no existe en Simplez-F: no es necesario
 * Acceso de datos a la alu a través de un multiplexor: dependiendo de donde provengan: memoria o periféricos
 * Los nombres de las microórdenes son diferentes
-* NO se usan puertas triestado
+* **NO** se usan **puertas triestado**
 
 ## Entidad símplez
 
-La entidad simplez se declara de la siguiente forma en verilog:
+La **entidad simplez** se declara de la siguiente forma en **verilog**:
 
 ```verilog
 module simplez  #(
@@ -948,7 +948,7 @@ module simplez  #(
 )(
            input wire clk,          //-- Reloj del sistema
            input wire rstn_ini,     //-- Reset
-           output wire [3:0] leds,  //-- leds
+           output wire [7:0] leds,  //-- leds
            output wire stop,        //-- Indicador de stop
            output wire tx,          //-- Salida serie para la pantalla
            input wire rx            //-- Entrada serie del teclado
@@ -976,7 +976,7 @@ El diagrama de bloques del circuito se muestra a continuación:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
 
-Es una transcripción tal cual del código en verilog. Siempre es más intuitivo el esquema que el código
+Es una transcripción tal cual del código en **verilog**. Siempre es más intuitivo el esquema que el código
 
 ## Recursos
 
