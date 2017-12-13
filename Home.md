@@ -528,14 +528,11 @@ Esto hace que el **procesador arranque**, y que empiece a leer la insrucción qu
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-05.jpg)
 
-TODO
+Además, el reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que desde el ordenador podemos reiniciar a simplez siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de simplez, por lo que el programa empezará a funcionar
 
-El reset de simplez está conectado a la señal DTR del puerto serie, de forma que desde el PC podemos reiniciar a simplez siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de simplez, por lo que el programa empezará a funcionar
-
-    ```
+```
 $ sreset
-    ```
-    En este ejemplo, se encenderán los 4 leds rojos y luego el verde, indicando que el programa ha terminado:
+```
 
 ## Simulando ejemplos en el PC con ssim
 
