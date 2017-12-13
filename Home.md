@@ -1022,6 +1022,8 @@ Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos cr
 # Créditos
 * Gregorio Fernández Fernández es el creador del procesador Simplez, publicado en su libro [1]
 
+* [Juan Manuel Rico](https://github.com/juanmard) ha hecho mejoras en las toolchain-simplez y añadido nuevos programas de ejemplo
+
 * Creadores de las herramientas libres usadas para sintetizar a Simplez F:
   * [Proyecto icestorm](http://www.clifford.at/icestorm/), por Clifford Wolf and Mathias Lasser
   * [Arachne-pnr](https://github.com/cseed/arachne-pnr), por Cotton Seed
