@@ -715,7 +715,7 @@ Una vez cargado, al arrancar simplez se ejecuta este bootloader, que envía un d
 
 Este proceso es muy rápido, lo que nos permite cargar y ejecutar programas en simplez, todas las veces que queramos
 
-### Grabando el bootloader
+## Grabando el bootloader
 
 Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conocemos:
 
