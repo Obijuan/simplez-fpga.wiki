@@ -47,6 +47,7 @@
     * [Simulación paso a paso](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-paso-a-paso)
   * [Más ejemplos de programación de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)
 * [Bootloader y cargador sboot](https://github.com/Obijuan/simplez-fpga/wiki#bootloader-y-cargador-sboot)
+  * [Grabando el bootloader](https://github.com/Obijuan/simplez-fpga/wiki#grabando-el-bootloader)
 
 
 # Resumen
