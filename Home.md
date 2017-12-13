@@ -718,24 +718,28 @@ Este proceso es muy rápido, lo que nos permite cargar y ejecutar programas en s
 
 ## Grabando el bootloader
 
-Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conocemos:
+Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conocemos. Nos situamos en el **directorio src**
 
 * **Ensamblar el bootloader**: 
 ```
-$ sasm asm/boot/src/boot.asm 
+$ sasm ../asm/boot/src/boot.asm -o boot.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
 OK! Machine code for SIMPLEZ generated
 
-File: prog.list
+File: boot.list
 Size:   63 words
   Code: 54 words
   data: 9 words
 ```
 
 * **Sintetizar**:
-    $ scons
+
+Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos **"boot.list"** en el **parámetro ROMFILE**. ¡Es importante no olvidarse de las comillas! **Boot.list** es el fichero que contiene el bootloader a grabar en la memoria de simplez
+
+TODO
+
 
 * **Cargar en la FPGA**:
     $ iceprog simplez.bin
