@@ -704,7 +704,7 @@ Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 d
 | [simplez4.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez4.asm) | Ejemplo 4: Intercambio de dos zonas de memoria: (Bloque 100-150 con bloque 200-250)
 | [simplez5.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez5.asm) | Ejemplo 5: Subrutina. Resta de dos numeros
 
-## Bootloader y Cargador sboot
+# Bootloader y Cargador sboot
 
 Para **facilitar la carga de programa**s en simplez, y sobre todo, para  **comprender mejor** cómo funcionan los **microcontroladores reales**, se ha creado un **Bootloader** en simplez. Está programado en ensamblador de simplez y se almacena a partir de la dirección 0. Ocupa 60 palabras de memoria
 
