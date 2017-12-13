@@ -746,7 +746,7 @@ Ya tenemos un Símplez con el **bootloader grabado** en la memoria de Simplez. E
 
 ## Ejemplo: boot_02_sec1.asm
 
-Este es un ejemplo de programa que se puede cargar con sboot. **¡¡Importante!!** el programa debe comenzar a partir de la **dirección h'40**. El programa reproduce una secuencia de 2 estados en los leds:
+Este es un ejemplo de programa que se puede cargar con sboot, y que genera una secuencia de dos estados en los LEDs. **¡¡Importante!!** el programa debe comenzar a partir de la **dirección h'40**
 
 ```
 ;-- Acceso a los perifericos
@@ -801,6 +801,8 @@ EXECUTING!!!
 ```
 
 En menos de 1 segundo tenemos el programa cargado y veremos cómo parpadean los leds
+
+ANIMACION
 
 Si no hubiésemos grabado el bootloader, obtendríamos el siguiente **mensaje de error**:
 
