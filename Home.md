@@ -885,7 +885,7 @@ Press CTRL-D to exit
 hola como estas....  :-)
 
 ```
-## Inicializando un programa
+# Inicializando un programa
 
 Mediante la utilidad **sreset** hacemos un reset de simplez y se vuelve a ejecutar el programa que estuviese cargado:
 
@@ -893,7 +893,9 @@ Mediante la utilidad **sreset** hacemos un reset de simplez y se vuelve a ejecut
 
 Si lo que tenemos es el programa bootloader cargado, al hacer reset se vuelve a ejecutar. Si al cabo de 0.5 segundos no ha recibido ningún carácter (esto quiere decir que sboot no se ha ejecutado) entonces salta a la dirección h'40, donde está el programa previamente cargado
 
-## Simulación hardware
+El **pulsador SW2** es equivalente: realiza la misma inicialización
+
+# Simulación hardware
 
 La **simulación hardware** de simplez nos sirve para ver su funcionamiento interno, y comprobar si todas las señales digitales se están generando correctamente. Tiene interés si se están haciendo modificaciones a simplez, como por ejemplo añadiendo nuevos periféricos
 
