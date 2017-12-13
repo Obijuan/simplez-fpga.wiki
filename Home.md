@@ -740,7 +740,7 @@ Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conoc
 
 * **Ensamblar el bootloader**: 
 ```
-$ sasm ../asm/boot/src/boot.asm -o boot.list
+$ sasm ../asm/boot/boot.asm -o boot.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
