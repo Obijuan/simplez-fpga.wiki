@@ -736,15 +736,13 @@ Size:   63 words
 
 * **Sintetizar**:
 
-Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos **"boot.list"** en el **parámetro ROMFILE**. ¡Es importante no olvidarse de las comillas! **Boot.list** es el fichero que contiene el bootloader a grabar en la memoria de simplez
+Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos **"boot.list"** en el bloque amarillo donde pone **File**, conectado al parámetro ROMFILE de Simplez (en su parte superior). ¡Es importante no olvidarse de las comillas! **Boot.list** es el fichero que contiene el bootloader a grabar en la memoria de simplez
 
-TODO
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-04.png)
 
+Y pinchamos en la opción **Herramientas/cargar**. Comienza la síntesis y posteriormente la carga en la placa Icezum Alhambra
 
-* **Cargar en la FPGA**:
-    $ iceprog simplez.bin
-
-El sistema se queda listo para cargar programas a través de **sboot**
+Ya tenemos un Símplez con el **bootloader grabado** en la memoria de Simplez. El sistema se queda listo para cargar programas a través de **sboot**
 
 ### Ejemplo: boot_02_sec1.asm
 
