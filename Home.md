@@ -744,7 +744,7 @@ Y pinchamos en la opción **Herramientas/cargar**. Comienza la síntesis y poste
 
 Ya tenemos un Símplez con el **bootloader grabado** en la memoria de Simplez. El sistema se queda listo para cargar programas a través de **sboot**
 
-### Ejemplo: boot_02_sec1.asm
+## Ejemplo: boot_02_sec1.asm
 
 Este es un ejemplo de programa que se puede cargar con sboot. **¡¡Importante!!** el programa debe comenzar a partir de la **dirección h'40**. El programa reproduce una secuencia de 2 estados en los leds:
 
@@ -764,8 +764,8 @@ loop    LD /val1    ;-- Valor secuencia 1
         wait
         BR /loop
 
-val1     DATA h'9
-val2     DATA h'6
+val1     DATA h'C3
+val2     DATA h'3C
 
 END
 ```
@@ -785,7 +785,7 @@ Size:   9 words
   data: 2 words
 ```
 
-### Carga de programas con sboot
+### Cargando el ejemplo con sboot
 
 Para cargar el ejemplo anterior en simplez ejecutamos:
 
