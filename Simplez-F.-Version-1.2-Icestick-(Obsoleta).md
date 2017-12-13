@@ -763,7 +763,7 @@ $ scons sim
 ```
 Se nos lanza la simulación y aparece el resultado en el programa **gtkwave**:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-gtkterm-leds_on.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/simplez-gtkterm-leds_on.png)
 
 En la **simulación hardware** se pueden añadir/quitar señales, para dejar sólo las que nos interesen. En este ejemplo vemos cómo el **contador de programa** toma los valores 0, 1 y 2, ejecutando las 3 instrucciones el programa. También podemos ver cómo en la **señal leds** aparece el valor F (que es el que se ha escrito) y cómo **stop** se pone 1 al final, para indicar que el micro ha ejecutado la instrucción halt
 
@@ -817,7 +817,7 @@ Son los descritos en el apartado Descripción / pines
 
 El diagrama de bloques del circuito se muestra a continuación:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/version-1-2/simplez-F-block-diagram.png)
 
 Es una transcripción tal cual del código en verilog. Siempre es más intuitivo el esquema que el código
 
@@ -869,7 +869,6 @@ Las **reglas de construcción** se encuentran en el fichero **Sconstruct**
   * **Visualizador de señales**: [Gtkwave](http://gtkwave.sourceforge.net/)
 
 # Licencia
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/bq-logo-cc-sa-small-150px.png)
 
 Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
