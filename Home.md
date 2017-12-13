@@ -1002,18 +1002,19 @@ Los **recursos usados** de la FPGA **ICE40HX1K** al sintetizar **simplez-F** se 
 
 ## Análisis de tiempo
 
-La **frecuencia máxima de funcionamiento **de simplez de puede calcular con la herramienta **icetime** (que forma parte de las icetools). Para calcular la frecuecia máxima ejecutamos:
+La **frecuencia máxima de funcionamiento** de simplez de puede calcular con el comando **apio time**, que internamente llama a **icetime** (que forma parte de las icetools de Icestorm). Para calcular la frecuecia máxima ejecutamos:
 
 ```
-$ scons time
+$ apio time
 [...]
-icetime -mtr simplez.rpt simplez.asc
 // Reading input .asc file..
 // Reading 1k chipdb file..
 // Creating timing netlist..
-// Timing estimate: 17.84 ns (56.06 MHz)
+// Timing estimate: 16.37 ns (61.08 MHz)
+=========== [SUCCESS] Took 5.43 seconds =========
 ```
-Se genera el fichero **simplez.rpt** con el informe de tiempos y caminos críticos. Para esta implementación de simplez se obtiene una **frecuencia máxima de 56MHZ**
+
+Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos críticos. Para esta implementación de simplez se obtiene una **frecuencia máxima de 61MHZ**
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
