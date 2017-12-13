@@ -818,8 +818,8 @@ ERROR: NO bootloader
 
 ## Más ejemplos
 
-En el directorio asm hay más ejemplos. Comienzan por el prefijo boot_
-Además, en el directorio list hay ya programas de ejemplo compilados que podemos cargar directamente, para hacer pruebas. Probar:
+En el **directorio asm** hay más ejemplos. Comienzan por el prefijo **boot_**
+Además, en el **directorio list** hay ya programas de ejemplo compilados que podemos cargar directamente, para hacer pruebas. Probar:
 
 * Secuencia 1:
 ```
@@ -835,7 +835,7 @@ $ sboot list/sec2.list
 ```
 $ sboot list/count.list
 ```
-### sboot en modo test
+## sboot en modo test
 El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los leds, sin cargarlo de ningun fichero y sin necesidad de tener que ensamblar
 
 Para probarlo hay que poner:
