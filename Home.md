@@ -1033,7 +1033,8 @@ Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos cr
   * **Visualizador de señales**: [Gtkwave](http://gtkwave.sourceforge.net/)
 
 * Tarjeta [Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki), por Eladio Delagado
-* BQ esponsorizó este proyecto desde xxxx
+
+* BQ esponsorizó este proyecto desde el 2015-11-20 hasta el 2016-01-24 (1 mes) ¡Gracias!
 
 # Licencia
 
