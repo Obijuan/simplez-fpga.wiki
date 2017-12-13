@@ -45,7 +45,7 @@
   * [Simulando ejemplos en el PC con ssim](https://github.com/Obijuan/simplez-fpga/wiki#simulando-ejemplos-en-el-pc-con-ssim)
     * [Simplez1.asm: Simulando la suma de dos números](https://github.com/Obijuan/simplez-fpga/wiki#simplez1asm-simulando-la-suma-de-dos-n%C3%BAmeros)
     * [Simulación paso a paso](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-paso-a-paso)
-
+  * [Más ejemplos de programación de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)
 # Resumen
 Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Además se ha creado la [Toolchain-Simplez](https://pypi.python.org/pypi/toolchain-simplez/0.0.12), que contiene un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
 
