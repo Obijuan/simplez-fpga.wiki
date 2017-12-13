@@ -1010,14 +1010,6 @@ icetime -mtr simplez.rpt simplez.asc
 ```
 Se genera el fichero **simplez.rpt** con el informe de tiempos y caminos críticos. Para esta implementación de simplez se obtiene una **frecuencia máxima de 56MHZ**
 
-# Más sobre scons
-
-* Para **hacer limpieza** (equivalente a make clean):
-```
-$ scons -c
-```
-Las **reglas de construcción** se encuentran en el fichero **Sconstruct**
-
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
