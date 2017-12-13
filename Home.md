@@ -61,6 +61,7 @@
     * [Pines](https://github.com/Obijuan/simplez-fpga/wiki#pines)
   * [Diagrama de bloques](https://github.com/Obijuan/simplez-fpga/wiki#diagrama-de-bloques)
   * [Recursos](https://github.com/Obijuan/simplez-fpga/wiki#recursos)
+  * [Análisis de tiempos](https://github.com/Obijuan/simplez-fpga/wiki#an%C3%A1lisis-de-tiempo)
 
 # Resumen
 Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Además se ha creado la [Toolchain-Simplez](https://pypi.python.org/pypi/toolchain-simplez/0.0.12), que contiene un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
