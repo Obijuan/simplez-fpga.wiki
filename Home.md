@@ -801,9 +801,9 @@ Bootloader ready!!!!
 EXECUTING!!!
 ```
 
-En menos de 1 segundo tenemos el programa cargado y veremos cómo parpadean los leds
+En menos de **1 segundo** tenemos el programa cargado y veremos cómo parpadean los leds
 
-ANIMACION
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icezum-sec1-anim.gif)
 
 Si no hubiésemos grabado el bootloader, obtendríamos el siguiente **mensaje de error**:
 
@@ -815,7 +815,7 @@ Initial address: H'040
 ERROR: NO bootloader
 ```
 
-### Más ejemplos
+## Más ejemplos
 
 En el directorio asm hay más ejemplos. Comienzan por el prefijo boot_
 Además, en el directorio list hay ya programas de ejemplo compilados que podemos cargar directamente, para hacer pruebas. Probar:
