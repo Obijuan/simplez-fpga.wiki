@@ -1025,10 +1025,15 @@ Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos cr
 * Creadores de las herramientas libres usadas para sintetizar a Simplez F:
   * [Proyecto icestorm](http://www.clifford.at/icestorm/), por Clifford Wolf and Mathias Lasser
   * [Arachne-pnr](https://github.com/cseed/arachne-pnr), por Cotton Seed
+  * [Icestudio](https://github.com/FPGAwars/icestudio), por Jesús Arroyo
+  * [Apio](https://github.com/FPGAwars/apio), por Jesús Arroyo
   
 * Herramientas para la simulación hardware de SIMPLEZ F:
   * **Simulador de Verilog**: [ícarus Verilog](http://iverilog.icarus.com/)
   * **Visualizador de señales**: [Gtkwave](http://gtkwave.sourceforge.net/)
+
+* Tarjeta [Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki), por Eladio Delagado
+* BQ esponsorizó este proyecto desde xxxx
 
 # Licencia
 
