@@ -1030,9 +1030,9 @@ Se genera el fichero **simplez.rpt** con el informe de tiempos y caminos crític
   * **Visualizador de señales**: [Gtkwave](http://gtkwave.sourceforge.net/)
 
 # Licencia
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/bq-logo-cc-sa-small-150px.png)
 
-Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+* All the code is licensed under a LGPL v3 license
+* Images, text and others are Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 # Referencias
 **[1]** Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos". Ed. ETS Ingenieros Telecomunicaciones, UPM. 2005. Madrid. ISBN: 9788474023121
