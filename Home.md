@@ -1,8 +1,6 @@
 # Procesador SIMPLEZ F
 
-TODO
-
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-01.jpg)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-01.png)
 
 # Repositorio
 
