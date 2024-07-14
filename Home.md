@@ -110,7 +110,7 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 * **Modo depuración**: Se configura en la síntesis. Permite conectar el registro A directamente al puerto de los leds, de forma que los 8 bits menos significativos se muestren en los leds. Muy útil para depurar
 * **Velocidad de comunicación configurable**: La comunicación la pantalla y teclado se hace a la velocidad de 115200 baudios, pero es configurable mediante un parámetro en la síntesis
 * **Pines**: El chip tiene los siguietes pines: clk, rstn, rx, tx, leds(8 bits), stop
-* **Frecuencia**: Nominal: 12Mhz (reloj en la icestick). Es la velocidad de funcionamiento normal
+* **Frecuencia**: Nominal: 12Mhz (reloj en la icezum Alhambra). Es la velocidad de funcionamiento normal
 * **Frecuencia máxima**: 56Mhz (calculado con la herramienta icetime)
 
 # FPGA y herramientas libres
