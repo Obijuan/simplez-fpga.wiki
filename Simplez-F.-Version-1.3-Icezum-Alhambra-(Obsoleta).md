@@ -1,4 +1,4 @@
-# Procesador SIMPLEZ F
+**NOTA: Esta es la documentación de la versión 1.3, que se hizo para la placa Icezum Alhambra. Está OBSOLETA. Para acceder a la versión actual ir a la [Página principal](https://github.com/Obijuan/simplez-fpga/wiki)**. Se ha dejado esta página con fines históricos
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-01.jpg)
 
