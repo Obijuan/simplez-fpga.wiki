@@ -70,13 +70,13 @@
 
 # Resumen
 
-TODO
-
 Implementación del **procesador simplez en Verilog**, y sintetizado en la **FPGA** de la tarjeta [Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki). Además se ha creado la [Toolchain-Simplez](https://pypi.python.org/pypi/toolchain-simplez/0.0.12), que contiene un **ensamblador** (SASM), para traducir los ficheros en ensamblador de simplez a su código máquina, un **simulador en consola** (SSIM), que permite comprobar si un programa ha funcionado correctamente y un **cargador** (SBOOT), para subir programas a Simplez desde el PC
 
-Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Los pantallazos de esta documentación están hechos para el **sistema operativo GNU/Linux Ubuntu 16.04.3 LTS**, que es el que tiene instalado el autor
+Todas las herramientas son **libres y multiplataforma**, por lo que se podría usar **desde cualquier sistema operativo**. Los pantallazos de esta documentación están hechos para el **sistema operativo GNU/Linux Ubuntu 22.04 LTS**, que es el que tiene instalado el autor
 
 # Introducción
+
+(TODO)  
 
 **Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores [1]. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
 
