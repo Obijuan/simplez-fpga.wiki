@@ -377,21 +377,23 @@ $ apio --version
 apio, version 0.9.5
 ```
 
-(TODO)  
+Simplemente nos indica la versión. Ahora ejecutamos este otro para **instalar el resto de dependencias de apio**: `apio install -a`
 
-Simplemente nos indica la versión. Ahora ejecutamos este otro para **instalar el resto de dependencias de apio**:
-
+```bash
+obijuan@Hoth:~
+$ apio install -a$ apio install -a
 ```
-$ apio install -a
-```
 
-Por último, ejecutamos este otro comando para **habilitar el Driver** de la Icezum Alhambra:
+Por último, ejecutamos este otro comando para **habilitar el Driver** de la Alhambra-II: `apio drivers --enable`
 
-```
+```bash
+obijuan@Hoth:~
 $ apio drivers --enable
 ```
 
 Tanto en Linux como mac nos pedirá **permisos de administración** para activar el driver. En windows debemos ser el administrador
+
+(TODO)  
 
 #### Paso opcional: Instalación de Apio-IDE
 
