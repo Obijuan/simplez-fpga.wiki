@@ -19,7 +19,7 @@
   * [Simplez en la placa Alhambra-II](#simplez-en-la-placa-alhambra-ii)
   * [Formato de instrucción](#formato-de-instrucci%C3%B3n)  
   * [Repertorio de Instrucciones](#repertorio-de-instrucciones)
-  * [Periféricos](https://github.com/Obijuan/simplez-fpga/wiki#perif%C3%A9ricos)
+  * [Periféricos](#perif%C3%A9ricos)
   * [Directivas del ensamblador](https://github.com/Obijuan/simplez-fpga/wiki#directivas-del-ensamblador)
 * [Ejemplos "Hola mundo" de programación](https://github.com/Obijuan/simplez-fpga/wiki#ejemplos-hola-mundo-de-programaci%C3%B3n)
   * [leds_on.asm: Encender todos los leds](https://github.com/Obijuan/simplez-fpga/wiki#leds_onasm-encender-todos-los-leds)
@@ -188,8 +188,6 @@ Cada instrucción tiene **2 campos**:
 
 ## Repertorio de instrucciones
 
-(TODO)  
-
 | Código (CO) | Nemónico | Usa CD | Descripción 
 |-------------|----------|--------|-------------
 | 0           | ST       | si     | Almacenar el registro A en la posicion de memoria indicada en el campo CD
@@ -209,6 +207,8 @@ Si los 3 bits de CO están a 1, significa que se trata de una **instrucción ext
 | 0xF   |  WAIT      | Realizar una pausa de 200ms
 
 ## Periféricos
+
+(TODO)  
 
 Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de la memoria**. El acceso a ellos es exactamente igual que el acceso a las posiciones de memoria. Con LD se hace una lectura y con ST una escritura
 
