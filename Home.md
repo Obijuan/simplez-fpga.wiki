@@ -26,7 +26,7 @@
   * [sec.asm: Secuencia de 2 estados por los LEDs](#secasm-secuencia-de-2-estados-por-los-leds)
   * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)  
 * [Manual de uso](#manual-de-uso)  
-  * [Instalación de las herramientas](https://github.com/Obijuan/simplez-fpga/wiki#instalaci%C3%B3n-de-las-herramientas)
+  * [Instalación de las herramientas](#instalaci%C3%B3n-de-las-herramientas)  
     * [Herramientas de síntesis](https://github.com/Obijuan/simplez-fpga/wiki#herramientas-de-s%C3%ADntesis) 
       * [Paso 1: Instalación de Icestudio](https://github.com/Obijuan/simplez-fpga/wiki#paso-1-instalaci%C3%B3n-de-icestudio)
       * [Paso opcional: Instalación de APIO](https://github.com/Obijuan/simplez-fpga/wiki#paso-opcional-instalaci%C3%B3n-de-apio)
@@ -347,11 +347,11 @@ RXDATA    DATA    0  ;-- 511:  Registro de datos
 
 # Manual de uso
 
-(TODO)  
-
 En esta sección se muestran los **pasos necesarios** para poder crear nuestros **programas en Simplez** y ejecutarlos en la máquina física real
 
 ## Instalación de las herramientas
+
+(TODO)  
 
 Usaremos dos tipos de herramientas, unas para la **síntesis** de Simplez-F en la FPGA y otras para **realizar la programación** (_toolchain de simplez_)
 
