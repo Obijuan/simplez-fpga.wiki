@@ -531,9 +531,9 @@ Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-04.jpg)
 
-(TODO)  
-
 Esto hace que el **procesador arranque**, y que empiece a leer la insrucción que se encuentra en la **dirección 0**. En nuestro caso, como hemos cargado en la memoria el programa **leds_on**, que **enciende todos los leds**, lo que veremos en la placa será esto:
+
+(TODO)  
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-05.jpg)
 
