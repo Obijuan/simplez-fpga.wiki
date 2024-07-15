@@ -20,7 +20,7 @@
   * [Formato de instrucción](#formato-de-instrucci%C3%B3n)  
   * [Repertorio de Instrucciones](#repertorio-de-instrucciones)
   * [Periféricos](#perif%C3%A9ricos)
-  * [Directivas del ensamblador](https://github.com/Obijuan/simplez-fpga/wiki#directivas-del-ensamblador)
+  * [Directivas del ensamblador](#directivas-del-ensamblador)  
 * [Ejemplos "Hola mundo" de programación](https://github.com/Obijuan/simplez-fpga/wiki#ejemplos-hola-mundo-de-programaci%C3%B3n)
   * [leds_on.asm: Encender todos los leds](https://github.com/Obijuan/simplez-fpga/wiki#leds_onasm-encender-todos-los-leds)
   * [sec.asm: Secuencia de 2 estados por los LEDs](https://github.com/Obijuan/simplez-fpga/wiki#secasm-secuencia-de-2-estados-por-los-leds)
@@ -208,8 +208,6 @@ Si los 3 bits de CO están a 1, significa que se trata de una **instrucción ext
 
 ## Periféricos
 
-(TODO)  
-
 Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de la memoria**. El acceso a ellos es exactamente igual que el acceso a las posiciones de memoria. Con LD se hace una lectura y con ST una escritura
 
 | Dirección  | Tipo    | Periférico | Descripción
@@ -221,6 +219,8 @@ Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de l
 | 511        | Entrada | Datos teclado   | Registro de datos del teclado. Se lee el dato recibido (sólo 8 bits)
 
 ## Directivas del ensamblador
+
+(TODO)  
 
 Las **directivas del ensamblador** que están implementadas en el **SASM** (_Simplez Assembler_), desarrollado en este proyecto son:
 
