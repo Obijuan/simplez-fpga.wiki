@@ -21,7 +21,7 @@
   * [Repertorio de Instrucciones](#repertorio-de-instrucciones)
   * [Periféricos](#perif%C3%A9ricos)
   * [Directivas del ensamblador](#directivas-del-ensamblador)  
-* [Ejemplos "Hola mundo" de programación](https://github.com/Obijuan/simplez-fpga/wiki#ejemplos-hola-mundo-de-programaci%C3%B3n)
+* [Ejemplos "Hola mundo" de programación](#ejemplos-hola-mundo-de-programaci%C3%B3n)  
   * [leds_on.asm: Encender todos los leds](https://github.com/Obijuan/simplez-fpga/wiki#leds_onasm-encender-todos-los-leds)
   * [sec.asm: Secuencia de 2 estados por los LEDs](https://github.com/Obijuan/simplez-fpga/wiki#secasm-secuencia-de-2-estados-por-los-leds)
   * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](https://github.com/Obijuan/simplez-fpga/wiki#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)
@@ -220,8 +220,6 @@ Los **periféricos** se encuentra **mapeados** en las **últimas posiciones de l
 
 ## Directivas del ensamblador
 
-(TODO)  
-
 Las **directivas del ensamblador** que están implementadas en el **SASM** (_Simplez Assembler_), desarrollado en este proyecto son:
 
 |  Directiva   | Descripción
@@ -232,6 +230,8 @@ Las **directivas del ensamblador** que están implementadas en el **SASM** (_Sim
 | etiq EQU val | Definir una etiqueta con nombre _etiq_ y cuyo valor es _val_
 
 # Ejemplos hola mundo de programación
+
+(TODO)  
 
 En la carpeta **asm** del proyecto se encuentra más ejemplos. Aquí se muestran algunos muy sencillos para hacerse una idea. Estos ejemplos se han hecho para **cargarse a partir de la dirección 0**, al inicio.  En una mejora posterior, se ha añadido un **bootloader** a Simplez de forma que se pueden cargar los programas muy fácilmente usando la herramienta **sboot** (ver apartado _Bootloader y Cargador sboot_). En estos casos los programas deben comenzar en la dirección h'40  (org h'40)
 
