@@ -521,7 +521,7 @@ El ensamblador también nos informa del tamaño del programa en palabras, y cual
 
 Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
  
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-2.png)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/simplez-sasm-2.png)
 
 ### Sintetizando el procesador con el programa en memoria
  
