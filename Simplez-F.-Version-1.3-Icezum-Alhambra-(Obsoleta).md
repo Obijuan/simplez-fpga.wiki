@@ -160,7 +160,7 @@ Se resumen en esta tabla:
 
 El chip simplez-F se sintetiza en la FPGA de la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icezum-alhambra-blocks.png)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/simplez-icezum-alhambra-blocks.png)
 
 En ella se encuentran el **resto de componentes** usados:
 * **Reloj de 12Mhz**, que se introduce por el pin de clk de Simplez-F
