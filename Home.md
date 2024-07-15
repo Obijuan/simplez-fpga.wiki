@@ -145,8 +145,6 @@ En versiones anteriores se utilizó la placa Icestick y la Icezum Alhambra:
 
 ## Los pines
 
-(TODO)  
-
 Los **pines** que conectan el "chip" simplez F con el exterior se muestran en la siguiente figura:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-f-pinout.png)
@@ -162,7 +160,9 @@ Se resumen en esta tabla:
 | **stop**    |  Salida    |  1   | Indica que Simplez ha ejecutado la instrucción HALT
 | **leds**    |  Salida    |  8   | Puerto de salida de 8 bits
 
-## Simplez en la placa Icezum Alhambra
+## Simplez en la placa Alhambra-II
+
+(TODO)  
 
 El chip simplez-F se sintetiza en la FPGA de la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 
