@@ -31,8 +31,7 @@
       * [Paso 1: Instalación de Icestudio](#paso-1-instalaci%C3%B3n-de-icestudio)
       * [Paso opcional: Instalación de APIO](#paso-opcional-instalaci%C3%B3n-de-apio)
     * [Paso 2: Instalación de la Toolchain de Simplez](#paso-2-instalaci%C3%B3n-de-la-toolchain-de-simplez)  
-    * [Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA](https://github.com/Obijuan/simplez-fpga/wiki#paso-3-descargar-la-carpeta-de-trabajo-de-simplez-fpga)
-    * [Opcional: Resaltado de sintáxis para Simplez en Atom](https://github.com/Obijuan/simplez-fpga/wiki#opcional-resaltado-de-sint%C3%A1xis-para-simplez-en-atom)
+    * [Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA](#paso-3-descargar-la-carpeta-de-trabajo-de-simplez-fpga)  
     * [Opcional: Herramienta de Simulación](https://github.com/Obijuan/simplez-fpga/wiki#opcional-herramienta-de-simulaci%C3%B3n)
       * [Sistemas Linux](https://github.com/Obijuan/simplez-fpga/wiki#sistemas-linux)
       * [Windows](https://github.com/Obijuan/simplez-fpga/wiki#windows)
@@ -438,22 +437,6 @@ options:
 ```
 $ git clone https://github.com/Obijuan/simplez-fpga
 ```
-
-### Opcional: Resaltado de sintáxis para Simplez en Atom
-
-Los programas en ensamblador de Símplez se pueden ver mejor si usamos un **resaltado de sintáxis**. Esto se consigue instalando [el paquete simplez-asm](https://atom.io/packages/simplez-asm) en el [editor Atom](https://atom.io/).
-
-Seguir los siguientes pasos:
-* Ir a las preferencias: Edit/preferences
-* Pinchar en el boton de intalar paquetes
-* Buscar "simplez"
-* Seleccionar el paquete simplez-asm e instalarlo
-* Al abrir un fichero .asm para simplez lo veremos resaltado
-
-Aquí se muestra un ejemplo:
-
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/atom-simplez-grammar-1.png)
-
 
 ### Opcional: Herramienta de simulación
 
