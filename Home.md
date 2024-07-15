@@ -117,8 +117,6 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 
 # FPGA y herramientas libres
 
-(TODO)  
-
 Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) de la familia **iCE40** de Lattice, usando **sólo herramientas libres**: [Apio](https://github.com/FPGAwars/apio), [Apio IDE](https://github.com/FPGAwars/apio-ide) y [Icestudio](https://github.com/FPGAwars/icestudio). Todas estas herramientas están basadas en el proyecto [icestorm](http://www.clifford.at/icestorm/), creado por **Clifford Wolf**. Con estas herramientas se genera el fichero de configuración (bitstream) **simplez.bin** y se carga en la FPGA para que se "convierta" en el procesador Simplez.
 
 Para la **simulación del hardware** también se usan exclusivamente **herramientas libres**, basadas en los proyectos [icarus verilog](http://iverilog.icarus.com/) y [gtkwave](http://gtkwave.sourceforge.net/)
@@ -130,6 +128,8 @@ Al ser herramientas libres, **pertenecen al patrinomio tecnológico de la humani
 Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimientos de arquitectura de ordenadores**. Este conocimiento es **universal**, y tiene todo el sentido del mundo transmitirlo usando **herramientas de nuestro patrimonio tecnológico**, que también nos pertenecen a todos.
 
 # Materiales
+
+(TODO)  
 
 Para **materializar a Simplez-F** sólo se necesita disponer de una placa con una **FPGA libre**, de la **familia ICE40** de Lattice, y un ordenador con cualquier sistema operativo (GNU/Linux, Mac, Windows). [En este tutorial se describen varias de estas placas con FPGAs](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-3:-La-Icezum-Alhambra-y-otras-placas-con-FPGAs-libres), donde se podría meter Simplez-F
 
