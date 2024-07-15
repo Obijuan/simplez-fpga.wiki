@@ -511,11 +511,11 @@ Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
  
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-01.png)
 
-(TODO)  
-
-Conectar la **Icezum Alhambra** al USB y le damos a la opción **Herramientas/Cargar** para comenzar la síntesis y que se cargue el circuito en la FPGA
+Conectar la **Alhambra-II** al USB y pinchamos en el icono de **Descargar**, en la parte inferior derecha. Comienza la síntesis y se cargua el circuito en la FPGA
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-02.png)
+
+(TODO)  
 
 Al cabo de **unos segundos** ya tendremos la **FPGA configurada**, y nos aparecerá una **notificación verde** en la parte inferior derecha
 
