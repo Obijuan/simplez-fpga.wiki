@@ -18,7 +18,7 @@
   * [Los pines](#los-pines)
   * [Simplez en la placa Alhambra-II](#simplez-en-la-placa-alhambra-ii)
   * [Formato de instrucción](#formato-de-instrucci%C3%B3n)  
-  * [Repertorio de Instrucciones](https://github.com/Obijuan/simplez-fpga/wiki#repertorio-de-instrucciones)
+  * [Repertorio de Instrucciones](#repertorio-de-instrucciones)
   * [Periféricos](https://github.com/Obijuan/simplez-fpga/wiki#perif%C3%A9ricos)
   * [Directivas del ensamblador](https://github.com/Obijuan/simplez-fpga/wiki#directivas-del-ensamblador)
 * [Ejemplos "Hola mundo" de programación](https://github.com/Obijuan/simplez-fpga/wiki#ejemplos-hola-mundo-de-programaci%C3%B3n)
@@ -176,8 +176,6 @@ La **Alhambra-II** se conecta al ordenador externo por el **usb**, a través de 
 
 ## Formato de instrucción
 
-(TODO)  
-
 En simplez, cada instrucción se almacena en **una única posición de memoria**. Por ello, las instrucciones son de **12 bits**, el mismo tamaño que las palabras de memoria
 
 El **formato** es el siguiente:
@@ -189,6 +187,8 @@ Cada instrucción tiene **2 campos**:
 * **CD**: Campo de dirección. Valor de **9 bits** para **acceder** a cualquiera de las **512 posiciones de la memoria**
 
 ## Repertorio de instrucciones
+
+(TODO)  
 
 | Código (CO) | Nemónico | Usa CD | Descripción 
 |-------------|----------|--------|-------------
