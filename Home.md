@@ -129,11 +129,11 @@ Simplez es un **procesador educativo**, cuya finalidad es **transmitir conocimie
 
 # Materiales
 
-(TODO)  
-
 Para **materializar a Simplez-F** sólo se necesita disponer de una placa con una **FPGA libre**, de la **familia ICE40** de Lattice, y un ordenador con cualquier sistema operativo (GNU/Linux, Mac, Windows). [En este tutorial se describen varias de estas placas con FPGAs](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-3:-La-Icezum-Alhambra-y-otras-placas-con-FPGAs-libres), donde se podría meter Simplez-F
 
-En esta documentación se está usando la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), que se puede conseguir a través de [AlhambraBits](https://alhambrabits.com/buy/)
+En esta documentación se está usando la placa [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki), que se puede conseguir a través de [AlhambraBits](https://alhambrabits.com/buy/)
+
+(TODO)  
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icezum-alhambra-03.jpg)
 
