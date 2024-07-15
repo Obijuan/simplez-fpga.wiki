@@ -38,7 +38,7 @@
       * [MAC](#mac)
   * [Probando ejemplos en Simplez](#probando-ejemplos-en-simplez)
     * [Ensamblando programas](https://github.com/Obijuan/simplez-fpga/wiki#ensamblando-programas)
-    * [Sintetizando el procesador con el programa en memoria](https://github.com/Obijuan/simplez-fpga/wiki#sintetizando-el-procesador-con-el-programa-en-memoria)
+    * [Sintetizando el procesador con el programa en memoria](#sintetizando-el-procesador-con-el-programa-en-memoria)  
     * [Hacer reset y arrancar el programa](https://github.com/Obijuan/simplez-fpga/wiki#hacer-reset-y-arrancar-el-programa)
   * [Simulando ejemplos en el PC con ssim](https://github.com/Obijuan/simplez-fpga/wiki#simulando-ejemplos-en-el-pc-con-ssim)
     * [Simplez1.asm: Simulando la suma de dos números](https://github.com/Obijuan/simplez-fpga/wiki#simplez1asm-simulando-la-suma-de-dos-n%C3%BAmeros)
@@ -502,12 +502,11 @@ E00   //-- [002]       HALT
 El ensamblador también nos informa del tamaño del programa en palabras, y cuales son código y cuales datos
 
 Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
- 
-(TODO)  
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-2.png)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-sasm-3.png)
 
 ### Sintetizando el procesador con el programa en memoria
+(TODO)  
  
 3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que **arrancar Icestudio** y **abrir** el fichero **simplez-top.ice**
  
