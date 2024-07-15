@@ -463,8 +463,6 @@ Instalar directamente desde la página oficial de [GTKWave](http://gtkwave.sourc
 
 ## Probando ejemplos en Simplez
 
-(TODO)  
-
 Para programar y ejecutar nuestros **programas en simplez** seguiremos los siguientes pasos:
 
 ### Ensamblando programas
@@ -491,7 +489,7 @@ Data:   1 words
  
 Podemos **visualizar** el fichero **prog.list** para comprobar que se ha generado el código máquina. Bien abriéndolo con un editor de texto, o en la propia consola (en línux):
  
- ```
+ ```bash
 $ cat prog.list
 203   //-- [000]       LD /VAL ;-- VAL = H'003 
 1FB   //-- [001]       ST /LEDS ;-- LEDS = H'1FB 
@@ -505,6 +503,8 @@ El ensamblador también nos informa del tamaño del programa en palabras, y cual
 
 Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
  
+(TODO)  
+
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-sasm-2.png)
 
 ### Sintetizando el procesador con el programa en memoria
