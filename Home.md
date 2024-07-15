@@ -33,10 +33,10 @@
     * [Paso 2: Instalación de la Toolchain de Simplez](#paso-2-instalaci%C3%B3n-de-la-toolchain-de-simplez)  
     * [Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA](#paso-3-descargar-la-carpeta-de-trabajo-de-simplez-fpga)  
     * [Opcional: Herramienta de Simulación](#opcional-herramienta-de-simulaci%C3%B3n)  
-      * [Sistemas Linux](https://github.com/Obijuan/simplez-fpga/wiki#sistemas-linux)
-      * [Windows](https://github.com/Obijuan/simplez-fpga/wiki#windows)
-      * [MAC](https://github.com/Obijuan/simplez-fpga/wiki#mac)
-  * [Probando ejemplos en Simplez](https://github.com/Obijuan/simplez-fpga/wiki#probando-ejemplos-en-simplez)
+      * [Sistemas Linux](#sistemas-linux)
+      * [Windows](#windows)
+      * [MAC](#mac)
+  * [Probando ejemplos en Simplez](#probando-ejemplos-en-simplez)
     * [Ensamblando programas](https://github.com/Obijuan/simplez-fpga/wiki#ensamblando-programas)
     * [Sintetizando el procesador con el programa en memoria](https://github.com/Obijuan/simplez-fpga/wiki#sintetizando-el-procesador-con-el-programa-en-memoria)
     * [Hacer reset y arrancar el programa](https://github.com/Obijuan/simplez-fpga/wiki#hacer-reset-y-arrancar-el-programa)
@@ -439,8 +439,6 @@ $ git clone https://github.com/Obijuan/simplez-fpga
 
 ### Opcional: Herramienta de simulación
 
-(TODO)  
-
 Opcionalmente, para los desarrolladores o personas interesadas en el funcionamiento interno de Simplez, se puede realizar una simulación usando la herramienta [GTKWave](http://gtkwave.sourceforge.net/)
 
 #### Sistemas Linux
@@ -464,6 +462,8 @@ Desde Windows se puede instalar muy fácilmente si ya tenemos instalado Apio. S�
 Instalar directamente desde la página oficial de [GTKWave](http://gtkwave.sourceforge.net/)
 
 ## Probando ejemplos en Simplez
+
+(TODO)  
 
 Para programar y ejecutar nuestros **programas en simplez** seguiremos los siguientes pasos:
 
