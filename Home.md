@@ -30,7 +30,6 @@
     * [Herramientas de síntesis](#herramientas-de-s%C3%ADntesis)  
       * [Paso 1: Instalación de Icestudio](#paso-1-instalaci%C3%B3n-de-icestudio)
       * [Paso opcional: Instalación de APIO](#paso-opcional-instalaci%C3%B3n-de-apio)
-      * [Paso opcional: Instalación de APIO-IDE](https://github.com/Obijuan/simplez-fpga/wiki#paso-opcional-instalaci%C3%B3n-de-apio-ide)
     * [Paso 2: Instalación de la Toolchain de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#paso-2-instalaci%C3%B3n-de-la-toolchain-de-simplez)
     * [Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA](https://github.com/Obijuan/simplez-fpga/wiki#paso-3-descargar-la-carpeta-de-trabajo-de-simplez-fpga)
     * [Opcional: Resaltado de sintáxis para Simplez en Atom](https://github.com/Obijuan/simplez-fpga/wiki#opcional-resaltado-de-sint%C3%A1xis-para-simplez-en-atom)
@@ -393,15 +392,9 @@ $ apio drivers --enable
 
 Tanto en Linux como mac nos pedirá **permisos de administración** para activar el driver. En windows debemos ser el administrador
 
-(TODO)  
-
-#### Paso opcional: Instalación de Apio-IDE
-
-[Apio-IDE](https://github.com/FPGAwars/apio-ide) es un entorno integrado para sintetizar simplez y poder trabajar directamente con sus ficheros en Verilog
-
-[Las instrucciones de instalación están disponibles en este enlace](https://github.com/FPGAwars/apio-ide/wiki#installation)
-
 ### Paso 2: Instalación de la Toolchain de Simplez
+
+(TODO)  
 
 Todas las herramientas para simplez están programadas en **python3**. Para instalarlas hay que ejecutar el comando:
 
