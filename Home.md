@@ -16,7 +16,7 @@
 * [Materiales](#materiales)
 * [Descripción de Simplez-F](#descripci%C3%B3n-de-simplez-f)
   * [Los pines](#los-pines)
-  * [Simplez en la Icezum Alhambra](#simplez-en-la-placa-icezum-alhambra)
+  * [Simplez en la placa Alhambra-II](#simplez-en-la-placa-alhambra-ii)
   * [Formato de instrucción](https://github.com/Obijuan/simplez-fpga/wiki#formato-de-instrucci%C3%B3n)
   * [Repertorio de Instrucciones](https://github.com/Obijuan/simplez-fpga/wiki#repertorio-de-instrucciones)
   * [Periféricos](https://github.com/Obijuan/simplez-fpga/wiki#perif%C3%A9ricos)
