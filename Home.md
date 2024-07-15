@@ -25,7 +25,7 @@
   * [leds_on.asm: Encender todos los leds](#leds_onasm-encender-todos-los-leds)
   * [sec.asm: Secuencia de 2 estados por los LEDs](#secasm-secuencia-de-2-estados-por-los-leds)
   * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)  
-* [Manual de uso](https://github.com/Obijuan/simplez-fpga/wiki#manual-de-uso)
+* [Manual de uso](#manual-de-uso)  
   * [Instalación de las herramientas](https://github.com/Obijuan/simplez-fpga/wiki#instalaci%C3%B3n-de-las-herramientas)
     * [Herramientas de síntesis](https://github.com/Obijuan/simplez-fpga/wiki#herramientas-de-s%C3%ADntesis) 
       * [Paso 1: Instalación de Icestudio](https://github.com/Obijuan/simplez-fpga/wiki#paso-1-instalaci%C3%B3n-de-icestudio)
@@ -285,8 +285,6 @@ LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
 
 ## eco.asm: Sacar por la pantalla todo lo enviado por el teclado
 
-(TODO)  
-
 Este es un programa más largo, que lee todo lo **recibido** por el **teclado** y lo **saca** por la **pantalla**. Además, todo lo recibido se saca también por los **leds**
 
 Se usa la **instrucción WAIT** al principio para emitir una ráfaga para indicar que el programa ha comenzado
@@ -348,6 +346,8 @@ RXDATA    DATA    0  ;-- 511:  Registro de datos
 ```
 
 # Manual de uso
+
+(TODO)  
 
 En esta sección se muestran los **pasos necesarios** para poder crear nuestros **programas en Simplez** y ejecutarlos en la máquina física real
 
