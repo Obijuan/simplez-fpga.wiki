@@ -371,7 +371,7 @@ Con esta herramienta podremos **sintetizar Simplez** con unos **pocos clicks** d
 
 Una vez instalado, abrimos una consola. Primero ejecutamos este comando para comprobar que está correctamente instalado: `apio --version`
 
-```
+```bash
 obijuan@Hoth:~
 $ apio --version
 apio, version 0.9.5
