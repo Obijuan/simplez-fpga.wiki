@@ -90,8 +90,6 @@ Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usa
 
 # Características de Simplez
 
-(TODO)  
-
 Simplez es un **procesador educacional mínimo**, que tiene las siguientes caracterísiticas:
 
 |   | Descripción  
@@ -104,6 +102,8 @@ Simplez es un **procesador educacional mínimo**, que tiene las siguientes carac
 | **Periféricos**:  | Teclado y pantalla, cada uno con dos registros (estado y datos), mapeados en memoria 
 
 ## Simplez-F
+
+(TODO)  
 
 Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren del simplez original:
 
