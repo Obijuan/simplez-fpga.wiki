@@ -82,8 +82,6 @@ Todas las herramientas son **libres y multiplataforma**, por lo que se podría u
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-02.jpg)
 
-(TODO)  
-
 Muchos estudiantes de ingeniería tienen ese **gen maker** que les hace [aprender construyendo](https://www.youtube.com/watch?v=94_uaafCR0w). **Necesitan construir** para llegar a comprender en su totalidad los conceptos. O dicho de otra manera, si no pueden construir cosas con los conceptos que se les enseñan, entonces pierden el interés.
 
 Ese era mi caso. Y aunque la asignatura de **Fundamentos de computadores**, donde aprendí Simplez, me enamoró, siempre se me quedó la espina clavada de no poder construir un Símplez real, para usarlo en proyectos reales, añadirle periféricos, ampliarlo, evolulcionarlo...
@@ -91,6 +89,9 @@ Ese era mi caso. Y aunque la asignatura de **Fundamentos de computadores**, dond
 Por eso ha nacido **Simplez F**, una implementación de **Simplez en FPGA**, usando además **herramientas libres**. 
 
 # Características de Simplez
+
+(TODO)  
+
 Simplez es un **procesador educacional mínimo**, que tiene las siguientes caracterísiticas:
 
 |   | Descripción  
