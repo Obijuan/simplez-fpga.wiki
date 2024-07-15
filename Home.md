@@ -513,15 +513,15 @@ Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
 
 Conectar la **Alhambra-II** al USB y pinchamos en el icono de **Descargar**, en la parte inferior derecha. Comienza la síntesis y se cargua el circuito en la FPGA
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-02.png)
-
-(TODO)  
+![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-02.png)  
 
 Al cabo de **unos segundos** ya tendremos la **FPGA configurada**, y nos aparecerá una **notificación verde** en la parte inferior derecha
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-03.png)
  
 ### Hacer reset y arrancar el programa
+
+(TODO)  
 
 Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **bug** pendiente en la implementación de Simplez, la inicialización a veces falla. Para asegurarse de que arranca bien la **secuencia a ejecutar** es la siguiente:
 
