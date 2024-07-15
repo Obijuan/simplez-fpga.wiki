@@ -131,7 +131,7 @@ Para **materializar a Simplez-F** sólo se necesita disponer de una placa con un
 
 En esta documentación se está usando la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), que se puede conseguir a través de [AlhambraBits](https://alhambrabits.com/buy/)
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icezum-alhambra-03.jpg)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/icezum-alhambra-03.jpg)
 
 En las versiones iniciales se utilizó la placa Icestick: [Documentación de Simplez-F en una Icestick](https://github.com/Obijuan/simplez-fpga/wiki/Simplez-F.-Version-1.2-Icestick-(Obsoleta))
 
