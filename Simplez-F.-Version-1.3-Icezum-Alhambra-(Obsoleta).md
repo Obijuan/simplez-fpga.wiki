@@ -8,8 +8,8 @@
 
 # Contenido
 
-* [Resumen](https://github.com/Obijuan/simplez-fpga/wiki#resumen)
-* [Introducción](https://github.com/Obijuan/simplez-fpga/wiki#introducci%C3%B3n)
+* [Resumen](#resumen)
+* [Introducción](#introducci%C3%B3n)
 * [Características de Símplez](https://github.com/Obijuan/simplez-fpga/wiki#caracter%C3%ADsticas-de-simplez)
   * [Simplez F](https://github.com/Obijuan/simplez-fpga/wiki#simplez-f)
 * [FPGA y herramientas libres](https://github.com/Obijuan/simplez-fpga/wiki#fpga-y-herramientas-libres)
