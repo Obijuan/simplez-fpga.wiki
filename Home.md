@@ -365,18 +365,19 @@ Con esta herramienta podremos **sintetizar Simplez** con unos **pocos clicks** d
 
 #### Paso opcional: Instalación de APIO
 
-(TODO)  
-
 [Apio](https://github.com/FPGAwars/apio) es una herramienta que nos permite sintetizar Simplez desde la **Consola** (y por eso, es la herramienta preferida de los desarrolladores/hackers). Está escrita en Python y se instala muy fácilmente con la herramienta pip, disponible con python
 
 [Las instrucciones de instalación de apio están aquí](https://github.com/FPGAwars/apio/wiki/Installation)
 
-Una vez instalado, abrimos una consola. Primero ejecutamos este comando para comprobar que está correctamente instalado
+Una vez instalado, abrimos una consola. Primero ejecutamos este comando para comprobar que está correctamente instalado: `apio --version`
 
 ```
+obijuan@Hoth:~
 $ apio --version
-apio, version 0.2.4.3
+apio, version 0.9.5
 ```
+
+(TODO)  
 
 Simplemente nos indica la versión. Ahora ejecutamos este otro para **instalar el resto de dependencias de apio**:
 
