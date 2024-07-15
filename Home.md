@@ -162,11 +162,11 @@ Se resumen en esta tabla:
 
 ## Simplez en la placa Alhambra-II
 
+El chip simplez-F se sintetiza en la FPGA de la [Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
+
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-alhambra-ii-blocks.svg)
+
 (TODO)  
-
-El chip simplez-F se sintetiza en la FPGA de la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
-
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icezum-alhambra-blocks.png)
 
 En ella se encuentran el **resto de componentes** usados:
 * **Reloj de 12Mhz**, que se introduce por el pin de clk de Simplez-F
