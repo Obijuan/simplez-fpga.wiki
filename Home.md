@@ -22,7 +22,7 @@
   * [Periféricos](#perif%C3%A9ricos)
   * [Directivas del ensamblador](#directivas-del-ensamblador)  
 * [Ejemplos "Hola mundo" de programación](#ejemplos-hola-mundo-de-programaci%C3%B3n)  
-  * [leds_on.asm: Encender todos los leds](https://github.com/Obijuan/simplez-fpga/wiki#leds_onasm-encender-todos-los-leds)
+  * [leds_on.asm: Encender todos los leds](#leds_onasm-encender-todos-los-leds)
   * [sec.asm: Secuencia de 2 estados por los LEDs](https://github.com/Obijuan/simplez-fpga/wiki#secasm-secuencia-de-2-estados-por-los-leds)
   * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](https://github.com/Obijuan/simplez-fpga/wiki#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)
 * [Manual de uso](https://github.com/Obijuan/simplez-fpga/wiki#manual-de-uso)
@@ -235,8 +235,6 @@ En la carpeta **asm** del proyecto hay más ejemplos. Aquí se muestran algunos 
 
 ## leds_on.asm: Encender todos los leds
 
-(TODO)  
-
 El programa "**hola mundo**" es el más sencillo: **encender todos los leds**. Para ello se escribe el valor hexadecimal `H'FF` en la dirección **507**, donde están mapeados los LEDs, y se ejecuta la instrucción HALT para terminar (esto hace que se encienda active la señal stop, conectada al pin D13, indicando que el procesador está parado. Si hemos conectado un LED externo en D13, se encenderá)
 
 ```asm
@@ -256,6 +254,8 @@ LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
 ```
 
 ## sec.asm: Secuencia de 2 estados por los leds
+
+(TODO)  
 
 Este ejemplo envía **2 valores diferentes** al puerto de los **leds**. Cada valor hace que se enciendan 2 leds. Los valores se van alternando uno a continuación del otro. Se usa la **instrucción WAIT** para hacer una pausa de 200ms
 
