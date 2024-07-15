@@ -506,11 +506,12 @@ Aquí se muestra un **pantallazo** en el terminal de **mi máquina**:
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-sasm-3.png)
 
 ### Sintetizando el procesador con el programa en memoria
-(TODO)  
  
 3. **Realizar la síntesis**:  Se genera un bitstream con simplez con la memoria inicializada con el programa prog.list. Para ello hay que **arrancar Icestudio** y **abrir** el fichero **simplez-top.ice**
  
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-01.png)
+
+(TODO)  
 
 Conectar la **Icezum Alhambra** al USB y le damos a la opción **Herramientas/Cargar** para comenzar la síntesis y que se cargue el circuito en la FPGA
 
