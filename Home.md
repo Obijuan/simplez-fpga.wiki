@@ -231,11 +231,11 @@ Las **directivas del ensamblador** que están implementadas en el **SASM** (_Sim
 
 # Ejemplos hola mundo de programación
 
-(TODO)  
-
-En la carpeta **asm** del proyecto hay más ejemplos. Aquí se muestran algunos muy sencillos para hacerse una idea. Estos ejemplos se han hecho para **cargarse a partir de la dirección 0**, al inicio.  En una mejora posterior, se ha añadido un **bootloader** a Simplez de forma que se pueden cargar los programas muy fácilmente usando la herramienta **sboot** (ver apartado _Bootloader y Cargador sboot_). En estos casos los programas deben comenzar en la dirección h'40  (org h'40)
+En la carpeta **asm** del proyecto hay más ejemplos. Aquí se muestran algunos muy sencillos para hacerse una idea. Estos ejemplos se han hecho para **cargarse a partir de la dirección 0**, al inicio.  En una mejora posterior, se ha añadido un **bootloader** a Simplez de forma que se pueden cargar los programas muy fácilmente usando la herramienta **sboot** (ver apartado _Bootloader y Cargador sboot_). En estos casos los programas deben comenzar en la dirección `h'40`  (org h'40)
 
 ## leds_on.asm: Encender todos los leds
+
+(TODO)  
 
 Es el programa "**hola mundo**" es el más sencillo: **encender todos los leds**. Para ello se escribe el valor hexadecimal **H'FF** en la dirección **507**, donde están mapeados los LEDs, y se ejecuta la instrucción HALT para terminar (esto hace que se encienda active la señal stop, conectada al pin D13, indicando que el procesador está parado. Si hemos conectado un LED externo en D13, se encenderá)
 
