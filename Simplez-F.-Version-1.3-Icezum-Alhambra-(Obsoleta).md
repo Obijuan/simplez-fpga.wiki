@@ -547,7 +547,7 @@ Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **
 
 2. **Apretar el pulsador SW2**, situado en la parte superior izquierda, para hacer un **reset de simplez**. 
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-04.jpg)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/Icezum-Alhambra-04.jpg)
 
 Esto hace que el **procesador arranque**, y que empiece a leer la insrucción que se encuentra en la **dirección 0**. En nuestro caso, como hemos cargado en la memoria el programa **leds_on**, que **enciende todos los leds**, lo que veremos en la placa será esto:
 
