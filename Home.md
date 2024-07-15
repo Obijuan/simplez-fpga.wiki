@@ -30,7 +30,7 @@
     * [Herramientas de síntesis](#herramientas-de-s%C3%ADntesis)  
       * [Paso 1: Instalación de Icestudio](#paso-1-instalaci%C3%B3n-de-icestudio)
       * [Paso opcional: Instalación de APIO](#paso-opcional-instalaci%C3%B3n-de-apio)
-    * [Paso 2: Instalación de la Toolchain de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#paso-2-instalaci%C3%B3n-de-la-toolchain-de-simplez)
+    * [Paso 2: Instalación de la Toolchain de Simplez](#paso-2-instalaci%C3%B3n-de-la-toolchain-de-simplez)  
     * [Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA](https://github.com/Obijuan/simplez-fpga/wiki#paso-3-descargar-la-carpeta-de-trabajo-de-simplez-fpga)
     * [Opcional: Resaltado de sintáxis para Simplez en Atom](https://github.com/Obijuan/simplez-fpga/wiki#opcional-resaltado-de-sint%C3%A1xis-para-simplez-en-atom)
     * [Opcional: Herramienta de Simulación](https://github.com/Obijuan/simplez-fpga/wiki#opcional-herramienta-de-simulaci%C3%B3n)
