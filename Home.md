@@ -169,10 +169,10 @@ El chip simplez-F se sintetiza en la FPGA de la [Alhambra-II](https://github.com
 (TODO)  
 
 En ella se encuentran el **resto de componentes** usados:
-* **Reloj de 12Mhz**, que se introduce por el pin de clk de Simplez-F
+* **Reloj de 12Mhz**, que se introduce por el pin de `clk` de Simplez-F
 * El **pin de stop** se saca al exterior de la placa, por el pin **D13** (para conectar un LED externo)
 * Los **8 leds verdes** conectados a los pines de salida LEDs
-* Un **conversor USB-serie** del que se conecta la señal DTR al pin de reset. Esto permite realizar el reset de simplez desde el ordenador externo. También se conectan los pines tx y tx para realizar la comunicación con el PC
+* Un **conversor USB-serie** del que se conecta la señal DTR al pin de reset. Esto permite realizar el reset de simplez desde el ordenador externo. También se conectan los pines `tx` y `rx` para realizar la comunicación con el PC
 
 La Icezum Alhambra se conecta al ordenador externo por el **usb**, a través de un **cable USB - microUSB** (como el de los móviles). Esto nos permite utilizar el teclado para enviar datos a simplez y la pantalla para recibirlos
 
