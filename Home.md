@@ -27,7 +27,7 @@
   * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)  
 * [Manual de uso](#manual-de-uso)  
   * [Instalación de las herramientas](#instalaci%C3%B3n-de-las-herramientas)  
-    * [Herramientas de síntesis](https://github.com/Obijuan/simplez-fpga/wiki#herramientas-de-s%C3%ADntesis) 
+    * [Herramientas de síntesis](#herramientas-de-s%C3%ADntesis)  
       * [Paso 1: Instalación de Icestudio](https://github.com/Obijuan/simplez-fpga/wiki#paso-1-instalaci%C3%B3n-de-icestudio)
       * [Paso opcional: Instalación de APIO](https://github.com/Obijuan/simplez-fpga/wiki#paso-opcional-instalaci%C3%B3n-de-apio)
       * [Paso opcional: Instalación de APIO-IDE](https://github.com/Obijuan/simplez-fpga/wiki#paso-opcional-instalaci%C3%B3n-de-apio-ide)
@@ -351,11 +351,11 @@ En esta sección se muestran los **pasos necesarios** para poder crear nuestros 
 
 ## Instalación de las herramientas
 
-(TODO)  
-
 Usaremos dos tipos de herramientas, unas para la **síntesis** de Simplez-F en la FPGA y otras para **realizar la programación** (_toolchain de simplez_)
 
 ### Herramientas de Síntesis
+
+(TODO)  
 
 La herramienta principal es [Icestudio](https://github.com/FPGAwars/icestudio), que es un entorno gráfico para hacer circuitos digitales
 
