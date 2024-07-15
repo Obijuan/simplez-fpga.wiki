@@ -135,11 +135,13 @@ En esta documentación se está usando la placa [Alhambra II](https://github.com
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-03.jpg)
 
-(TODO)  
-
-En las versiones iniciales se utilizó la placa Icestick: [Documentación de Simplez-F en una Icestick](https://github.com/Obijuan/simplez-fpga/wiki/Simplez-F.-Version-1.2-Icestick-(Obsoleta))
+En versiones anteriores se utilizó la placa Icestick y la Icezum Alhambra:
+* [Version 1.3: Icezum Alhambra](https://github.com/Obijuan/simplez-fpga/wiki/Simplez-F.-Version-1.3-Icezum-Alhambra-(Obsoleta))  
+* [Versión 1.2: Icestick](https://github.com/Obijuan/simplez-fpga/wiki/Simplez-F.-Version-1.2-Icestick-(Obsoleta))  
 
 # Descripción de Simplez-F
+
+(TODO)  
 
 **Breve descripción** del procesador **Simplez-F**
 
