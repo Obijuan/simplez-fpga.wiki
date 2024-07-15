@@ -394,13 +394,14 @@ Tanto en Linux como mac nos pedirá **permisos de administración** para activar
 
 ### Paso 2: Instalación de la Toolchain de Simplez
 
+Todas las herramientas para simplez están programadas en **python3**. Para instalarlas hay que ejecutar el comando: `sudo pip3 install toolchain-simplez`  
+
+```bash
+obijuan@Hoth:~
+$ sudo pip3 install toolchain-simplez
+```
+
 (TODO)  
-
-Todas las herramientas para simplez están programadas en **python3**. Para instalarlas hay que ejecutar el comando:
-
-```
-$ pip3 install toolchain-simplez
-```
 
 También es posible instalarso **sin privilegios de root**. En ese caso hay que ejecutar:
 
