@@ -233,7 +233,7 @@ Las **directivas del ensamblador** que están implementadas en el **SASM** (_Sim
 
 (TODO)  
 
-En la carpeta **asm** del proyecto se encuentran más ejemplos. Aquí se muestran algunos muy sencillos para hacerse una idea. Estos ejemplos se han hecho para **cargarse a partir de la dirección 0**, al inicio.  En una mejora posterior, se ha añadido un **bootloader** a Simplez de forma que se pueden cargar los programas muy fácilmente usando la herramienta **sboot** (ver apartado _Bootloader y Cargador sboot_). En estos casos los programas deben comenzar en la dirección h'40  (org h'40)
+En la carpeta **asm** del proyecto hay más ejemplos. Aquí se muestran algunos muy sencillos para hacerse una idea. Estos ejemplos se han hecho para **cargarse a partir de la dirección 0**, al inicio.  En una mejora posterior, se ha añadido un **bootloader** a Simplez de forma que se pueden cargar los programas muy fácilmente usando la herramienta **sboot** (ver apartado _Bootloader y Cargador sboot_). En estos casos los programas deben comenzar en la dirección h'40  (org h'40)
 
 ## leds_on.asm: Encender todos los leds
 
