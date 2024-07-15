@@ -471,7 +471,7 @@ Para programar y ejecutar nuestros **programas en simplez** seguiremos los sigui
 
 1. **Editar/crear el programa en ensamblador**: Usamos cualquier **editor de texto** para crear el archivo con el programa de simplez en **lenguaje ensamblador**. En estos pasos usaremos el programa de ejemplo **leds_on.asm**, presentado en los apartados anteriores
  
-2. **Ensamblar el programa**: Siempmre lo haremos desde el directorio `simplez-fpga/src`, que es donde se encuentran los ficheros de Simplez. Desde este directorio ensamblamos con el comando **sasm** (que es parte de las **toolchain-simplez**). Se nos generará el fichero **prog.list** con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria. Los pasos son los siguientes:
+2. **Ensamblar el programa**: Siempmre lo haremos desde el directorio `simplez-fpga/src`, que es donde se encuentran los ficheros de Simplez. **Desde este directorio** ensamblamos con el comando **sasm** (que es parte de las **toolchain-simplez**). Se nos generará el fichero **prog.list** con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria. Los pasos son los siguientes:
 
 Primero **ensamblamos** el ejemplo **leds_on.asm**
  
