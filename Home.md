@@ -24,7 +24,7 @@
 * [Ejemplos "Hola mundo" de programación](#ejemplos-hola-mundo-de-programaci%C3%B3n)  
   * [leds_on.asm: Encender todos los leds](#leds_onasm-encender-todos-los-leds)
   * [sec.asm: Secuencia de 2 estados por los LEDs](#secasm-secuencia-de-2-estados-por-los-leds)
-  * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](https://github.com/Obijuan/simplez-fpga/wiki#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)
+  * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)  
 * [Manual de uso](https://github.com/Obijuan/simplez-fpga/wiki#manual-de-uso)
   * [Instalación de las herramientas](https://github.com/Obijuan/simplez-fpga/wiki#instalaci%C3%B3n-de-las-herramientas)
     * [Herramientas de síntesis](https://github.com/Obijuan/simplez-fpga/wiki#herramientas-de-s%C3%ADntesis) 
@@ -255,8 +255,6 @@ LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
 
 ## sec.asm: Secuencia de 2 estados por los leds
 
-(TODO)  
-
 Este ejemplo envía **2 valores diferentes** al puerto de los **leds**. Cada valor hace que se enciendan 2 leds. Los valores se van alternando uno a continuación del otro. Se usa la **instrucción WAIT** para hacer una pausa de 200ms
 
 ```asm
@@ -286,6 +284,8 @@ LEDS      DATA    0  ;-- Todo lo escrito aqui se saca por los leds
 ```
 
 ## eco.asm: Sacar por la pantalla todo lo enviado por el teclado
+
+(TODO)  
 
 Este es un programa más largo, que lee todo lo **recibido** por el **teclado** y lo **saca** por la **pantalla**. Además, todo lo recibido se saca también por los **leds**
 
