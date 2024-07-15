@@ -551,7 +551,7 @@ Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **
 
 Esto hace que el **procesador arranque**, y que empiece a leer la insrucción que se encuentra en la **dirección 0**. En nuestro caso, como hemos cargado en la memoria el programa **leds_on**, que **enciende todos los leds**, lo que veremos en la placa será esto:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-05.jpg)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/Icezum-Alhambra-05.jpg)
 
 Además, el reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de simplez, por lo que el programa empezará a funcionar
 
