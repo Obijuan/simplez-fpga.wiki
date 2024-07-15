@@ -103,8 +103,6 @@ Simplez es un **procesador educacional mínimo**, que tiene las siguientes carac
 
 ## Simplez-F
 
-(TODO)  
-
 Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren del simplez original:
 
 * **Microcontrolador**: En vez de una cpu aislada, **Simplez-F es un microcontrolador** que incorpora una cpu de simplez, la memoria y los periféricos todo dentro del mismo chip (que es la FPGA). Hacia el exterior NO salen buses de datos ni direcciones, ya que todo está dentro (SoC)
@@ -115,9 +113,11 @@ Simplez-F es su **implementación en FPGA** y tiene algunas cosas que difieren d
 * **Velocidad de comunicación configurable**: La comunicación la pantalla y teclado se hace a la velocidad de 115200 baudios, pero es configurable mediante un parámetro en la síntesis
 * **Pines**: El chip tiene los siguietes pines: clk, rstn, rx, tx, leds(8 bits), stop
 * **Frecuencia**: Nominal: 12Mhz (reloj en la icezum Alhambra). Es la velocidad de funcionamiento normal
-* **Frecuencia máxima**: 56Mhz (calculado con la herramienta icetime)
+* **Frecuencia máxima**: 80Mhz
 
 # FPGA y herramientas libres
+
+(TODO)  
 
 Simplez-F está descrito en [lenguaje Verilog](https://es.wikipedia.org/wiki/Verilog) y se sintetiza en la [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_Gate_Array) modelo **iCE40HX1K** de Lattice, usando **sólo herramientas libres**: [Apio](https://github.com/FPGAwars/apio), [Apio IDE](https://github.com/FPGAwars/apio-ide) y [Icestudio](https://github.com/FPGAwars/icestudio). Todas estas herramientas están basadas en el proyecto [icestorm](http://www.clifford.at/icestorm/), creado por **Clifford Wolf**. Con estas herramientas se genera el fichero de configuración (bitstream) **simplez.bin** y se carga en la FPGA para que se "convierta" en el procesador Simplez.
 
