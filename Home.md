@@ -76,13 +76,13 @@ Todas las herramientas son **libres y multiplataforma**, por lo que se podría u
 
 # Introducción
 
-(TODO)  
-
 **Simplez** es un _ordenador ficticio_ creado por el profesor **Gregorio Fernández** para explicar los **principios básicos** de la arquitectura de los ordenadores [1]. Se trata de un **ordenador mínimo** que sirve de punto de partida, al que ir incorporando complejidad. Su objetivo es la docencia.
 
 **Simplez F** es su implementación en una **FPGA**, de manera que Simplez pasa de ser un procesador ficticio a uno que podemos tocar físicamente. Como si lo hubiésemos comprado en una tienda. Está listo para programarlo.
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-02.jpg)
+
+(TODO)  
 
 Muchos estudiantes de ingeniería tienen ese **gen maker** que les hace [aprender construyendo](https://www.youtube.com/watch?v=94_uaafCR0w). **Necesitan construir** para llegar a comprender en su totalidad los conceptos. O dicho de otra manera, si no pueden construir cosas con los conceptos que se les enseñan, entonces pierden el interés.
 
