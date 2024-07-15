@@ -17,7 +17,7 @@
 * [Descripción de Simplez-F](#descripci%C3%B3n-de-simplez-f)
   * [Los pines](#los-pines)
   * [Simplez en la placa Alhambra-II](#simplez-en-la-placa-alhambra-ii)
-  * [Formato de instrucción](https://github.com/Obijuan/simplez-fpga/wiki#formato-de-instrucci%C3%B3n)
+  * [Formato de instrucción](#formato-de-instrucci%C3%B3n)  
   * [Repertorio de Instrucciones](https://github.com/Obijuan/simplez-fpga/wiki#repertorio-de-instrucciones)
   * [Periféricos](https://github.com/Obijuan/simplez-fpga/wiki#perif%C3%A9ricos)
   * [Directivas del ensamblador](https://github.com/Obijuan/simplez-fpga/wiki#directivas-del-ensamblador)
@@ -166,17 +166,17 @@ El chip simplez-F se sintetiza en la FPGA de la [Alhambra-II](https://github.com
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-alhambra-ii-blocks.svg)
 
-(TODO)  
-
 En ella se encuentran el **resto de componentes** usados:
 * **Reloj de 12Mhz**, que se introduce por el pin de `clk` de Simplez-F
 * El **pin de stop** se saca al exterior de la placa, por el pin **D13** (para conectar un LED externo)
 * Los **8 leds verdes** conectados a los pines de salida LEDs
 * Un **conversor USB-serie** del que se conecta la señal DTR al pin de reset. Esto permite realizar el reset de simplez desde el ordenador externo. También se conectan los pines `tx` y `rx` para realizar la comunicación con el PC
 
-La Icezum Alhambra se conecta al ordenador externo por el **usb**, a través de un **cable USB - microUSB** (como el de los móviles). Esto nos permite utilizar el teclado para enviar datos a simplez y la pantalla para recibirlos
+La **Alhambra-II** se conecta al ordenador externo por el **usb**, a través de un **cable USB - microUSB** (como el de los móviles). Esto nos permite utilizar el teclado para enviar datos a simplez y la pantalla para recibirlos
 
 ## Formato de instrucción
+
+(TODO)  
 
 En simplez, cada instrucción se almacena en **una única posición de memoria**. Por ello, las instrucciones son de **12 bits**, el mismo tamaño que las palabras de memoria
 
