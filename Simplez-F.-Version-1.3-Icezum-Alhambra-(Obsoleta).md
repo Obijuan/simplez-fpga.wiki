@@ -543,7 +543,7 @@ Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **
 
 1. **Apretar el pulsador de reset rojo** situado en el extremo inferior derecho de la Icezum Alhambra
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-03.jpg)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/Icezum-Alhambra-03.jpg)
 
 2. **Apretar el pulsador SW2**, situado en la parte superior izquierda, para hacer un **reset de simplez**. 
 
