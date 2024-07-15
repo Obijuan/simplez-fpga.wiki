@@ -23,7 +23,7 @@
   * [Directivas del ensamblador](#directivas-del-ensamblador)  
 * [Ejemplos "Hola mundo" de programación](#ejemplos-hola-mundo-de-programaci%C3%B3n)  
   * [leds_on.asm: Encender todos los leds](#leds_onasm-encender-todos-los-leds)
-  * [sec.asm: Secuencia de 2 estados por los LEDs](https://github.com/Obijuan/simplez-fpga/wiki#secasm-secuencia-de-2-estados-por-los-leds)
+  * [sec.asm: Secuencia de 2 estados por los LEDs](#secasm-secuencia-de-2-estados-por-los-leds)
   * [eco.asm: Sacar por la pantalla todo lo enviado por el teclado](https://github.com/Obijuan/simplez-fpga/wiki#ecoasm-sacar-por-la-pantalla-todo-lo-enviado-por-el-teclado)
 * [Manual de uso](https://github.com/Obijuan/simplez-fpga/wiki#manual-de-uso)
   * [Instalación de las herramientas](https://github.com/Obijuan/simplez-fpga/wiki#instalaci%C3%B3n-de-las-herramientas)
