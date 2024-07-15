@@ -521,13 +521,14 @@ Al cabo de **unos segundos** ya tendremos la **FPGA configurada**, y nos aparece
  
 ### Hacer reset y arrancar el programa
 
-(TODO)  
-
 Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **bug** pendiente en la implementación de Simplez, la inicialización a veces falla. Para asegurarse de que arranca bien la **secuencia a ejecutar** es la siguiente:
 
-1. **Apretar el pulsador de reset rojo** situado en el extremo inferior derecho de la Icezum Alhambra
+1. **Apretar el pulsador de reset** situado en el extremo inferior derecho de la Alhambra-II
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-03-2.jpg)
+
+
+(TODO)  
 
 2. **Apretar el pulsador SW2**, situado en la parte superior izquierda, para hacer un **reset de simplez**. 
 
