@@ -32,7 +32,7 @@
       * [Paso opcional: Instalación de APIO](#paso-opcional-instalaci%C3%B3n-de-apio)
     * [Paso 2: Instalación de la Toolchain de Simplez](#paso-2-instalaci%C3%B3n-de-la-toolchain-de-simplez)  
     * [Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA](#paso-3-descargar-la-carpeta-de-trabajo-de-simplez-fpga)  
-    * [Opcional: Herramienta de Simulación](https://github.com/Obijuan/simplez-fpga/wiki#opcional-herramienta-de-simulaci%C3%B3n)
+    * [Opcional: Herramienta de Simulación](#opcional-herramienta-de-simulaci%C3%B3n)  
       * [Sistemas Linux](https://github.com/Obijuan/simplez-fpga/wiki#sistemas-linux)
       * [Windows](https://github.com/Obijuan/simplez-fpga/wiki#windows)
       * [MAC](https://github.com/Obijuan/simplez-fpga/wiki#mac)
