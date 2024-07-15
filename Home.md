@@ -473,20 +473,21 @@ Para programar y ejecutar nuestros **programas en simplez** seguiremos los sigui
  
 2. **Ensamblar el programa**: Siempmre lo haremos desde el directorio `simplez-fpga/src`, que es donde se encuentran los ficheros de Simplez. **Desde este directorio** ensamblamos con el comando **sasm** (que es parte de las **toolchain-simplez**). Se nos generará el fichero **prog.list** con el código máquina (y el código ensamblador en los comentarios). Este fichero está en formato de memoria de verilog, de forma que en la síntesis se lee y se usa para inicializar la memoria. Los pasos son los siguientes:
 
-Primero **ensamblamos** el ejemplo **leds_on.asm**
+Primero **ensamblamos** el ejemplo **leds_on.asm**: `sasm ../asm/leds_on.asm`
  
-```
-$ sasm ../asm/leds_on.asm 
-Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
+$ sasm ../asm/leds_on.asm
+Assembler for the SIMPLEZ microprocessor (Version: v1.3)
 Released under the GPL license
 
 OK! Machine code for SIMPLEZ generated
 
 File: prog.list
 Size:   4 words
-  Code: 3 words
-  data: 1 words
- ```
+Code:   3 words
+Data:   1 words
+```
  
 Podemos **visualizar** el fichero **prog.list** para comprobar que se ha generado el código máquina. Bien abriéndolo con un editor de texto, o en la propia consola (en línux):
  
