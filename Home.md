@@ -141,11 +141,11 @@ En versiones anteriores se utilizó la placa Icestick y la Icezum Alhambra:
 
 # Descripción de Simplez-F
 
-(TODO)  
-
 **Breve descripción** del procesador **Simplez-F**
 
 ## Los pines
+
+(TODO)  
 
 Los **pines** que conectan el "chip" simplez F con el exterior se muestran en la siguiente figura:
 
