@@ -428,17 +428,18 @@ options:
 
 ### Paso 3: Descargar la carpeta de trabajo de Simplez-FPGA
 
-(TODO)  
-
 * Nos **bajamos** este archivo **.zip** con todo el proyecto: [simplez-fpga-master.zip](https://github.com/Obijuan/simplez-fpga/archive/master.zip) y lo **descomprimimos**
 
-* Opcionalmente, en vez de bajar el .zip, podemos clonar el respositorio (opción para desarrolladores)
+* Opcionalmente, en vez de bajar el .zip, podemos clonar el respositorio (opción para desarrolladores): `git clone https://github.com/Obijuan/simplez-fpga`
 
-```
+```bash
+obijuan@Hoth:~/Develop
 $ git clone https://github.com/Obijuan/simplez-fpga
 ```
 
 ### Opcional: Herramienta de simulación
+
+(TODO)  
 
 Opcionalmente, para los desarrolladores o personas interesadas en el funcionamiento interno de Simplez, se puede realizar una simulación usando la herramienta [GTKWave](http://gtkwave.sourceforge.net/)
 
