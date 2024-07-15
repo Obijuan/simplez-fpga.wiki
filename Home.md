@@ -237,7 +237,7 @@ En la carpeta **asm** del proyecto hay más ejemplos. Aquí se muestran algunos 
 
 (TODO)  
 
-Es el programa "**hola mundo**" es el más sencillo: **encender todos los leds**. Para ello se escribe el valor hexadecimal **H'FF** en la dirección **507**, donde están mapeados los LEDs, y se ejecuta la instrucción HALT para terminar (esto hace que se encienda active la señal stop, conectada al pin D13, indicando que el procesador está parado. Si hemos conectado un LED externo en D13, se encenderá)
+El programa "**hola mundo**" es el más sencillo: **encender todos los leds**. Para ello se escribe el valor hexadecimal ´H'FF´ en la dirección **507**, donde están mapeados los LEDs, y se ejecuta la instrucción HALT para terminar (esto hace que se encienda active la señal stop, conectada al pin D13, indicando que el procesador está parado. Si hemos conectado un LED externo en D13, se encenderá)
 
 ```asm
 ;-- Programas de ejemplo para Simplez
