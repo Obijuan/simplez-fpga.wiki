@@ -355,17 +355,17 @@ Usaremos dos tipos de herramientas, unas para la **síntesis** de Simplez-F en l
 
 ### Herramientas de Síntesis
 
-(TODO)  
-
 La herramienta principal es [Icestudio](https://github.com/FPGAwars/icestudio), que es un entorno gráfico para hacer circuitos digitales
 
 #### Paso 1: Instalación de Icestudio
 
-Icestudio es una herramienta multiplataforma (Linux, Windows, Mac). [Seguir las instrucciones de instalación descritas en este tutorial](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!)
+Icestudio es una herramienta multiplataforma (Linux, Windows, Mac). [Seguir las instrucciones de instalación en la wiki de Icestudio](https://github.com/FPGAwars/icestudio/wiki/Installation)
 
 Con esta herramienta podremos **sintetizar Simplez** con unos **pocos clicks** de ratón, desde el entorno gráfico. Es muy cómodo y fácil
 
 #### Paso opcional: Instalación de APIO
+
+(TODO)  
 
 [Apio](https://github.com/FPGAwars/apio) es una herramienta que nos permite sintetizar Simplez desde la **Consola** (y por eso, es la herramienta preferida de los desarrolladores/hackers). Está escrita en Python y se instala muy fácilmente con la herramienta pip, disponible con python
 
