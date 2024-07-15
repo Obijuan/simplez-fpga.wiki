@@ -535,7 +535,7 @@ Conectar la **Icezum Alhambra** al USB y le damos a la opción **Herramientas/Ca
 
 Al cabo de **unos segundos** ya tendremos la **FPGA configurada**, y nos aparecerá una **notificación verde** en la parte inferior derecha
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-03.png)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/simplez-icestudio-03.png)
  
 ### Hacer reset y arrancar el programa
 
