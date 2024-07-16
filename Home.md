@@ -901,13 +901,12 @@ EXECUTING!!!
 
 ## sboot en modo test
 
-(TODO)  
-
 El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los LEDs, sin cargarlo de ningún fichero y sin necesidad de tener que ensamblar
 
 Para probarlo hay que poner:
 
-```
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga
 $ sboot -t 1
 Test!
 Bootloader ready!!!!
@@ -915,6 +914,8 @@ EXECUTING!!!
 ```
 
 Esta es la **secuencia generada**, de 4 estados:
+
+(TODO)  
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icezum-sec2-anim.gif)
 
