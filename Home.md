@@ -588,14 +588,21 @@ Data:   3 words
  
 (TODO)  
 
-2. **Arrancar el simulador**. El programa se encuentra en el directorio toolchain-simplez. Usamos el intérprete de python en modo interactivo (o el intérprete avanzado, ipython3):
+2. **Arrancar el simulador**. El programa se encuentra en el directorio **toolchain-simplez**. Usamos el **intérprete de python en modo interactivo**: `python3 -i ../toolchain-simplez/ssim.py`  
+También se puede usar el intérprete avanzado: **ipython3**: `ipython3 -i ../toolchain-simplez/ssim.py` (Es el que voy a usar en esta documentación)
  
- ```
-$ python3 -i toolchain-simplez/ssim.py
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
+$ ipython3 -i ../toolchain-simplez/ssim.py
+Python 3.10.12 (main, Mar 22 2024, 16:50:05) [GCC 11.4.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
 
 prog.list loaded into memory!
->>> 
- ```
+
+In [1]:
+```
+
  Se carga el programa prog.list en memoria y nos aparece el prompt de python para introducir comandos
  
 3. **Ver el programa cargado**. Ejecutamos el siguiente comando para comprobar las primeras posiciones de memoria:
