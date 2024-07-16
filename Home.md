@@ -585,8 +585,6 @@ Size:   7 words
 Code:   4 words
 Data:   3 words
  ```
- 
-(TODO)  
 
 2. **Arrancar el simulador**. El programa se encuentra en el directorio **toolchain-simplez**. Usamos el **intérprete de python en modo interactivo**: `python3 -i ../toolchain-simplez/ssim.py`  
 También se puede usar el intérprete avanzado: **ipython3**: `ipython3 -i ../toolchain-simplez/ssim.py` (Es el que voy a usar en esta documentación)
@@ -602,6 +600,8 @@ prog.list loaded into memory!
 
 In [1]:
 ```
+
+(TODO)  
 
  Se carga el programa prog.list en memoria y nos aparece el prompt de python para introducir comandos
  
