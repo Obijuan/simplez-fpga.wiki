@@ -58,13 +58,12 @@
     * [Parámetros](#par%C3%A1metros)  
     * [Pines](#pines)  
   * [Diagrama de bloques](#diagrama-de-bloques)  
-  * [Recursos](https://github.com/Obijuan/simplez-fpga/wiki#recursos)
-  * [Análisis de tiempos](https://github.com/Obijuan/simplez-fpga/wiki#an%C3%A1lisis-de-tiempo)
-* [Autor](https://github.com/Obijuan/simplez-fpga/wiki#author)
-* [Créditos](https://github.com/Obijuan/simplez-fpga/wiki#cr%C3%A9ditos)
-* [Licencia](https://github.com/Obijuan/simplez-fpga/wiki#licencia)
-* [Referencias](https://github.com/Obijuan/simplez-fpga/wiki#referencias)
-* [Enlaces](https://github.com/Obijuan/simplez-fpga/wiki#enlaces)
+  * [Recursos y frecuencia máxima](#recursos-y-frecuencia-m%C3%A1xima)  
+* [Autor](#author)  
+* [Créditos](#cr%C3%A9ditos)  
+* [Licencia](#licencia)  
+* [Referencias](#referencias)  
+* [Enlaces](#enlaces)  
 
 # Resumen
 
