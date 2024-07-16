@@ -1073,6 +1073,14 @@ Los recursos de la FPGA consumidos por Símplez, así como la frecuencia máxima
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-icestudio-05.png)  
 
+Nos aparece información en la parte inferior, pero si no hemos sintetizado antes el diseño estará en blanco. En ese caso pinchamos en el icono de **Build** para realizar la síntesis y obtener los recursos
+
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-icestudio-06.png)  
+
+Una vez finalizada la síntesis ya veremos tanto los **recursos consumidos** como la **frecuencia máxima de funcionamiento**: 
+
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-icestudio-07.png)  
+
 (TODO)  
 
 Los **recursos usados** de la FPGA **ICE40HX1K** al sintetizar **simplez-F** se muestran en la siguiente tabla:
