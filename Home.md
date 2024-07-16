@@ -656,9 +656,9 @@ Micro stopped! Halt executed
 In [4]:
 ```
 
-(TODO)
-
 Al final se muestra el valor de los registros al terminar. El registro A contiene la suma de los dos (15), y el contador de programa (PC) apunta a la dirección 4
+
+(TODO)  
  
 6. **Comprobar las variables**. Por último comprobamos las variables otra vez, para ver si se ha almacenado el resultado correctamente:
 ```
