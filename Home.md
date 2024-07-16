@@ -544,7 +544,9 @@ $ sreset
 
 (TODO)  
 
-Opcionalmente, podemos **conectar** un LED a la **salida D13**, que se encenderá simepre que simplez ejecute la instrucción **HALT** y se pare. En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego el de HALT:
+Opcionalmente, podemos **conectar** un LED a la **salida D13**, que se encenderá simepre que simplez ejecute la instrucción **HALT** y se pare. Puedes encontrar más información sobre cómo conectar LEDs a la Alhambra II en el **Cuaderno ténico 16 de FPGAs Libres**: [CT.16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
+
+En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego el de HALT:
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-06.jpg)
 
@@ -1040,4 +1042,4 @@ Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos cr
 * [Materiales didácticos](http://dit.upm.es/~gfer/ffoo/materiales.html). Página del DIT, ETSIT, UPM Madrid.
 * [Micro simplez en VHDL](http://opencores.com/project,usimplez). Implementación de micro-simplez en lenguaje VHDL
 * [Descripción de Simplez](http://papa.det.uvigo.es/~theiere/cursos/ppold/Dagra/Simplez/simplezDS.html). Universidad de Vigo
-
+* [CT.16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT). Cuaderno Ténico de FPGAs Libres, Número 16  
