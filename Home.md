@@ -635,7 +635,7 @@ Vemos que los valores iniciales de estas variables, efectivamente son 7, 8 y 0
 
 (TODO)
 
-5. **Ejecutar el programa**. Tecleamos el comando **s.run()** para ejecutar el programa hasta que termine:
+5. **Ejecutar el programa**. Tecleamos el comando `s.run()` para ejecutar el programa hasta que termine:
 
 ```
 >>> s.run()
