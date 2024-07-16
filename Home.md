@@ -1015,8 +1015,6 @@ En la **simulación hardware** se pueden añadir/quitar señales, para dejar só
 
 # Implementación
 
-(TODO)  
-
 Aunque **simplez-F** es 100% compatible con el **simplez original**, su implementación es muy distinta a las mostradas en el libro de texto [1]. Las principales diferencias son:
 
 * Simplez-F es un **microcontrolador**: toda la memoria y los periféricos están dentro del chip
@@ -1025,6 +1023,8 @@ Aunque **simplez-F** es 100% compatible con el **simplez original**, su implemen
 * Acceso de datos a la alu a través de un multiplexor: dependiendo de donde provengan: memoria o periféricos
 * Los nombres de las microórdenes son diferentes
 * **NO** se usan **puertas triestado**
+
+(TODO)  
 
 ## Entidad símplez
 
