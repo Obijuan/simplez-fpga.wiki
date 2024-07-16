@@ -819,6 +819,7 @@ END
 Se ensambla normalmente. En vez de grabarlo en el fichero prog.list lo haremos en **sec1.list**: `sasm ../asm/boot_02_sec1.asm -o sec1.list`  
 
 ```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sasm ../asm/boot_02_sec1.asm -o sec1.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.3)
 Released under the GPL license
@@ -831,15 +832,12 @@ Code:   7 words
 Data:   2 words
 ```
 
-### Cargando el ejemplo con sboot
-
-(TODO)  
+### Cargando el ejemplo con sboot 
 
 Para cargar el ejemplo anterior en simplez ejecutamos:
 
-(**NOTA:** Tenemos que tener instalada la biblioteca python3-serial)
-
-```
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sboot sec1.list
 File: sec1.list
 Size: 9 words
@@ -847,6 +845,8 @@ Initial address: H'040
 Bootloader ready!!!!
 EXECUTING!!!
 ```
+
+(TODO)  
 
 En menos de **1 segundo** tenemos el programa cargado y veremos cómo parpadean los leds
 
