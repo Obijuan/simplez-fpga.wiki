@@ -537,7 +537,7 @@ Esto hace que el **procesador arranque**, y que empiece a leer la insrucción qu
 
 Además, el reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de Simplez, por lo que el programa empezará a funcionar: `sreset`
 
-```
+```bash
 obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sreset
 ```
