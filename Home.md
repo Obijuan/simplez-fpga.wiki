@@ -50,7 +50,7 @@
     * [Cargando el ejemplo con sboot](#cargando-el-ejemplo-con-sboot)  
   * [Más ejemplos](#m%C3%A1s-ejemplos)  
   * [Sboot en modo test](#sboot-en-modo-test)  
-  * [Sboot en modo interactivo](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-interactivo)
+  * [Sboot en modo interactivo](#sboot-en-modo-interactivo)  
 * [Inicializando un programa](https://github.com/Obijuan/simplez-fpga/wiki#inicializando-un-programa)
 * [Simulación Hardware](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-hardware)
 * [Implementación](https://github.com/Obijuan/simplez-fpga/wiki#implementaci%C3%B3n)
@@ -917,9 +917,9 @@ Esta es la **secuencia generada**, de 4 estados:
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-sec2-anim.gif)
 
-(TODO)  
-
 ## sboot en modo interactivo
+
+(TODO)  
 
 Para probar programas en simplez que se comunican con el PC (que usan el teclado y la pantalla de simplez), utilizamos el **modo interactivo** de sboot.  En este modo, sboot carga el programa en la RAM de simplez y se convierte en un **terminal**: todo lo que escribamos se enviará a simplez y todo lo recibido de simplez se mostrará en pantalla
 
