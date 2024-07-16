@@ -850,17 +850,18 @@ En menos de **1 segundo** tenemos el programa cargado y veremos cómo parpadean 
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-sec1-anim.gif)
 
-(TODO)  
-
 Si no hubiésemos grabado el bootloader, obtendríamos el siguiente **mensaje de error**:
 
-```
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sboot sec1.list
 File: sec1.list
 Size: 9 words
 Initial address: H'040
 ERROR: NO bootloader
 ```
+
+(TODO)  
 
 ## Más ejemplos
 
