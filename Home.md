@@ -754,8 +754,6 @@ Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 d
 
 # Bootloader y Cargador sboot
 
-(TODO)  
-
 Para **facilitar la carga de programas** en simplez, y sobre todo, para  **comprender mejor** cómo funcionan los **microcontroladores reales**, se ha creado un **Bootloader** en simplez. Está programado en ensamblador de simplez y se almacena a partir de la **dirección 0**. Ocupa 60 palabras de memoria
 
 Una vez cargado, al arrancar simplez se ejecuta este bootloader, que envía un dato al PC por el puerto serie para indicar que está listo. Desde el PC, con el programa **sboot** (parte de toolchain-simplez), se envía el programa en código máquina que se quiere cargar en simplez. Es muy importante que este  programa **empiece a partir de la dirección h'40** (porque antes se encuentra el propio bootloader). El bootloader recibe las palabras del programa y las almacena en memoria. Al terminar le pasa el control al nuevo programa cargado.
@@ -763,6 +761,8 @@ Una vez cargado, al arrancar simplez se ejecuta este bootloader, que envía un d
 Este proceso es muy rápido, lo que nos permite cargar y ejecutar programas en simplez, todas las veces que queramos
 
 ## Grabando el bootloader
+
+(TODO)  
 
 Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conocemos. Nos situamos en el **directorio src**
 
