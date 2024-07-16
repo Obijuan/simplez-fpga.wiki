@@ -816,24 +816,24 @@ val2     DATA h'3C
 END
 ```
 
-(TODO)  
+Se ensambla normalmente. En vez de grabarlo en el fichero prog.list lo haremos en **sec1.list**: `sasm ../asm/boot_02_sec1.asm -o sec1.list`  
 
-Se ensambla normalmente. En vez de grabarlo en el fichero prog.list lo haremos en **sec1.list**:
-
-```
-$ sasm asm/boot_02_sec1.asm -o sec1.list
-Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+```asm
+$ sasm ../asm/boot_02_sec1.asm -o sec1.list
+Assembler for the SIMPLEZ microprocessor (Version: v1.3)
 Released under the GPL license
 
 OK! Machine code for SIMPLEZ generated
 
 File: sec1.list
 Size:   9 words
-  Code: 7 words
-  data: 2 words
+Code:   7 words
+Data:   2 words
 ```
 
 ### Cargando el ejemplo con sboot
+
+(TODO)  
 
 Para cargar el ejemplo anterior en simplez ejecutamos:
 
