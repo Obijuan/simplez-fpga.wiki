@@ -762,8 +762,6 @@ Este proceso es muy rápido, lo que nos permite cargar y ejecutar programas en s
 
 ## Grabando el bootloader
 
-(TODO)  
-
 Para utilizarlo, el primer paso es cargarlo en la FPGA de la manera que ya conocemos. Nos situamos en el directorio `simplez-fpga/src`
 
 * **Ensamblar el bootloader**: `sasm ../asm/boot/boot.asm -o boot.list`
@@ -781,6 +779,8 @@ Size:   63 words
 Code:   54 words
 Data:   9 words
 ```
+
+(TODO)  
 
 * **Sintetizar**:
 
