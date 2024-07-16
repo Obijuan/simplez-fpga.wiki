@@ -786,13 +786,13 @@ Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos *"boot.lis
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-04.png)
 
-(TODO)  
-
 Y pinchamos en el icono de **upload**. Comienza la síntesis y posteriormente la carga en la placa Alhambra-II
 
 Ya tenemos un Símplez con el **bootloader grabado** en la memoria de Simplez. El sistema se queda listo para cargar programas a través de **sboot**
 
 ## Ejemplo: boot_02_sec1.asm
+
+(TODO)  
 
 Este es un ejemplo de programa que se puede cargar con sboot, y que genera una secuencia de dos estados en los LEDs. **¡¡Importante!!** el programa debe comenzar a partir de la **dirección h'40**
 
