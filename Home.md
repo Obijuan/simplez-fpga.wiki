@@ -1046,8 +1046,6 @@ module simplez  #(
 
 ### Parámetros:
 
-(TODO)  
-
 Los parámetros que tiene son:
 
 | Parámetro  | Valor por defecto |Descripción
@@ -1059,9 +1057,11 @@ Los parámetros que tiene son:
 
 ### Pines
 
-Son los descritos en el apartado Descripción / pines
+Son los descritos en el apartado [Descripción / pines](#los-pines)  
 
 ## Diagrama de bloques
+
+(TODO)  
 
 El diagrama de bloques del circuito se muestra a continuación:
 
