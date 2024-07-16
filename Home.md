@@ -624,7 +624,7 @@ En la izquierda, entre corchetes aparecen las **direcciones de memoria**. En la 
 
 (TODO)
 
- 4. **Ver las variables en memoria**. Después de la instrucción HALT se encuentran definidas las variables, cuyas posiciones son 4, 5 y 6. Podemos comprobar sus valores iniciales con el comando `s.mem(1)`  (Siendo 1 el número de bloques de 16 palabras a motrar):
+ 4. **Ver las variables en memoria**. Después de la instrucción HALT se encuentran definidas las variables, cuyas posiciones son 4, 5 y 6. Podemos comprobar sus valores iniciales con el comando `s.mem(1)`  (Siendo 1 el número de bloques de 16 palabras a mostrar):
  ```
 >>> s.mem(1)
        0   1   2   3   4   5   6   7   8   9   A   B   C   D   E   F
