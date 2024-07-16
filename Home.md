@@ -1011,9 +1011,9 @@ Se nos lanza la simulación y aparece el resultado en el programa **gtkwave**:
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-gtkwave-01.png)
 
-(TODO)  
+En la **simulación hardware** se pueden añadir/quitar señales, para dejar sólo las que nos interesen. En este ejemplo vemos cómo el **contador de programa** (`cp[8:0]`) toma los valores 0, 1 y 2, ejecutando las 3 instrucciones el programa. También podemos ver cómo en la señal `leds[7:0]` aparece el valor **FF** (que es el que se ha escrito) y cómo `stop` se pone **1** al final, para indicar que el micro ha ejecutado la instrucción **halt**
 
-En la **simulación hardware** se pueden añadir/quitar señales, para dejar sólo las que nos interesen. En este ejemplo vemos cómo el **contador de programa** toma los valores 0, 1 y 2, ejecutando las 3 instrucciones el programa. También podemos ver cómo en la **señal leds** aparece el valor FF (que es el que se ha escrito) y cómo **stop** se pone 1 al final, para indicar que el micro ha ejecutado la instrucción halt
+(TODO)  
 
 # Implementación
 
