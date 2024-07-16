@@ -709,8 +709,6 @@ In [2]:
 ```
 
 Vemos el estado inicial de los registros y la instrucción que se va a ejecutar. Luego se ejecuta y se muestra el estado final de los registros. El contador de programa vale 1 (apuntando a la siguiente instrucción). En el registro A se ha cargado el valor 7, que es el que se ha leido de la posición 4
- 
-(TODO)  
 
 3. **Ejecución de la siguiente instrucción**. Repetimos:
 
@@ -726,6 +724,8 @@ In [3]:
 ```
 
 Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (que es 8) al registro A, por lo que pasa a valer 15 (0xF)
+
+(TODO)  
 
 4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar **s.run()** para que se ejecuten las instrucción desde la actual hasta el final:
  ```
