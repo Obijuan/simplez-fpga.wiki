@@ -622,16 +622,18 @@ In [1]: s.list()
 
 En la izquierda, entre corchetes aparecen las **direcciones de memoria**. En la siguiente columna la **instrucción en ensamblador** correspondiente al código encontrado (interpretándolo como instrucción, aunque puede ser un dato). Como comentarios aparece el contenido de las posicones de memoria a las que se hace referencia en la instrucción. Así, por ejemplo, en la primera instrucción se carga en el contenido de la dirección 4 en el registro A. En la dirección 4 está almacenado el valor 7 (Se indica como [004]=007)
 
-(TODO)
-
  4. **Ver las variables en memoria**. Después de la instrucción HALT se encuentran definidas las variables, cuyas posiciones son 4, 5 y 6. Podemos comprobar sus valores iniciales con el comando `s.mem(1)`  (Siendo 1 el número de bloques de 16 palabras a mostrar):
- ```
->>> s.mem(1)
+ ```python
+In [2]: s.mem(1)
        0   1   2   3   4   5   6   7   8   9   A   B   C   D   E   F
 [000] 204 405 006 E00 007 008 000 000 000 000 000 000 000 000 000 000 
->>>
- ```
- Vemos que los valores iniciales de estas variables, efectivamente son 7, 8 y 0
+
+In [3]: 
+```
+
+(TODO)
+
+Vemos que los valores iniciales de estas variables, efectivamente son 7, 8 y 0
 
  5. **Ejecutar el programa**. Tecleamos el comando **s.run()** para ejecutar el programa hasta que termine:
  ```
