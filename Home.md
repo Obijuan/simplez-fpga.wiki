@@ -691,8 +691,6 @@ In [1]:
  
 2. **Ejecutando la primera instrucción**. Con el comando `s.step()` se ejecuta sólo la primera instrucción y se vuelve a la línea de comandos
 
-(TODO)  
-
 ```python
 In [1]: s.step()
 Initial state:
@@ -709,6 +707,8 @@ Next: [001] ADD /H'005;  [005]=008
 
 In [2]: 
 ```
+
+(TODO)  
 
 Vemos el estado inicial de los registros y la instrucción que se va a ejecutar. Luego se ejecuta y se muestra el estado final de los registros. El contador de programa vale 1 (apuntando a la siguiente instrucción). En el registro A se ha cargado el valor 7, que es el que se ha leido de la posición 4
  
