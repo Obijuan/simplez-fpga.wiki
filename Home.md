@@ -40,7 +40,7 @@
     * [Ensamblando programas](https://github.com/Obijuan/simplez-fpga/wiki#ensamblando-programas)
     * [Sintetizando el procesador con el programa en memoria](#sintetizando-el-procesador-con-el-programa-en-memoria)  
     * [Hacer reset y arrancar el programa](#hacer-reset-y-arrancar-el-programa)
-  * [Simulando ejemplos en el PC con ssim](https://github.com/Obijuan/simplez-fpga/wiki#simulando-ejemplos-en-el-pc-con-ssim)
+  * [Simulando ejemplos en el PC con ssim](#simulando-ejemplos-en-el-pc-con-ssim)  
     * [Simplez1.asm: Simulando la suma de dos números](https://github.com/Obijuan/simplez-fpga/wiki#simplez1asm-simulando-la-suma-de-dos-n%C3%BAmeros)
     * [Simulación paso a paso](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-paso-a-paso)
   * [Más ejemplos de programación de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)
@@ -542,8 +542,6 @@ obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sreset
 ```
 
-(TODO)  
-
 Opcionalmente, podemos **conectar** un LED a la **salida D13**, que se encenderá simepre que simplez ejecute la instrucción **HALT** y se pare. Puedes encontrar más información sobre cómo conectar LEDs a la Alhambra II en el **Cuaderno ténico 16 de FPGAs Libres**: [CT.16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
 
 En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego el de HALT:
@@ -551,6 +549,8 @@ En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego e
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-06.jpg)
 
 ## Simulando ejemplos en el PC con ssim
+
+(TODO)  
 
 El **simulador ssim** es una clase python que nos permite **cargar un programa en código máquina**, ejecutarlo y observar el resultado. También es posible ejecutar las **instrucciones paso a paso**. Todo se hace en la línea de comandos, usando el intérprete de python en **modo interactivo**. Toda la simulación se hace en el ordenador. Nos permite detectar errores en nuestros programas en simplez, o verificar si funcionan correctamente
 
