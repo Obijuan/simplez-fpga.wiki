@@ -725,7 +725,7 @@ In [3]:
 
 Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (que es 8) al registro A, por lo que pasa a valer 15 (0xF)
 
-4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar **s.run()** para que se ejecuten las instrucción desde la actual hasta el final:
+4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar `s.run()` para que se ejecuten las instrucción desde la actual hasta el final:
 
 (TODO)  
 
