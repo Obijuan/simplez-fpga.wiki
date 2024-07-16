@@ -603,7 +603,6 @@ In [1]:
 
 Se carga el programa **prog.list** en memoria y nos aparece el prompt de python para introducir comandos
  
-(TODO)
 
 3. **Ver el programa cargado**. Ejecutamos el siguiente comando para comprobar las primeras posiciones de memoria:
  
@@ -620,6 +619,8 @@ In [1]: s.list()
 [008] ST /H'000;  [000]=204
 [009] ST /H'000;  [000]=204
  ```
+
+(TODO)
 
 En la izquierda, entre corchetes aparecen las **direcciones de memoria**. En la siguiente columna la **instrucción en ensamblador** correspondiente al código encontrado (interpretándolo como instrucción, aunque puede ser un dato). Como comentarios aparece el contenido de las posicones de memoria a las que se hace referencia en la instrucción. Así, por ejemplo, en la primera instrucción se carga en el contenido de la dirección 4 en el registro A. En la dirección 4 está almacenado el valor 7 (Se indica como [004]=007)
 
