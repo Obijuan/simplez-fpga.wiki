@@ -788,7 +788,7 @@ Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos *"boot.lis
 
 (TODO)  
 
-Y pinchamos en la opción **Herramientas/cargar**. Comienza la síntesis y posteriormente la carga en la placa Icezum Alhambra
+Y pinchamos en el icono de **upload**. Comienza la síntesis y posteriormente la carga en la placa Alhambra-II
 
 Ya tenemos un Símplez con el **bootloader grabado** en la memoria de Simplez. El sistema se queda listo para cargar programas a través de **sboot**
 
