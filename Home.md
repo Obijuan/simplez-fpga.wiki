@@ -54,7 +54,7 @@
 * [Inicializando un programa](#inicializando-un-programa)  
 * [Simulación Hardware](#simulaci%C3%B3n-hardware)
 * [Implementación](#implementaci%C3%B3n)  
-  * [Entidad símplez](https://github.com/Obijuan/simplez-fpga/wiki#entidad-s%C3%ADmplez)
+  * [Entidad símplez](#entidad-s%C3%ADmplez)  
     * [Parámetros](https://github.com/Obijuan/simplez-fpga/wiki#par%C3%A1metros)
     * [Pines](https://github.com/Obijuan/simplez-fpga/wiki#pines)
   * [Diagrama de bloques](https://github.com/Obijuan/simplez-fpga/wiki#diagrama-de-bloques)
