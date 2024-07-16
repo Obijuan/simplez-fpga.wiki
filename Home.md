@@ -780,11 +780,11 @@ Code:   54 words
 Data:   9 words
 ```
 
-(TODO)  
-
 * **Sintetizar**:
 
 Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos *"boot.list"* en el bloque amarillo donde pone **File**, conectado al parámetro ROMFILE de Simplez (en su parte superior). ¡Es importante no olvidarse de las comillas! El fichero `boot.list` es el que contiene el bootloader a grabar en la memoria de simplez
+
+(TODO)  
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-04.png)
 
