@@ -51,7 +51,7 @@
   * [Más ejemplos](#m%C3%A1s-ejemplos)  
   * [Sboot en modo test](#sboot-en-modo-test)  
   * [Sboot en modo interactivo](#sboot-en-modo-interactivo)  
-* [Inicializando un programa](https://github.com/Obijuan/simplez-fpga/wiki#inicializando-un-programa)
+* [Inicializando un programa](#inicializando-un-programa)  
 * [Simulación Hardware](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-hardware)
 * [Implementación](https://github.com/Obijuan/simplez-fpga/wiki#implementaci%C3%B3n)
   * [Entidad símplez](https://github.com/Obijuan/simplez-fpga/wiki#entidad-s%C3%ADmplez)
