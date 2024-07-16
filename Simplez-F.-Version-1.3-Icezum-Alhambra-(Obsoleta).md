@@ -756,7 +756,7 @@ Size:   63 words
 
 Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos **"boot.list"** en el bloque amarillo donde pone **File**, conectado al parámetro ROMFILE de Simplez (en su parte superior). ¡Es importante no olvidarse de las comillas! **Boot.list** es el fichero que contiene el bootloader a grabar en la memoria de simplez
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-04.png)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/version-1-3/simplez-icestudio-04.png)
 
 Y pinchamos en la opción **Herramientas/cargar**. Comienza la síntesis y posteriormente la carga en la placa Icezum Alhambra
 
