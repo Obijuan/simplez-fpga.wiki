@@ -878,7 +878,7 @@ EXECUTING!!!
 ```
 
 * Secuencia 2: `sboot list/sec2.list`  
-```
+```bash
 obijuan@Hoth:~/Develop/simplez-fpga
 $ sboot list/sec2.list
 File: list/sec2.list
