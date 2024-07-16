@@ -866,9 +866,6 @@ ERROR: NO bootloader
 En el directorio `simplez-fpga/asm` hay más ejemplos. Comienzan por el prefijo `boot_`  
 Además, en el directorio `simplez-fpga/list` hay programas de ejemplo **ya compilados** que podemos cargar directamente, para hacer pruebas. Probar:
 
-
-(TODO)  
-
 * Secuencia 1: `sboot list/sec1.list`
 ```bash
 obijuan@Hoth:~/Develop/simplez-fpga
@@ -880,10 +877,18 @@ Bootloader ready!!!!
 EXECUTING!!!
 ```
 
-* Secuencia 2:
+* Secuencia 2: `sboot list/sec2.list`  
 ```
+obijuan@Hoth:~/Develop/simplez-fpga
 $ sboot list/sec2.list
+File: list/sec2.list
+Size: 9 words
+Initial address: H'040
+Bootloader ready!!!!
+EXECUTING!!!
 ```
+
+(TODO)  
 
 * Contador binario:
 ```
