@@ -49,7 +49,7 @@
   * [Ejemplo: boot_02_sec1.asm](#ejemplo-boot_02_sec1asm)  
     * [Cargando el ejemplo con sboot](#cargando-el-ejemplo-con-sboot)  
   * [Más ejemplos](#m%C3%A1s-ejemplos)  
-  * [Sboot en modo test](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-test)
+  * [Sboot en modo test](#sboot-en-modo-test)  
   * [Sboot en modo interactivo](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-interactivo)
 * [Inicializando un programa](https://github.com/Obijuan/simplez-fpga/wiki#inicializando-un-programa)
 * [Simulación Hardware](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-hardware)
@@ -899,10 +899,10 @@ Bootloader ready!!!!
 EXECUTING!!!
 ```
 
+## sboot en modo test
+
 (TODO)  
 
-
-## sboot en modo test
 El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los LEDs, sin cargarlo de ningún fichero y sin necesidad de tener que ensamblar
 
 Para probarlo hay que poner:
