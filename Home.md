@@ -47,7 +47,7 @@
 * [Bootloader y cargador sboot](#bootloader-y-cargador-sboot)  
   * [Grabando el bootloader](#grabando-el-bootloader)  
   * [Ejemplo: boot_02_sec1.asm](#ejemplo-boot_02_sec1asm)  
-    * [Cargando el ejemplo con sboot](https://github.com/Obijuan/simplez-fpga/wiki#cargando-el-ejemplo-con-sboot)
+    * [Cargando el ejemplo con sboot](#cargando-el-ejemplo-con-sboot)  
   * [Más ejemplos](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos)
   * [Sboot en modo test](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-test)
   * [Sboot en modo interactivo](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-interactivo)
@@ -818,7 +818,7 @@ END
 
 Se ensambla normalmente. En vez de grabarlo en el fichero prog.list lo haremos en **sec1.list**: `sasm ../asm/boot_02_sec1.asm -o sec1.list`  
 
-```asm
+```bash
 $ sasm ../asm/boot_02_sec1.asm -o sec1.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.3)
 Released under the GPL license
