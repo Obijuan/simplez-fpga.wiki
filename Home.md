@@ -657,17 +657,19 @@ In [4]:
 ```
 
 Al final se muestra el valor de los registros al terminar. El registro A contiene la suma de los dos (15), y el contador de programa (PC) apunta a la dirección 4
-
-(TODO)  
  
-6. **Comprobar las variables**. Por último comprobamos las variables otra vez, para ver si se ha almacenado el resultado correctamente:
-```
->>> s.mem(1)
+6. **Comprobar las variables**. Por último comprobamos las variables otra vez, para ver si se ha almacenado el resultado correctamente: `s.mem(1)`
+
+```ipython3
+In [4]: s.mem(1)
        0   1   2   3   4   5   6   7   8   9   A   B   C   D   E   F
 [000] 204 405 006 E00 007 008 00F 000 000 000 000 000 000 000 000 000 
->>>
+
+In [5]:
 ```
- En la dirección 6 se ha guardado correctamente la suma
+
+(TODO)  
+En la dirección 6 se ha guardado correctamente la suma
 
 **Salimos del intérprete** de python **pulsando ctrl-d**
 
