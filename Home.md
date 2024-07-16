@@ -535,13 +535,14 @@ Esto hace que el **procesador arranque**, y que empiece a leer la insrucción qu
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-05.jpg)
 
-(TODO)  
-
-Además, el reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de simplez, por lo que el programa empezará a funcionar
+Además, el reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de Simplez, por lo que el programa empezará a funcionar: `sreset`
 
 ```
+obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sreset
 ```
+
+(TODO)  
 
 Opcionalmente, podemos **conectar** un LED a la **salida D13**, que se encenderá simepre que simplez ejecute la instrucción **HALT** y se pare. En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego el de HALT:
 
