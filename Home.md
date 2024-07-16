@@ -46,7 +46,7 @@
   * [Más ejemplos de programación de Simplez](#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)  
 * [Bootloader y cargador sboot](#bootloader-y-cargador-sboot)  
   * [Grabando el bootloader](#grabando-el-bootloader)  
-  * [Ejemplo: boot_02_sec1.asm](https://github.com/Obijuan/simplez-fpga/wiki#ejemplo-boot_02_sec1asm)
+  * [Ejemplo: boot_02_sec1.asm](#ejemplo-boot_02_sec1asm)  
     * [Cargando el ejemplo con sboot](https://github.com/Obijuan/simplez-fpga/wiki#cargando-el-ejemplo-con-sboot)
   * [Más ejemplos](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos)
   * [Sboot en modo test](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-test)
