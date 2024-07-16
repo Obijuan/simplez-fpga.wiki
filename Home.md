@@ -863,10 +863,11 @@ ERROR: NO bootloader
 
 ## Más ejemplos
 
-(TODO)  
+En el directorio `simplez-fpga/asm` hay más ejemplos. Comienzan por el prefijo `boot_`  
+Además, en el directorio `simplez-fpga/list` hay programas de ejemplo **ya compilados** que podemos cargar directamente, para hacer pruebas. Probar:
 
-En el **directorio asm** hay más ejemplos. Comienzan por el prefijo **boot_**
-Además, en el **directorio list** hay ya programas de ejemplo compilados que podemos cargar directamente, para hacer pruebas. Probar:
+
+(TODO)  
 
 * Secuencia 1:
 ```
