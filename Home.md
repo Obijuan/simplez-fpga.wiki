@@ -56,8 +56,8 @@
 * [Implementación](#implementaci%C3%B3n)  
   * [Entidad símplez](#entidad-s%C3%ADmplez)  
     * [Parámetros](#par%C3%A1metros)  
-    * [Pines](https://github.com/Obijuan/simplez-fpga/wiki#pines)
-  * [Diagrama de bloques](https://github.com/Obijuan/simplez-fpga/wiki#diagrama-de-bloques)
+    * [Pines](#pines)  
+  * [Diagrama de bloques](#diagrama-de-bloques)  
   * [Recursos](https://github.com/Obijuan/simplez-fpga/wiki#recursos)
   * [Análisis de tiempos](https://github.com/Obijuan/simplez-fpga/wiki#an%C3%A1lisis-de-tiempo)
 * [Autor](https://github.com/Obijuan/simplez-fpga/wiki#author)
@@ -1061,8 +1061,6 @@ Son los descritos en el apartado [Descripción / pines](#los-pines)
 
 ## Diagrama de bloques
 
-(TODO)  
-
 El diagrama de bloques del circuito se muestra a continuación:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-F-block-diagram.png)
@@ -1070,6 +1068,8 @@ El diagrama de bloques del circuito se muestra a continuación:
 Es una transcripción tal cual del código en **verilog**. Siempre es más intuitivo el esquema que el código
 
 ## Recursos
+
+(TODO)  
 
 Los **recursos usados** de la FPGA **ICE40HX1K** al sintetizar **simplez-F** se muestran en la siguiente tabla:
 
