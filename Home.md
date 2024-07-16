@@ -550,11 +550,12 @@ En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego e
 
 ## Simulando ejemplos en el PC con ssim
 
-(TODO)  
-
 El **simulador ssim** es una **clase python** que nos permite **cargar un programa en código máquina**, ejecutarlo y observar el resultado. También es posible ejecutar las **instrucciones paso a paso**. Todo se hace en la línea de comandos, usando el intérprete de python en **modo interactivo**. Toda la simulación se hace en el ordenador. Nos permite detectar errores en nuestros programas en simplez, o verificar si funcionan correctamente
 
 ### Simplez1.asm: Simulando la suma de dos números
+
+(TODO)  
+
 Es el primer ejemplo de programación de simplez que se encuentra en el libro [1], en el apartado 2.2 del capítulo 2:
 
 ```
