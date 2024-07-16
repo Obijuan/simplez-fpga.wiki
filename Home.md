@@ -953,9 +953,9 @@ Press CTRL-D to exit
 Hola como estas... :-)
 ```
 
-(TODO)  
-
 # Inicializando un programa
+
+(TODO)  
 
 Mediante la utilidad **sreset** hacemos un reset de simplez y se vuelve a ejecutar el programa que estuviese cargado:
 
