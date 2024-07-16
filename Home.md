@@ -1024,9 +1024,9 @@ Aunque **simplez-F** es 100% compatible con el **simplez original**, su implemen
 * Los nombres de las microórdenes son diferentes
 * **NO** se usan **puertas triestado**
 
-(TODO)  
-
 ## Entidad símplez
+
+(TODO)  
 
 La **entidad simplez** se declara de la siguiente forma en **verilog**:
 
