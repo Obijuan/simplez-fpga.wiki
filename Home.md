@@ -674,8 +674,6 @@ En la dirección 6 se ha guardado correctamente la suma
 
 ### Simulación paso a paso
 
-(TODO)  
-
 Volvemos a cargar el mismo programa del apartado anterior: 
 
 1. **Arrancamos el simulador**: igual que antes: `ipython3 -i ../toolchain-simplez/ssim.py`
@@ -691,10 +689,12 @@ prog.list loaded into memory!
 In [1]:
 ```
  
-2. **Ejecutando la primera instrucción**. Con el comando **s.step()** se ejecuta sólo la primera instrucción y se vuelve a la línea de comandos
+2. **Ejecutando la primera instrucción**. Con el comando `s.step()` se ejecuta sólo la primera instrucción y se vuelve a la línea de comandos
 
-```
->>> s.step()
+(TODO)  
+
+```python
+In [1]: s.step()
 Initial state:
 PC = H'000
 A = H'000
@@ -706,9 +706,11 @@ PC = H'001
 A = H'007
 Z = 0
 Next: [001] ADD /H'005;  [005]=008
->>>
- ```
- Vemos el estado inicial de los registros y la instrucción que se va a ejecutar. Luego se ejecuta y se muestra el estado final de los registros. El contador de programa vale 1 (apuntando a la siguiente instrucción). En el registro A se ha cargado el valor 7, que es el que se ha leido de la posición 4
+
+In [2]: 
+```
+
+Vemos el estado inicial de los registros y la instrucción que se va a ejecutar. Luego se ejecuta y se muestra el estado final de los registros. El contador de programa vale 1 (apuntando a la siguiente instrucción). En el registro A se ha cargado el valor 7, que es el que se ha leido de la posición 4
  
 3. **Ejecución de la siguiente instrucción**. Repetimos:
  ```
