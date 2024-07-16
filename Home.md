@@ -637,8 +637,8 @@ Vemos que los valores iniciales de estas variables, efectivamente son 7, 8 y 0
 
 5. **Ejecutar el programa**. Tecleamos el comando `s.run()` para ejecutar el programa hasta que termine:
 
-```
->>> s.run()
+```python
+In [3]: s.run()
 Initial state:
 PC = H'000
 A = H'000
@@ -654,9 +654,11 @@ PC = H'004
 A = H'00F
 Z = 0
 Micro stopped! Halt executed
->>>
- ```
- Al final se muestra el valor de los registros al terminar. El registro A contiene la suma de los dos (15), y el contador de programa (PC) apunta a la dirección 4
+
+In [4]:
+```
+
+Al final se muestra el valor de los registros al terminar. El registro A contiene la suma de los dos (15), y el contador de programa (PC) apunta a la dirección 4
  
 6. **Comprobar las variables**. Por último comprobamos las variables otra vez, para ver si se ha almacenado el resultado correctamente:
 ```
