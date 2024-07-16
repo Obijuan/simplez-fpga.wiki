@@ -937,9 +937,9 @@ Code:   15 words
 Data:   2 words
 ```
 
-(TODO)  
+y ahora lo cargamos en **modo interactivo**. Usamos la **opción -i**:
 
-y ahora lo cargamos en modo interactivo. Usamos la **opción -i**:
+(TODO)  
 
 ```
 $ sboot -i eco.list
