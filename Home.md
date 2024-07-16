@@ -43,7 +43,7 @@
   * [Simulando ejemplos en el PC con ssim](#simulando-ejemplos-en-el-pc-con-ssim)  
     * [Simplez1.asm: Simulando la suma de dos números](#simplez1asm-simulando-la-suma-de-dos-n%C3%BAmeros)  
     * [Simulación paso a paso](#simulaci%C3%B3n-paso-a-paso)  
-  * [Más ejemplos de programación de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)
+  * [Más ejemplos de programación de Simplez](#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)  
 * [Bootloader y cargador sboot](https://github.com/Obijuan/simplez-fpga/wiki#bootloader-y-cargador-sboot)
   * [Grabando el bootloader](https://github.com/Obijuan/simplez-fpga/wiki#grabando-el-bootloader)
   * [Ejemplo: boot_02_sec1.asm](https://github.com/Obijuan/simplez-fpga/wiki#ejemplo-boot_02_sec1asm)
@@ -727,8 +727,6 @@ Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (
 
 4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar `s.run()` para que se ejecuten las instrucción desde la actual hasta el final:
 
-(TODO)  
-
 ```python
 In [3]: s.run()
 Executing: [002] ST /H'006;  [006]=000
@@ -743,6 +741,8 @@ In [4]:
 ```
 
 ## Más ejemplos de programación de simplez
+
+(TODO)  
 
 Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 del libro de referencia** [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio **verilog/asm**:
 
