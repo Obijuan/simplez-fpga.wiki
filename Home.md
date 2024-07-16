@@ -53,7 +53,7 @@
   * [Sboot en modo interactivo](#sboot-en-modo-interactivo)  
 * [Inicializando un programa](#inicializando-un-programa)  
 * [Simulación Hardware](#simulaci%C3%B3n-hardware)
-* [Implementación](https://github.com/Obijuan/simplez-fpga/wiki#implementaci%C3%B3n)
+* [Implementación](#implementaci%C3%B3n)  
   * [Entidad símplez](https://github.com/Obijuan/simplez-fpga/wiki#entidad-s%C3%ADmplez)
     * [Parámetros](https://github.com/Obijuan/simplez-fpga/wiki#par%C3%A1metros)
     * [Pines](https://github.com/Obijuan/simplez-fpga/wiki#pines)
