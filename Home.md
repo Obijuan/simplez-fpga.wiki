@@ -846,9 +846,9 @@ Bootloader ready!!!!
 EXECUTING!!!
 ```
 
-(TODO)  
-
 En menos de **1 segundo** tenemos el programa cargado y veremos cómo parpadean los leds
+
+(TODO)  
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icezum-sec1-anim.gif)
 
