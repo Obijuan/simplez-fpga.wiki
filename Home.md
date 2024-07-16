@@ -554,11 +554,9 @@ El **simulador ssim** es una **clase python** que nos permite **cargar un progra
 
 ### Simplez1.asm: Simulando la suma de dos números
 
-(TODO)  
-
 Es el primer ejemplo de programación de simplez que se encuentra en el libro [1], en el apartado 2.2 del capítulo 2:
 
-```
+```asm
         ld /num1
         add /num2
         st /suma
@@ -568,6 +566,8 @@ num1    DATA H'7
 num2    DATA H'8
 suma    DATA 0
 ```
+
+(TODO)  
 
 Simularemos el programa y comprobaremos que efectivamente se obtiene el resultado 15 y se almacena en la variable suma.
 
