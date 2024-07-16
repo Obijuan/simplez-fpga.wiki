@@ -988,14 +988,27 @@ Code:   3 words
 Data:   1 words
 ```
  
+
+2. **Lanzamos la simulación**: Ejecutando el siguiente comando: `apio sim`
+
+```bash
+$ apio sim
+iverilog -B "/home/obijuan/.apio/packages/tools-oss-cad-suite/lib/ivl" -o simplez_tb.out -D VCD_OUTPUT=simplez_tb -D INTERACTIVE_SIM -D NO_ICE40_DEFAULT_ASSIGNMENTS "/home/obijuan/.apio/packages/tools-oss-cad-suite/share/yosys/ice40/cells_sim.v" baudgen_rx.v baudgen_tx.v dividerp1.v genram.v simplez-top.v simplez.v uart_rx.v uart_tx.v simplez_tb.v
+vvp -M "/home/obijuan/.apio/packages/tools-oss-cad-suite/lib/ivl" simplez_tb.out
+VCD info: dumpfile simplez_tb.vcd opened for output.
+FIN de la simulacion
+simplez_tb.v:50: $finish called at 162 (1ps)
+gtkwave --rcvar "splash_disable on" --rcvar "do_initial_zoom_fit 1" simplez_tb.vcd simplez_tb.gtkw
+Gtk-Message: 17:54:16.262: Failed to load module "canberra-gtk-module"
+GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+RCVAR   | 'splash_disable on' FOUND
+RCVAR   | 'do_initial_zoom_fit 1' FOUND
+[0] start time.
+[162] end time.
+```
+
 (TODO)  
 
-
-2. **Lanzamos la simulación**: Ejecutando el siguiente comando:
-
-```
-$ apio sim
-```
 Se nos lanza la simulación y aparece el resultado en el programa **gtkwave**:
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-gtkwave-01.png)
