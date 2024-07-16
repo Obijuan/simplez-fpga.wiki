@@ -708,20 +708,24 @@ Next: [001] ADD /H'005;  [005]=008
 In [2]: 
 ```
 
-(TODO)  
-
 Vemos el estado inicial de los registros y la instrucción que se va a ejecutar. Luego se ejecuta y se muestra el estado final de los registros. El contador de programa vale 1 (apuntando a la siguiente instrucción). En el registro A se ha cargado el valor 7, que es el que se ha leido de la posición 4
  
 3. **Ejecución de la siguiente instrucción**. Repetimos:
- ```
->>> s.step()
+
+(TODO)  
+
+```python
+In [2]: s.step()
 Executing: [001] ADD /H'005;  [005]=008
 PC = H'002
 A = H'00F
 Z = 0
 Next: [002] ST /H'006;  [006]=000
- ```
- Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (que es 8) al registro A, por lo que pasa a valer 15 (0xF)
+
+In [3]:
+```
+
+Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (que es 8) al registro A, por lo que pasa a valer 15 (0xF)
 
 4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar **s.run()** para que se ejecuten las instrucción desde la actual hasta el final:
  ```
