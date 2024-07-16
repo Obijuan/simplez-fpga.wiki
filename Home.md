@@ -52,7 +52,7 @@
   * [Sboot en modo test](#sboot-en-modo-test)  
   * [Sboot en modo interactivo](#sboot-en-modo-interactivo)  
 * [Inicializando un programa](#inicializando-un-programa)  
-* [Simulación Hardware](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-hardware)
+* [Simulación Hardware](#simulaci%C3%B3n-hardware)
 * [Implementación](https://github.com/Obijuan/simplez-fpga/wiki#implementaci%C3%B3n)
   * [Entidad símplez](https://github.com/Obijuan/simplez-fpga/wiki#entidad-s%C3%ADmplez)
     * [Parámetros](https://github.com/Obijuan/simplez-fpga/wiki#par%C3%A1metros)
@@ -955,8 +955,6 @@ Hola como estas... :-)
 
 # Inicializando un programa
 
-(TODO)  
-
 Mediante la utilidad `sreset` hacemos un reset de simplez y se vuelve a ejecutar el programa que estuviese cargado:
 
 ```bash
@@ -969,6 +967,8 @@ Si lo que tenemos es el programa bootloader cargado, al hacer reset se vuelve a 
 El **pulsador SW2** es equivalente: realiza la misma inicialización
 
 # Simulación hardware
+
+(TODO)  
 
 La **simulación hardware** de simplez nos sirve para ver su funcionamiento interno, y comprobar si todas las señales digitales se están generando correctamente. Tiene interés si se están haciendo modificaciones a simplez, como por ejemplo añadiendo nuevos periféricos
 
