@@ -567,8 +567,6 @@ num2    DATA H'8
 suma    DATA 0
 ```
 
-(TODO)  
-
 Simularemos el programa y comprobaremos que efectivamente se obtiene el resultado 15 y se almacena en la variable suma.
 
 Seguimos los siguientes pasos:
@@ -588,6 +586,8 @@ Code:   4 words
 Data:   3 words
  ```
  
+(TODO)  
+
 2. **Arrancar el simulador**. El programa se encuentra en el directorio toolchain-simplez. Usamos el intérprete de python en modo interactivo (o el intérprete avanzado, ipython3):
  
  ```
