@@ -919,24 +919,26 @@ Esta es la **secuencia generada**, de 4 estados:
 
 ## sboot en modo interactivo
 
-(TODO)  
-
 Para probar programas en simplez que se comunican con el PC (que usan el teclado y la pantalla de simplez), utilizamos el **modo interactivo** de sboot.  En este modo, sboot carga el programa en la RAM de simplez y se convierte en un **terminal**: todo lo que escribamos se enviará a simplez y todo lo recibido de simplez se mostrará en pantalla
 
 Como ejemplo probaremos el **programa de eco**. Primero lo ensamblamos:
 
-```
-$ sasm asm/boot_06_echo.asm -o eco.list
-Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
+$ sasm ../asm/boot_06_echo.asm -o eco.list
+Assembler for the SIMPLEZ microprocessor (Version: v1.3)
 Released under the GPL license
 
 OK! Machine code for SIMPLEZ generated
 
 File: eco.list
 Size:   17 words
-  Code: 15 words
-  data: 2 words
+Code:   15 words
+Data:   2 words
 ```
+
+(TODO)  
+
 y ahora lo cargamos en modo interactivo. Usamos la **opción -i**:
 
 ```
