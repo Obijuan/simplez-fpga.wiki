@@ -1067,7 +1067,11 @@ El diagrama de bloques del circuito se muestra a continuación:
 
 Es una transcripción tal cual del código en **verilog**. Siempre es más intuitivo el esquema que el código
 
-## Recursos
+## Recursos y frecuencia máxima
+
+Los recursos de la FPGA consumidos por Símplez, así como la frecuencia máxima de funcionamiento, se pueden ver activando la opción **View/FPGA Resources** de Icestudio:
+
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-icestudio-05.png)  
 
 (TODO)  
 
