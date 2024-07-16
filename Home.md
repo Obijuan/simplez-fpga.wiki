@@ -1141,8 +1141,7 @@ Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos cr
 # Enlaces
 * [Tutorial Verilog: Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki). Aprende a hacer diseños digitales en verilog y sintetizarlos en FPGA usando herramientas libres
 * [FPGA-WARS: explorando el lado libre](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre): Grupo / lista de correo para conocer las últimas noticias, preguntar, compartir y colaborar en el desarrollo de hardware libre reconfigurable
-* [Tarjeta icestick](http://www.latticesemi.com/icestick). Tarjeta entrenadora con FPGA, que funciona con las herramientas libres
-* [Paquete simplez-asm](https://atom.io/packages/simplez-asm) para Atom
+* [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
 * [Simulador simplez/Algoritmez](http://dit.upm.es/~gfer/ffoo/simuladores.html). Simulador en JAVA
 * [Materiales didácticos](http://dit.upm.es/~gfer/ffoo/materiales.html). Página del DIT, ETSIT, UPM Madrid.
 * [Micro simplez en VHDL](http://opencores.com/project,usimplez). Implementación de micro-simplez en lenguaje VHDL
