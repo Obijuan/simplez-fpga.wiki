@@ -601,10 +601,10 @@ prog.list loaded into memory!
 In [1]:
 ```
 
-(TODO)  
-
- Se carga el programa prog.list en memoria y nos aparece el prompt de python para introducir comandos
+Se carga el programa **prog.list** en memoria y nos aparece el prompt de python para introducir comandos
  
+(TODO)
+
 3. **Ver el programa cargado**. Ejecutamos el siguiente comando para comprobar las primeras posiciones de memoria:
  
  ```
