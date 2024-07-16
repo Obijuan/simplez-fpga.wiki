@@ -915,11 +915,12 @@ EXECUTING!!!
 
 Esta es la **secuencia generada**, de 4 estados:
 
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-sec2-anim.gif)
+
 (TODO)  
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/icezum-sec2-anim.gif)
-
 ## sboot en modo interactivo
+
 Para probar programas en simplez que se comunican con el PC (que usan el teclado y la pantalla de simplez), utilizamos el **modo interactivo** de sboot.  En este modo, sboot carga el programa en la RAM de simplez y se convierte en un **terminal**: todo lo que escribamos se enviará a simplez y todo lo recibido de simplez se mostrará en pantalla
 
 Como ejemplo probaremos el **programa de eco**. Primero lo ensamblamos:
