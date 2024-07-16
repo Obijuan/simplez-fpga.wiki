@@ -55,7 +55,7 @@
 * [Simulación Hardware](#simulaci%C3%B3n-hardware)
 * [Implementación](#implementaci%C3%B3n)  
   * [Entidad símplez](#entidad-s%C3%ADmplez)  
-    * [Parámetros](https://github.com/Obijuan/simplez-fpga/wiki#par%C3%A1metros)
+    * [Parámetros](#par%C3%A1metros)  
     * [Pines](https://github.com/Obijuan/simplez-fpga/wiki#pines)
   * [Diagrama de bloques](https://github.com/Obijuan/simplez-fpga/wiki#diagrama-de-bloques)
   * [Recursos](https://github.com/Obijuan/simplez-fpga/wiki#recursos)
@@ -1026,8 +1026,6 @@ Aunque **simplez-F** es 100% compatible con el **simplez original**, su implemen
 
 ## Entidad símplez
 
-(TODO)  
-
 La **entidad simplez** se declara de la siguiente forma en **verilog**:
 
 ```verilog
@@ -1047,6 +1045,8 @@ module simplez  #(
 ```
 
 ### Parámetros:
+
+(TODO)  
 
 Los parámetros que tiene son:
 
