@@ -676,18 +676,24 @@ En la dirección 6 se ha guardado correctamente la suma
 
 (TODO)  
 
-Volvemos a cargar el mismo programa del apartado anterior:
+Volvemos a cargar el mismo programa del apartado anterior: 
 
-1. **Arrancamos el simulador**: igual que antes
- ```
-$ python3 -i toolchain-simplez/ssim.py
+1. **Arrancamos el simulador**: igual que antes: `ipython3 -i ../toolchain-simplez/ssim.py`
+ ```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
+$ ipython3 -i ../toolchain-simplez/ssim.py
+Python 3.10.12 (main, Mar 22 2024, 16:50:05) [GCC 11.4.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
 
 prog.list loaded into memory!
->>>
- ```
+
+In [1]:
+```
  
 2. **Ejecutando la primera instrucción**. Con el comando **s.step()** se ejecuta sólo la primera instrucción y se vuelve a la línea de comandos
- ```
+
+```
 >>> s.step()
 Initial state:
 PC = H'000
