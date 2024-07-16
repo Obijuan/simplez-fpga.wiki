@@ -869,9 +869,15 @@ Además, en el directorio `simplez-fpga/list` hay programas de ejemplo **ya comp
 
 (TODO)  
 
-* Secuencia 1:
-```
-$ sboot list/sec1.list
+* Secuencia 1: `sboot list/sec1.list`
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga
+$ sboot list/sec1.list 
+File: list/sec1.list
+Size: 9 words
+Initial address: H'040
+Bootloader ready!!!!
+EXECUTING!!!
 ```
 
 * Secuencia 2:
