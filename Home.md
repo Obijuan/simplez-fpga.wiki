@@ -742,9 +742,9 @@ In [4]:
 
 ## Más ejemplos de programación de simplez
 
-(TODO)  
+Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 del libro de referencia** [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio `verilog/asm`:
 
-Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 del libro de referencia** [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio **verilog/asm**:
+(TODO)  
 
 |Fichero| Descripción
 |--------------|------------
