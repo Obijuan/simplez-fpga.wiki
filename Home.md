@@ -42,7 +42,7 @@
     * [Hacer reset y arrancar el programa](#hacer-reset-y-arrancar-el-programa)
   * [Simulando ejemplos en el PC con ssim](#simulando-ejemplos-en-el-pc-con-ssim)  
     * [Simplez1.asm: Simulando la suma de dos números](#simplez1asm-simulando-la-suma-de-dos-n%C3%BAmeros)  
-    * [Simulación paso a paso](https://github.com/Obijuan/simplez-fpga/wiki#simulaci%C3%B3n-paso-a-paso)
+    * [Simulación paso a paso](#simulaci%C3%B3n-paso-a-paso)  
   * [Más ejemplos de programación de Simplez](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)
 * [Bootloader y cargador sboot](https://github.com/Obijuan/simplez-fpga/wiki#bootloader-y-cargador-sboot)
   * [Grabando el bootloader](https://github.com/Obijuan/simplez-fpga/wiki#grabando-el-bootloader)
@@ -668,12 +668,13 @@ In [4]: s.mem(1)
 In [5]:
 ```
 
-(TODO)  
 En la dirección 6 se ha guardado correctamente la suma
 
 **Salimos del intérprete** de python **pulsando ctrl-d**
 
 ### Simulación paso a paso
+
+(TODO)  
 
 Volvemos a cargar el mismo programa del apartado anterior:
 
