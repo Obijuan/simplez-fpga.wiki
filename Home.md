@@ -1144,5 +1144,4 @@ Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos cr
 * [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
 * [Simulador simplez/Algoritmez](http://dit.upm.es/~gfer/ffoo/simuladores.html). Simulador en JAVA
 * [Materiales didácticos](http://dit.upm.es/~gfer/ffoo/materiales.html). Página del DIT, ETSIT, UPM Madrid.
-* [Descripción de Simplez](http://papa.det.uvigo.es/~theiere/cursos/ppold/Dagra/Simplez/simplezDS.html). Universidad de Vigo
 * [CT.16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT). Cuaderno Ténico de FPGAs Libres, Número 16  
