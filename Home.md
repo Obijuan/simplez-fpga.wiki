@@ -725,11 +725,12 @@ In [3]:
 
 Se ejecuta la instrucción de la línea 1, que suma el valor de la posición 5 (que es 8) al registro A, por lo que pasa a valer 15 (0xF)
 
+4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar **s.run()** para que se ejecuten las instrucción desde la actual hasta el final:
+
 (TODO)  
 
-4. **Ejecución del resto de instrucciones**. Podemos seguir ejecutando paso a paso o podemos directamente ejecutar **s.run()** para que se ejecuten las instrucción desde la actual hasta el final:
- ```
->>> s.run()
+```python
+In [3]: s.run()
 Executing: [002] ST /H'006;  [006]=000
 Executing: [003] HALT
 HALT. xopcode: 14
@@ -737,8 +738,9 @@ PC = H'004
 A = H'00F
 Z = 0
 Micro stopped! Halt executed
->>> 
- ```
+
+In [4]: 
+```
 
 ## Más ejemplos de programación de simplez
 
