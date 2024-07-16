@@ -891,9 +891,16 @@ EXECUTING!!!
 (TODO)  
 
 * Contador binario:
-```
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga
 $ sboot list/count.list
+File: list/count.list
+Size: 8 words
+Initial address: H'040
+Bootloader ready!!!!
+EXECUTING!!!
 ```
+
 ## sboot en modo test
 El programa sboot tiene un **modo de test**, en el que se carga un programa que hace rotar una luz por los LEDs, sin cargarlo de ningún fichero y sin necesidad de tener que ensamblar
 
