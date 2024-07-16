@@ -546,7 +546,7 @@ $ sreset
 
 Opcionalmente, podemos **conectar** un LED a la **salida D13**, que se encenderá simepre que simplez ejecute la instrucción **HALT** y se pare. En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego el de HALT:
 
-![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/Icezum-Alhambra-06.jpg)
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-06.jpg)
 
 ## Simulando ejemplos en el PC con ssim
 
