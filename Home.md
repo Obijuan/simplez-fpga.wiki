@@ -633,8 +633,6 @@ In [3]:
 
 Vemos que los valores iniciales de estas variables, efectivamente son 7, 8 y 0
 
-(TODO)
-
 5. **Ejecutar el programa**. Tecleamos el comando `s.run()` para ejecutar el programa hasta que termine:
 
 ```python
@@ -657,6 +655,8 @@ Micro stopped! Halt executed
 
 In [4]:
 ```
+
+(TODO)
 
 Al final se muestra el valor de los registros al terminar. El registro A contiene la suma de los dos (15), y el contador de programa (PC) apunta a la dirección 4
  
