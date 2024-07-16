@@ -937,11 +937,10 @@ Code:   15 words
 Data:   2 words
 ```
 
-y ahora lo cargamos en **modo interactivo**. Usamos la **opción -i**:
+y ahora lo cargamos en **modo interactivo**. Usamos la **opción -i**: `sboot -i eco.list`
 
-(TODO)  
-
-```
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sboot -i eco.list
 File: eco.list
 Size: 17 words
@@ -951,9 +950,11 @@ EXECUTING!!!
 Entering the interactive mode...
 Press CTRL-D to exit
 
-hola como estas....  :-)
-
+Hola como estas... :-)
 ```
+
+(TODO)  
+
 # Inicializando un programa
 
 Mediante la utilidad **sreset** hacemos un reset de simplez y se vuelve a ejecutar el programa que estuviese cargado:
