@@ -44,7 +44,7 @@
     * [Simplez1.asm: Simulando la suma de dos números](#simplez1asm-simulando-la-suma-de-dos-n%C3%BAmeros)  
     * [Simulación paso a paso](#simulaci%C3%B3n-paso-a-paso)  
   * [Más ejemplos de programación de Simplez](#m%C3%A1s-ejemplos-de-programaci%C3%B3n-de-simplez)  
-* [Bootloader y cargador sboot](https://github.com/Obijuan/simplez-fpga/wiki#bootloader-y-cargador-sboot)
+* [Bootloader y cargador sboot](#bootloader-y-cargador-sboot)  
   * [Grabando el bootloader](https://github.com/Obijuan/simplez-fpga/wiki#grabando-el-bootloader)
   * [Ejemplo: boot_02_sec1.asm](https://github.com/Obijuan/simplez-fpga/wiki#ejemplo-boot_02_sec1asm)
     * [Cargando el ejemplo con sboot](https://github.com/Obijuan/simplez-fpga/wiki#cargando-el-ejemplo-con-sboot)
@@ -744,8 +744,6 @@ In [4]:
 
 Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 del libro de referencia** [1] se han implementado y probado en Simplez-F. Se encuentran en el directorio `verilog/asm`:
 
-(TODO)  
-
 |Fichero| Descripción
 |--------------|------------
 | [simplez1.asm](https://github.com/Obijuan/simplez-fpga/blob/master/verilog/asm/simplez1.asm) | Ejemplo 1: Suma de dos números
@@ -755,6 +753,8 @@ Los **5 ejemplos** de programación de simplez presentados en el **capítulo 2 d
 | [simplez5.asm](https://github.com/Obijuan/simplez-fpga/raw/master/verilog/asm/simplez5.asm) | Ejemplo 5: Subrutina. Resta de dos numeros
 
 # Bootloader y Cargador sboot
+
+(TODO)  
 
 Para **facilitar la carga de programa**s en simplez, y sobre todo, para  **comprender mejor** cómo funcionan los **microcontroladores reales**, se ha creado un **Bootloader** en simplez. Está programado en ensamblador de simplez y se almacena a partir de la dirección 0. Ocupa 60 palabras de memoria
 
