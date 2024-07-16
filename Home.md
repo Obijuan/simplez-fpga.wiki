@@ -1081,31 +1081,33 @@ Una vez finalizada la síntesis ya veremos tanto los **recursos consumidos** com
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/simplez-icestudio-07.png)  
 
-(TODO)  
+En esta tabla están resumidos los recursos y la frecuencia máxina:
 
-Los **recursos usados** de la FPGA **ICE40HX1K** al sintetizar **simplez-F** se muestran en la siguiente tabla:
+| Recurso | Cantidad | Total | %   | Descripción |
+|---------|----------|-------|-----|-------------|
+|  LC     |   331    |  7680 | 4.3 | Bloques lógicos (Logic Cells) |
+|  RAM    |   2      |  32   | 6.3 | Bloques de memoria RAM |
+|  IO     |   14     | 256   | 5.5 | Pines de entrada salida |
+|  MaxFreq|   80.48 Mhz  |  --   | --  | Frecuencia máxima  | 
 
-| Recurso  | ocupación
-|----------|-----------
-|PIOs      | 12 / 96
-|PLBs      | 91 / 160
-|BRAMs     | 2 / 16
+La frecuencia real es de 12Mhz, ya que es el reloj del sistema de la Alhambra-II 
 
-## Análisis de tiempo
+También es posible obtener la **frecuencia máxima** directamente desde la línea de comandos, ejecutando el comando `apio time`
 
-La **frecuencia máxima de funcionamiento** de simplez de puede calcular con el comando **apio time**, que internamente llama a **icetime** (que forma parte de las icetools de Icestorm). Para calcular la frecuecia máxima ejecutamos:
-
-```
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
 $ apio time
-[...]
+[Tue Jul 16 18:56:49 2024] Processing icezum
+--------------------------------------------------------------------------------
+icetime -d hx1k -P tq144 -C "/home/obijuan/.apio/packages/tools-oss-cad-suite/share/icebox/chipdb-1k.txt" -mtr hardware.rpt hardware.asc
 // Reading input .asc file..
 // Reading 1k chipdb file..
 // Creating timing netlist..
-// Timing estimate: 16.37 ns (61.08 MHz)
-=========== [SUCCESS] Took 5.43 seconds =========
+// Timing estimate: 12.29 ns (81.37 MHz)
+============== [SUCCESS] Took 0.33 seconds ==============
 ```
 
-Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos críticos. Para esta implementación de simplez se obtiene una **frecuencia máxima de 61MHZ**
+Se genera el fichero **hardware.rpt** con el **informe de tiempos** y caminos críticos
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
