@@ -968,8 +968,6 @@ El **pulsador SW2** es equivalente: realiza la misma inicialización
 
 # Simulación hardware
 
-(TODO)  
-
 La **simulación hardware** de simplez nos sirve para ver su funcionamiento interno, y comprobar si todas las señales digitales se están generando correctamente. Tiene interés si se están haciendo modificaciones a simplez, como por ejemplo añadiendo nuevos periféricos
 
 Seguimos los siguientes pasos:
@@ -977,13 +975,22 @@ Seguimos los siguientes pasos:
 1. **Ensamblamos el  programa a simular**. Pero en este caso no haremos una simulación funcional, sino ver qué señales se generan en el interior de simplez al ejecutar ese programa.  Usaremos el ejemplo **leds_on.asm**. Nos metemos en el **directorio src**
 
 ```
-$ sasm ../asm/leds_on.asm 
-Assembler for the SIMPLEZ microprocessor
+obijuan@Hoth:~/Develop/simplez-fpga/src
+$ sasm ../asm/leds_on.asm
+Assembler for the SIMPLEZ microprocessor (Version: v1.3)
 Released under the GPL license
 
-OK! Machine code for SIMPLEZ generated: prog.list
+OK! Machine code for SIMPLEZ generated
+
+File: prog.list
+Size:   4 words
+Code:   3 words
+Data:   1 words
 ```
  
+(TODO)  
+
+
 2. **Lanzamos la simulación**: Ejecutando el siguiente comando:
 
 ```
