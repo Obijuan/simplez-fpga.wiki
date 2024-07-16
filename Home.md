@@ -784,7 +784,7 @@ Data:   9 words
 
 * **Sintetizar**:
 
-Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos **"boot.list"** en el bloque amarillo donde pone **File**, conectado al parámetro ROMFILE de Simplez (en su parte superior). ¡Es importante no olvidarse de las comillas! **Boot.list** es el fichero que contiene el bootloader a grabar en la memoria de simplez
+Abrimos el fichero **simplez-top.ice** desde Icestudio e introducimos *"boot.list"* en el bloque amarillo donde pone **File**, conectado al parámetro ROMFILE de Simplez (en su parte superior). ¡Es importante no olvidarse de las comillas! El fichero `boot.list` es el que contiene el bootloader a grabar en la memoria de simplez
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-04.png)
 
