@@ -378,7 +378,7 @@ Simplemente nos indica la versión. Ahora ejecutamos este otro para **instalar e
 
 ```bash
 obijuan@Hoth:~
-$ apio install -a$ apio install -a
+$ apio install -a
 ```
 
 Por último, ejecutamos este otro comando para **habilitar el Driver** de la Alhambra-II: `apio drivers --enable`
