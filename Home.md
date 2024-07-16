@@ -48,7 +48,7 @@
   * [Grabando el bootloader](#grabando-el-bootloader)  
   * [Ejemplo: boot_02_sec1.asm](#ejemplo-boot_02_sec1asm)  
     * [Cargando el ejemplo con sboot](#cargando-el-ejemplo-con-sboot)  
-  * [Más ejemplos](https://github.com/Obijuan/simplez-fpga/wiki#m%C3%A1s-ejemplos)
+  * [Más ejemplos](#m%C3%A1s-ejemplos)  
   * [Sboot en modo test](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-test)
   * [Sboot en modo interactivo](https://github.com/Obijuan/simplez-fpga/wiki#sboot-en-modo-interactivo)
 * [Inicializando un programa](https://github.com/Obijuan/simplez-fpga/wiki#inicializando-un-programa)
@@ -861,9 +861,9 @@ Initial address: H'040
 ERROR: NO bootloader
 ```
 
-(TODO)  
-
 ## Más ejemplos
+
+(TODO)  
 
 En el **directorio asm** hay más ejemplos. Comienzan por el prefijo **boot_**
 Además, en el **directorio list** hay ya programas de ejemplo compilados que podemos cargar directamente, para hacer pruebas. Probar:
