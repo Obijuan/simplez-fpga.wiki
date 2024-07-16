@@ -572,10 +572,20 @@ suma    DATA 0
 Simularemos el programa y comprobaremos que efectivamente se obtiene el resultado 15 y se almacena en la variable suma.
 
 Seguimos los siguientes pasos:
-1. **Ensamblar el programa**, obteniendo el código máquina en el fichero **prog.list**:
+1. **Ensamblar el programa**, obteniendo el código máquina en el fichero **prog.list**: `sasm ../asm/simplez1.asm`
  
- ```
-$ sasm asm/simplez1.asm
+ ```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
+$ sasm ../asm/simplez1.asm
+Assembler for the SIMPLEZ microprocessor (Version: v1.3)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: prog.list
+Size:   7 words
+Code:   4 words
+Data:   3 words
  ```
  
 2. **Arrancar el simulador**. El programa se encuentra en el directorio toolchain-simplez. Usamos el intérprete de python en modo interactivo (o el intérprete avanzado, ipython3):
