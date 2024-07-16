@@ -957,9 +957,12 @@ Hola como estas... :-)
 
 (TODO)  
 
-Mediante la utilidad **sreset** hacemos un reset de simplez y se vuelve a ejecutar el programa que estuviese cargado:
+Mediante la utilidad `sreset` hacemos un reset de simplez y se vuelve a ejecutar el programa que estuviese cargado:
 
-    $ sreset
+```bash
+obijuan@Hoth:~/Develop/simplez-fpga/src
+$ sreset
+```
 
 Si lo que tenemos es el programa bootloader cargado, al hacer reset se vuelve a ejecutar. Si al cabo de 0.5 segundos no ha recibido ningún carácter (esto quiere decir que sboot no se ha ejecutado) entonces salta a la dirección h'40, donde está el programa previamente cargado
 
