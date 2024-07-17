@@ -1095,12 +1095,12 @@ En esta tabla están resumidos los recursos y la frecuencia máxina:
 
 | Recurso | Cantidad | Total | %   | Descripción |
 |---------|----------|-------|-----|-------------|
-|  LC     |   331    |  7680 | 4.3 | Bloques lógicos (Logic Cells) |
+|  LC     |   341    |  7680 | 4.4 | Bloques lógicos (Logic Cells) |
 |  RAM    |   2      |  32   | 6.3 | Bloques de memoria RAM |
 |  IO     |   14     | 256   | 5.5 | Pines de entrada salida |
-|  MaxFreq|   80.48 Mhz  |  --   | --  | Frecuencia máxima  | 
+|  MaxFreq|   83.64 Mhz  |  --   | --  | Frecuencia máxima  | 
 
-La frecuencia real es de 12Mhz, ya que es el reloj del sistema de la Alhambra-II 
+La frecuencia real es de **12Mhz**, ya que es el reloj del sistema de la Alhambra-II 
 
 También es posible obtener la **frecuencia máxima** directamente desde la línea de comandos, ejecutando el comando `apio time`
 
