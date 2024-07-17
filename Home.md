@@ -39,6 +39,7 @@
   * [Probando ejemplos en Simplez](#probando-ejemplos-en-simplez)
     * [Ensamblando programas](https://github.com/Obijuan/simplez-fpga/wiki#ensamblando-programas)
     * [Sintetizando el procesador con el programa en memoria](#sintetizando-el-procesador-con-el-programa-en-memoria)  
+    * [Arranque del programa](#arranque-del-programa)  
     * [Hacer reset y arrancar el programa](#hacer-reset-y-arrancar-el-programa)
   * [Simulando ejemplos en el PC con ssim](#simulando-ejemplos-en-el-pc-con-ssim)  
     * [Simplez1.asm: Simulando la suma de dos números](#simplez1asm-simulando-la-suma-de-dos-n%C3%BAmeros)  
