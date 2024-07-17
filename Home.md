@@ -524,35 +524,36 @@ Un vez cargado (upload), el programa comenzará automáticamente. En nuestro eje
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-05.jpg)
 
+Tanto el diseño de Símplez como el programa **están grabados en la flash**, por lo que son **permanentes**. Cuando se alimenta la FPGA lo primero que hace es leer el Bitstream de esta flash y configurarse
 
+Opcionalmente, podemos **conectar** un LED a la **salida D13**, que se encenderá siempre que simplez ejecute la instrucción **HALT** y se pare. Puedes encontrar más información sobre cómo conectar LEDs a la Alhambra II en el **Cuaderno ténico 16 de FPGAs Libres**: [CT.16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
 
+En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego el de HALT:
 
-Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **bug** pendiente en la implementación de Simplez, la inicialización a veces falla. Para asegurarse de que arranca bien la **secuencia a ejecutar** es la siguiente:
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-06.jpg)
+
+### Reinicio del programa (Reset)
+
+Hay tres formas de reiniciar el programa manualmente
 
 1. **Apretar el pulsador de reset** situado en el extremo inferior derecho de la Alhambra-II
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-03-2.jpg)
 
+Este es un reset COMPLETO, de TODA la FPGA. Al apretarlo, se reinicia la FPGA, se vuelve a cargar el Bitstream guardado en la flash y se configura la FPGA de nuevo
+
 2. **Apretar el pulsador SW2**, situado en la parte superior izquierda, para hacer un **reset de simplez**. 
 
 ![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-04.jpg)
 
-Esto hace que el **procesador arranque**, y que empiece a leer la insrucción que se encuentra en la **dirección 0**. En nuestro caso, como hemos cargado en la memoria el programa **leds_on**, que **enciende todos los leds**, lo que veremos en la placa será esto:
+Este es un **Reset sólo del procesador**. Cada vez que se aprieta Símplez vuelve a su estado inicial: El contador de programa se pone a 0 y se comienza a ejecutar las instrucciones a partir de esta dirección
 
-![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-05.jpg)
-
-Además, el reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de Simplez, por lo que el programa empezará a funcionar: `sreset`
+3. **Reset desde el Ordenador**: El reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de Simplez, por lo que el programa empezará a funcionar: `sreset`
 
 ```bash
 obijuan@Hoth:~/Develop/simplez-fpga/src
 $ sreset
 ```
-
-Opcionalmente, podemos **conectar** un LED a la **salida D13**, que se encenderá simepre que simplez ejecute la instrucción **HALT** y se pare. Puedes encontrar más información sobre cómo conectar LEDs a la Alhambra II en el **Cuaderno ténico 16 de FPGAs Libres**: [CT.16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
-
-En nuestro ejemplo del **led_on**, se encederán todos los LEDs verdes y luego el de HALT:
-
-![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-06.jpg)
 
 ## Simulando ejemplos en el PC con ssim
 
