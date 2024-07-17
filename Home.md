@@ -518,7 +518,14 @@ Al cabo de **unos segundos** ya tendremos la **FPGA configurada**, y nos aparece
 
 ![](https://github.com/Obijuan/simplez-fpga/raw/master/doc/images/simplez-icestudio-03.png)
  
-### Hacer reset y arrancar el programa
+### Arranque del programa
+
+Un vez cargado (upload), el programa comenzará automáticamente. En nuestro ejemplo, veremos cómo todos los LEDs se encienden:
+
+![](https://github.com/Obijuan/simplez-fpga/blob/master/doc/images/Alhambra-II-05.jpg)
+
+
+
 
 Para arrancar el programa hay que hacer un **reset de la placa**. Debido a un **bug** pendiente en la implementación de Simplez, la inicialización a veces falla. Para asegurarse de que arranca bien la **secuencia a ejecutar** es la siguiente:
 
