@@ -549,7 +549,9 @@ Este es un reset COMPLETO, de TODA la FPGA. Al apretarlo, se reinicia la FPGA, s
 
 Este es un **Reset sólo del procesador**. Cada vez que se aprieta, Símplez vuelve a su **estado inicial**: El contador de programa se pone a 0 y se comienza a ejecutar las instrucciones a partir de esta dirección
 
-3. **Reset desde el Ordenador**: El reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de Simplez, por lo que el programa empezará a funcionar: `sreset`
+3. **Reset desde el Ordenador**
+
+El reset de simplez está conectado a la **señal DTR** del puerto serie, de forma que **desde el ordenador podemos reiniciar a simplez** siempre que queramos. Ejecutando el programa **sreset** hacemos un reset de Simplez, por lo que el programa empezará a funcionar: `sreset`
 
 ```bash
 obijuan@Hoth:~/Develop/simplez-fpga/src
